@@ -25,6 +25,6 @@ source = "vcs"
 raw-options = { root = "..", local_scheme = "no-local-version", fallback_version = "0.0.0" }
 
 [tool.hatch.build.targets.wheel]
-# Install grpc/{domain} as top-level packages, e.g. identity.v1
+# Install grpc/vg as the top-level package, e.g. vg.iam.identity.v1
 only-include = ["grpc"]
 sources = ["grpc"]
