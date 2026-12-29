@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: identity/v1/tenant_api.proto
+// source: vg/iam/identity/v1/tenant_api.proto
 
 package identityv1
 
@@ -31,7 +31,7 @@ type CreateTenantRequest struct {
 
 func (x *CreateTenantRequest) Reset() {
 	*x = CreateTenantRequest{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -43,7 +43,7 @@ func (x *CreateTenantRequest) String() string {
 func (*CreateTenantRequest) ProtoMessage() {}
 
 func (x *CreateTenantRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -56,7 +56,7 @@ func (x *CreateTenantRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateTenantRequest.ProtoReflect.Descriptor instead.
 func (*CreateTenantRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *CreateTenantRequest) GetTenant() *Tenant {
@@ -75,7 +75,7 @@ type CreateTenantResponse struct {
 
 func (x *CreateTenantResponse) Reset() {
 	*x = CreateTenantResponse{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -87,7 +87,7 @@ func (x *CreateTenantResponse) String() string {
 func (*CreateTenantResponse) ProtoMessage() {}
 
 func (x *CreateTenantResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -100,7 +100,7 @@ func (x *CreateTenantResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateTenantResponse.ProtoReflect.Descriptor instead.
 func (*CreateTenantResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *CreateTenantResponse) GetTenant() *Tenant {
@@ -119,7 +119,7 @@ type GetTenantByIDRequest struct {
 
 func (x *GetTenantByIDRequest) Reset() {
 	*x = GetTenantByIDRequest{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -131,7 +131,7 @@ func (x *GetTenantByIDRequest) String() string {
 func (*GetTenantByIDRequest) ProtoMessage() {}
 
 func (x *GetTenantByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -144,7 +144,7 @@ func (x *GetTenantByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetTenantByIDRequest.ProtoReflect.Descriptor instead.
 func (*GetTenantByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *GetTenantByIDRequest) GetId() string {
@@ -163,7 +163,7 @@ type GetTenantByIDResponse struct {
 
 func (x *GetTenantByIDResponse) Reset() {
 	*x = GetTenantByIDResponse{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[3]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -175,7 +175,7 @@ func (x *GetTenantByIDResponse) String() string {
 func (*GetTenantByIDResponse) ProtoMessage() {}
 
 func (x *GetTenantByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[3]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -188,7 +188,7 @@ func (x *GetTenantByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetTenantByIDResponse.ProtoReflect.Descriptor instead.
 func (*GetTenantByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{3}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *GetTenantByIDResponse) GetTenant() *Tenant {
@@ -208,7 +208,7 @@ type UpdateTenantByIDRequest struct {
 
 func (x *UpdateTenantByIDRequest) Reset() {
 	*x = UpdateTenantByIDRequest{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[4]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -220,7 +220,7 @@ func (x *UpdateTenantByIDRequest) String() string {
 func (*UpdateTenantByIDRequest) ProtoMessage() {}
 
 func (x *UpdateTenantByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[4]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -233,7 +233,7 @@ func (x *UpdateTenantByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateTenantByIDRequest.ProtoReflect.Descriptor instead.
 func (*UpdateTenantByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{4}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *UpdateTenantByIDRequest) GetId() string {
@@ -259,7 +259,7 @@ type UpdateTenantByIDResponse struct {
 
 func (x *UpdateTenantByIDResponse) Reset() {
 	*x = UpdateTenantByIDResponse{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[5]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -271,7 +271,7 @@ func (x *UpdateTenantByIDResponse) String() string {
 func (*UpdateTenantByIDResponse) ProtoMessage() {}
 
 func (x *UpdateTenantByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[5]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -284,7 +284,7 @@ func (x *UpdateTenantByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateTenantByIDResponse.ProtoReflect.Descriptor instead.
 func (*UpdateTenantByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{5}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *UpdateTenantByIDResponse) GetTenant() *Tenant {
@@ -303,7 +303,7 @@ type DeleteTenantByIDRequest struct {
 
 func (x *DeleteTenantByIDRequest) Reset() {
 	*x = DeleteTenantByIDRequest{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[6]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -315,7 +315,7 @@ func (x *DeleteTenantByIDRequest) String() string {
 func (*DeleteTenantByIDRequest) ProtoMessage() {}
 
 func (x *DeleteTenantByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[6]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -328,7 +328,7 @@ func (x *DeleteTenantByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteTenantByIDRequest.ProtoReflect.Descriptor instead.
 func (*DeleteTenantByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{6}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *DeleteTenantByIDRequest) GetId() string {
@@ -346,7 +346,7 @@ type DeleteTenantByIDResponse struct {
 
 func (x *DeleteTenantByIDResponse) Reset() {
 	*x = DeleteTenantByIDResponse{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[7]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -358,7 +358,7 @@ func (x *DeleteTenantByIDResponse) String() string {
 func (*DeleteTenantByIDResponse) ProtoMessage() {}
 
 func (x *DeleteTenantByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[7]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -371,7 +371,7 @@ func (x *DeleteTenantByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteTenantByIDResponse.ProtoReflect.Descriptor instead.
 func (*DeleteTenantByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{7}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{7}
 }
 
 type ListTenantsRequest struct {
@@ -384,7 +384,7 @@ type ListTenantsRequest struct {
 
 func (x *ListTenantsRequest) Reset() {
 	*x = ListTenantsRequest{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[8]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -396,7 +396,7 @@ func (x *ListTenantsRequest) String() string {
 func (*ListTenantsRequest) ProtoMessage() {}
 
 func (x *ListTenantsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[8]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -409,7 +409,7 @@ func (x *ListTenantsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListTenantsRequest.ProtoReflect.Descriptor instead.
 func (*ListTenantsRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{8}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListTenantsRequest) GetPageSize() int32 {
@@ -436,7 +436,7 @@ type ListTenantsResponse struct {
 
 func (x *ListTenantsResponse) Reset() {
 	*x = ListTenantsResponse{}
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[9]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -448,7 +448,7 @@ func (x *ListTenantsResponse) String() string {
 func (*ListTenantsResponse) ProtoMessage() {}
 
 func (x *ListTenantsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_api_proto_msgTypes[9]
+	mi := &file_vg_iam_identity_v1_tenant_api_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -461,7 +461,7 @@ func (x *ListTenantsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListTenantsResponse.ProtoReflect.Descriptor instead.
 func (*ListTenantsResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_api_proto_rawDescGZIP(), []int{9}
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListTenantsResponse) GetTenants() []*Tenant {
@@ -478,85 +478,85 @@ func (x *ListTenantsResponse) GetNextPageToken() string {
 	return ""
 }
 
-var File_identity_v1_tenant_api_proto protoreflect.FileDescriptor
+var File_vg_iam_identity_v1_tenant_api_proto protoreflect.FileDescriptor
 
-const file_identity_v1_tenant_api_proto_rawDesc = "" +
+const file_vg_iam_identity_v1_tenant_api_proto_rawDesc = "" +
 	"\n" +
-	"\x1cidentity/v1/tenant_api.proto\x12\videntity.v1\x1a\x18identity/v1/tenant.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"H\n" +
-	"\x13CreateTenantRequest\x121\n" +
-	"\x06tenant\x18\x01 \x01(\v2\x13.identity.v1.TenantB\x04\xe2A\x01\x02R\x06tenant\"C\n" +
-	"\x14CreateTenantResponse\x12+\n" +
-	"\x06tenant\x18\x01 \x01(\v2\x13.identity.v1.TenantR\x06tenant\",\n" +
+	"#vg/iam/identity/v1/tenant_api.proto\x12\x12vg.iam.identity.v1\x1a\x1fvg/iam/identity/v1/tenant.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"O\n" +
+	"\x13CreateTenantRequest\x128\n" +
+	"\x06tenant\x18\x01 \x01(\v2\x1a.vg.iam.identity.v1.TenantB\x04\xe2A\x01\x02R\x06tenant\"J\n" +
+	"\x14CreateTenantResponse\x122\n" +
+	"\x06tenant\x18\x01 \x01(\v2\x1a.vg.iam.identity.v1.TenantR\x06tenant\",\n" +
 	"\x14GetTenantByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"D\n" +
-	"\x15GetTenantByIDResponse\x12+\n" +
-	"\x06tenant\x18\x01 \x01(\v2\x13.identity.v1.TenantR\x06tenant\"b\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"K\n" +
+	"\x15GetTenantByIDResponse\x122\n" +
+	"\x06tenant\x18\x01 \x01(\v2\x1a.vg.iam.identity.v1.TenantR\x06tenant\"i\n" +
 	"\x17UpdateTenantByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x121\n" +
-	"\x06tenant\x18\x02 \x01(\v2\x13.identity.v1.TenantB\x04\xe2A\x01\x02R\x06tenant\"G\n" +
-	"\x18UpdateTenantByIDResponse\x12+\n" +
-	"\x06tenant\x18\x01 \x01(\v2\x13.identity.v1.TenantR\x06tenant\"/\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x128\n" +
+	"\x06tenant\x18\x02 \x01(\v2\x1a.vg.iam.identity.v1.TenantB\x04\xe2A\x01\x02R\x06tenant\"N\n" +
+	"\x18UpdateTenantByIDResponse\x122\n" +
+	"\x06tenant\x18\x01 \x01(\v2\x1a.vg.iam.identity.v1.TenantR\x06tenant\"/\n" +
 	"\x17DeleteTenantByIDRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x1a\n" +
 	"\x18DeleteTenantByIDResponse\"P\n" +
 	"\x12ListTenantsRequest\x12\x1b\n" +
 	"\tpage_size\x18\x01 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x02 \x01(\tR\tpageToken\"l\n" +
-	"\x13ListTenantsResponse\x12-\n" +
-	"\atenants\x18\x01 \x03(\v2\x13.identity.v1.TenantR\atenants\x12&\n" +
-	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken2\x9d\x05\n" +
-	"\tTenantAPI\x12\x81\x01\n" +
-	"\fCreateTenant\x12 .identity.v1.CreateTenantRequest\x1a!.identity.v1.CreateTenantResponse\",\x82\xd3\xe4\x93\x02&:\x06tenantb\x06tenant\"\x14/internal/v1/tenants\x12\x81\x01\n" +
-	"\rGetTenantByID\x12!.identity.v1.GetTenantByIDRequest\x1a\".identity.v1.GetTenantByIDResponse\")\x82\xd3\xe4\x93\x02#b\x06tenant\x12\x19/internal/v1/tenants/{id}\x12\x92\x01\n" +
-	"\x10UpdateTenantByID\x12$.identity.v1.UpdateTenantByIDRequest\x1a%.identity.v1.UpdateTenantByIDResponse\"1\x82\xd3\xe4\x93\x02+:\x06tenantb\x06tenant\x1a\x19/internal/v1/tenants/{id}\x12\x82\x01\n" +
-	"\x10DeleteTenantByID\x12$.identity.v1.DeleteTenantByIDRequest\x1a%.identity.v1.DeleteTenantByIDResponse\"!\x82\xd3\xe4\x93\x02\x1b*\x19/internal/v1/tenants/{id}\x12n\n" +
-	"\vListTenants\x12\x1f.identity.v1.ListTenantsRequest\x1a .identity.v1.ListTenantsResponse\"\x1c\x82\xd3\xe4\x93\x02\x16\x12\x14/internal/v1/tenantsB\xb4\x01\n" +
-	"\x0fcom.identity.v1B\x0eTenantApiProtoP\x01ZDgithub.com/versegeek/shared-generated/go/grpc/identity/v1;identityv1\xa2\x02\x03IXX\xaa\x02\vIdentity.V1\xca\x02\vIdentity\\V1\xe2\x02\x17Identity\\V1\\GPBMetadata\xea\x02\fIdentity::V1b\x06proto3"
+	"page_token\x18\x02 \x01(\tR\tpageToken\"s\n" +
+	"\x13ListTenantsResponse\x124\n" +
+	"\atenants\x18\x01 \x03(\v2\x1a.vg.iam.identity.v1.TenantR\atenants\x12&\n" +
+	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken2\xe3\x05\n" +
+	"\tTenantAPI\x12\x8f\x01\n" +
+	"\fCreateTenant\x12'.vg.iam.identity.v1.CreateTenantRequest\x1a(.vg.iam.identity.v1.CreateTenantResponse\",\x82\xd3\xe4\x93\x02&:\x06tenantb\x06tenant\"\x14/internal/v1/tenants\x12\x8f\x01\n" +
+	"\rGetTenantByID\x12(.vg.iam.identity.v1.GetTenantByIDRequest\x1a).vg.iam.identity.v1.GetTenantByIDResponse\")\x82\xd3\xe4\x93\x02#b\x06tenant\x12\x19/internal/v1/tenants/{id}\x12\xa0\x01\n" +
+	"\x10UpdateTenantByID\x12+.vg.iam.identity.v1.UpdateTenantByIDRequest\x1a,.vg.iam.identity.v1.UpdateTenantByIDResponse\"1\x82\xd3\xe4\x93\x02+:\x06tenantb\x06tenant\x1a\x19/internal/v1/tenants/{id}\x12\x90\x01\n" +
+	"\x10DeleteTenantByID\x12+.vg.iam.identity.v1.DeleteTenantByIDRequest\x1a,.vg.iam.identity.v1.DeleteTenantByIDResponse\"!\x82\xd3\xe4\x93\x02\x1b*\x19/internal/v1/tenants/{id}\x12|\n" +
+	"\vListTenants\x12&.vg.iam.identity.v1.ListTenantsRequest\x1a'.vg.iam.identity.v1.ListTenantsResponse\"\x1c\x82\xd3\xe4\x93\x02\x16\x12\x14/internal/v1/tenantsB\xe0\x01\n" +
+	"\x16com.vg.iam.identity.v1B\x0eTenantApiProtoP\x01ZKgithub.com/versegeek/shared-generated/go/grpc/vg/iam/identity/v1;identityv1\xa2\x02\x03VII\xaa\x02\x12Vg.Iam.Identity.V1\xca\x02\x12Vg\\Iam\\Identity\\V1\xe2\x02\x1eVg\\Iam\\Identity\\V1\\GPBMetadata\xea\x02\x15Vg::Iam::Identity::V1b\x06proto3"
 
 var (
-	file_identity_v1_tenant_api_proto_rawDescOnce sync.Once
-	file_identity_v1_tenant_api_proto_rawDescData []byte
+	file_vg_iam_identity_v1_tenant_api_proto_rawDescOnce sync.Once
+	file_vg_iam_identity_v1_tenant_api_proto_rawDescData []byte
 )
 
-func file_identity_v1_tenant_api_proto_rawDescGZIP() []byte {
-	file_identity_v1_tenant_api_proto_rawDescOnce.Do(func() {
-		file_identity_v1_tenant_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_identity_v1_tenant_api_proto_rawDesc), len(file_identity_v1_tenant_api_proto_rawDesc)))
+func file_vg_iam_identity_v1_tenant_api_proto_rawDescGZIP() []byte {
+	file_vg_iam_identity_v1_tenant_api_proto_rawDescOnce.Do(func() {
+		file_vg_iam_identity_v1_tenant_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_tenant_api_proto_rawDesc), len(file_vg_iam_identity_v1_tenant_api_proto_rawDesc)))
 	})
-	return file_identity_v1_tenant_api_proto_rawDescData
+	return file_vg_iam_identity_v1_tenant_api_proto_rawDescData
 }
 
-var file_identity_v1_tenant_api_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
-var file_identity_v1_tenant_api_proto_goTypes = []any{
-	(*CreateTenantRequest)(nil),      // 0: identity.v1.CreateTenantRequest
-	(*CreateTenantResponse)(nil),     // 1: identity.v1.CreateTenantResponse
-	(*GetTenantByIDRequest)(nil),     // 2: identity.v1.GetTenantByIDRequest
-	(*GetTenantByIDResponse)(nil),    // 3: identity.v1.GetTenantByIDResponse
-	(*UpdateTenantByIDRequest)(nil),  // 4: identity.v1.UpdateTenantByIDRequest
-	(*UpdateTenantByIDResponse)(nil), // 5: identity.v1.UpdateTenantByIDResponse
-	(*DeleteTenantByIDRequest)(nil),  // 6: identity.v1.DeleteTenantByIDRequest
-	(*DeleteTenantByIDResponse)(nil), // 7: identity.v1.DeleteTenantByIDResponse
-	(*ListTenantsRequest)(nil),       // 8: identity.v1.ListTenantsRequest
-	(*ListTenantsResponse)(nil),      // 9: identity.v1.ListTenantsResponse
-	(*Tenant)(nil),                   // 10: identity.v1.Tenant
+var file_vg_iam_identity_v1_tenant_api_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
+var file_vg_iam_identity_v1_tenant_api_proto_goTypes = []any{
+	(*CreateTenantRequest)(nil),      // 0: vg.iam.identity.v1.CreateTenantRequest
+	(*CreateTenantResponse)(nil),     // 1: vg.iam.identity.v1.CreateTenantResponse
+	(*GetTenantByIDRequest)(nil),     // 2: vg.iam.identity.v1.GetTenantByIDRequest
+	(*GetTenantByIDResponse)(nil),    // 3: vg.iam.identity.v1.GetTenantByIDResponse
+	(*UpdateTenantByIDRequest)(nil),  // 4: vg.iam.identity.v1.UpdateTenantByIDRequest
+	(*UpdateTenantByIDResponse)(nil), // 5: vg.iam.identity.v1.UpdateTenantByIDResponse
+	(*DeleteTenantByIDRequest)(nil),  // 6: vg.iam.identity.v1.DeleteTenantByIDRequest
+	(*DeleteTenantByIDResponse)(nil), // 7: vg.iam.identity.v1.DeleteTenantByIDResponse
+	(*ListTenantsRequest)(nil),       // 8: vg.iam.identity.v1.ListTenantsRequest
+	(*ListTenantsResponse)(nil),      // 9: vg.iam.identity.v1.ListTenantsResponse
+	(*Tenant)(nil),                   // 10: vg.iam.identity.v1.Tenant
 }
-var file_identity_v1_tenant_api_proto_depIdxs = []int32{
-	10, // 0: identity.v1.CreateTenantRequest.tenant:type_name -> identity.v1.Tenant
-	10, // 1: identity.v1.CreateTenantResponse.tenant:type_name -> identity.v1.Tenant
-	10, // 2: identity.v1.GetTenantByIDResponse.tenant:type_name -> identity.v1.Tenant
-	10, // 3: identity.v1.UpdateTenantByIDRequest.tenant:type_name -> identity.v1.Tenant
-	10, // 4: identity.v1.UpdateTenantByIDResponse.tenant:type_name -> identity.v1.Tenant
-	10, // 5: identity.v1.ListTenantsResponse.tenants:type_name -> identity.v1.Tenant
-	0,  // 6: identity.v1.TenantAPI.CreateTenant:input_type -> identity.v1.CreateTenantRequest
-	2,  // 7: identity.v1.TenantAPI.GetTenantByID:input_type -> identity.v1.GetTenantByIDRequest
-	4,  // 8: identity.v1.TenantAPI.UpdateTenantByID:input_type -> identity.v1.UpdateTenantByIDRequest
-	6,  // 9: identity.v1.TenantAPI.DeleteTenantByID:input_type -> identity.v1.DeleteTenantByIDRequest
-	8,  // 10: identity.v1.TenantAPI.ListTenants:input_type -> identity.v1.ListTenantsRequest
-	1,  // 11: identity.v1.TenantAPI.CreateTenant:output_type -> identity.v1.CreateTenantResponse
-	3,  // 12: identity.v1.TenantAPI.GetTenantByID:output_type -> identity.v1.GetTenantByIDResponse
-	5,  // 13: identity.v1.TenantAPI.UpdateTenantByID:output_type -> identity.v1.UpdateTenantByIDResponse
-	7,  // 14: identity.v1.TenantAPI.DeleteTenantByID:output_type -> identity.v1.DeleteTenantByIDResponse
-	9,  // 15: identity.v1.TenantAPI.ListTenants:output_type -> identity.v1.ListTenantsResponse
+var file_vg_iam_identity_v1_tenant_api_proto_depIdxs = []int32{
+	10, // 0: vg.iam.identity.v1.CreateTenantRequest.tenant:type_name -> vg.iam.identity.v1.Tenant
+	10, // 1: vg.iam.identity.v1.CreateTenantResponse.tenant:type_name -> vg.iam.identity.v1.Tenant
+	10, // 2: vg.iam.identity.v1.GetTenantByIDResponse.tenant:type_name -> vg.iam.identity.v1.Tenant
+	10, // 3: vg.iam.identity.v1.UpdateTenantByIDRequest.tenant:type_name -> vg.iam.identity.v1.Tenant
+	10, // 4: vg.iam.identity.v1.UpdateTenantByIDResponse.tenant:type_name -> vg.iam.identity.v1.Tenant
+	10, // 5: vg.iam.identity.v1.ListTenantsResponse.tenants:type_name -> vg.iam.identity.v1.Tenant
+	0,  // 6: vg.iam.identity.v1.TenantAPI.CreateTenant:input_type -> vg.iam.identity.v1.CreateTenantRequest
+	2,  // 7: vg.iam.identity.v1.TenantAPI.GetTenantByID:input_type -> vg.iam.identity.v1.GetTenantByIDRequest
+	4,  // 8: vg.iam.identity.v1.TenantAPI.UpdateTenantByID:input_type -> vg.iam.identity.v1.UpdateTenantByIDRequest
+	6,  // 9: vg.iam.identity.v1.TenantAPI.DeleteTenantByID:input_type -> vg.iam.identity.v1.DeleteTenantByIDRequest
+	8,  // 10: vg.iam.identity.v1.TenantAPI.ListTenants:input_type -> vg.iam.identity.v1.ListTenantsRequest
+	1,  // 11: vg.iam.identity.v1.TenantAPI.CreateTenant:output_type -> vg.iam.identity.v1.CreateTenantResponse
+	3,  // 12: vg.iam.identity.v1.TenantAPI.GetTenantByID:output_type -> vg.iam.identity.v1.GetTenantByIDResponse
+	5,  // 13: vg.iam.identity.v1.TenantAPI.UpdateTenantByID:output_type -> vg.iam.identity.v1.UpdateTenantByIDResponse
+	7,  // 14: vg.iam.identity.v1.TenantAPI.DeleteTenantByID:output_type -> vg.iam.identity.v1.DeleteTenantByIDResponse
+	9,  // 15: vg.iam.identity.v1.TenantAPI.ListTenants:output_type -> vg.iam.identity.v1.ListTenantsResponse
 	11, // [11:16] is the sub-list for method output_type
 	6,  // [6:11] is the sub-list for method input_type
 	6,  // [6:6] is the sub-list for extension type_name
@@ -564,27 +564,27 @@ var file_identity_v1_tenant_api_proto_depIdxs = []int32{
 	0,  // [0:6] is the sub-list for field type_name
 }
 
-func init() { file_identity_v1_tenant_api_proto_init() }
-func file_identity_v1_tenant_api_proto_init() {
-	if File_identity_v1_tenant_api_proto != nil {
+func init() { file_vg_iam_identity_v1_tenant_api_proto_init() }
+func file_vg_iam_identity_v1_tenant_api_proto_init() {
+	if File_vg_iam_identity_v1_tenant_api_proto != nil {
 		return
 	}
-	file_identity_v1_tenant_proto_init()
+	file_vg_iam_identity_v1_tenant_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_identity_v1_tenant_api_proto_rawDesc), len(file_identity_v1_tenant_api_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_tenant_api_proto_rawDesc), len(file_vg_iam_identity_v1_tenant_api_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   10,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_identity_v1_tenant_api_proto_goTypes,
-		DependencyIndexes: file_identity_v1_tenant_api_proto_depIdxs,
-		MessageInfos:      file_identity_v1_tenant_api_proto_msgTypes,
+		GoTypes:           file_vg_iam_identity_v1_tenant_api_proto_goTypes,
+		DependencyIndexes: file_vg_iam_identity_v1_tenant_api_proto_depIdxs,
+		MessageInfos:      file_vg_iam_identity_v1_tenant_api_proto_msgTypes,
 	}.Build()
-	File_identity_v1_tenant_api_proto = out.File
-	file_identity_v1_tenant_api_proto_goTypes = nil
-	file_identity_v1_tenant_api_proto_depIdxs = nil
+	File_vg_iam_identity_v1_tenant_api_proto = out.File
+	file_vg_iam_identity_v1_tenant_api_proto_goTypes = nil
+	file_vg_iam_identity_v1_tenant_api_proto_depIdxs = nil
 }

@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: identity/v1/tenant_api.proto
+// source: vg/iam/identity/v1/tenant_api.proto
 
 package identityv1
 
@@ -19,11 +19,11 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	TenantAPI_CreateTenant_FullMethodName     = "/identity.v1.TenantAPI/CreateTenant"
-	TenantAPI_GetTenantByID_FullMethodName    = "/identity.v1.TenantAPI/GetTenantByID"
-	TenantAPI_UpdateTenantByID_FullMethodName = "/identity.v1.TenantAPI/UpdateTenantByID"
-	TenantAPI_DeleteTenantByID_FullMethodName = "/identity.v1.TenantAPI/DeleteTenantByID"
-	TenantAPI_ListTenants_FullMethodName      = "/identity.v1.TenantAPI/ListTenants"
+	TenantAPI_CreateTenant_FullMethodName     = "/vg.iam.identity.v1.TenantAPI/CreateTenant"
+	TenantAPI_GetTenantByID_FullMethodName    = "/vg.iam.identity.v1.TenantAPI/GetTenantByID"
+	TenantAPI_UpdateTenantByID_FullMethodName = "/vg.iam.identity.v1.TenantAPI/UpdateTenantByID"
+	TenantAPI_DeleteTenantByID_FullMethodName = "/vg.iam.identity.v1.TenantAPI/DeleteTenantByID"
+	TenantAPI_ListTenants_FullMethodName      = "/vg.iam.identity.v1.TenantAPI/ListTenants"
 )
 
 // TenantAPIClient is the client API for TenantAPI service.
@@ -254,7 +254,7 @@ func _TenantAPI_ListTenants_Handler(srv interface{}, ctx context.Context, dec fu
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var TenantAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "identity.v1.TenantAPI",
+	ServiceName: "vg.iam.identity.v1.TenantAPI",
 	HandlerType: (*TenantAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -279,5 +279,5 @@ var TenantAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "identity/v1/tenant_api.proto",
+	Metadata: "vg/iam/identity/v1/tenant_api.proto",
 }

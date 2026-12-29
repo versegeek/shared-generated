@@ -2,9 +2,9 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: common/v1/meta.proto
+// source: vg/shared/v1/meta.proto
 
-package commonv1
+package sharedv1
 
 import (
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
@@ -39,7 +39,7 @@ type Meta struct {
 
 func (x *Meta) Reset() {
 	*x = Meta{}
-	mi := &file_common_v1_meta_proto_msgTypes[0]
+	mi := &file_vg_shared_v1_meta_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -51,7 +51,7 @@ func (x *Meta) String() string {
 func (*Meta) ProtoMessage() {}
 
 func (x *Meta) ProtoReflect() protoreflect.Message {
-	mi := &file_common_v1_meta_proto_msgTypes[0]
+	mi := &file_vg_shared_v1_meta_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -64,7 +64,7 @@ func (x *Meta) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Meta.ProtoReflect.Descriptor instead.
 func (*Meta) Descriptor() ([]byte, []int) {
-	return file_common_v1_meta_proto_rawDescGZIP(), []int{0}
+	return file_vg_shared_v1_meta_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Meta) GetCreatedAt() *timestamppb.Timestamp {
@@ -95,11 +95,11 @@ func (x *Meta) GetVersion() int32 {
 	return 0
 }
 
-var File_common_v1_meta_proto protoreflect.FileDescriptor
+var File_vg_shared_v1_meta_proto protoreflect.FileDescriptor
 
-const file_common_v1_meta_proto_rawDesc = "" +
+const file_vg_shared_v1_meta_proto_rawDesc = "" +
 	"\n" +
-	"\x14common/v1/meta.proto\x12\tcommon.v1\x1a\x1fgoogle/protobuf/timestamp.proto\"\xd1\x01\n" +
+	"\x17vg/shared/v1/meta.proto\x12\fvg.shared.v1\x1a\x1fgoogle/protobuf/timestamp.proto\"\xd1\x01\n" +
 	"\x04Meta\x129\n" +
 	"\n" +
 	"created_at\x18\x01 \x01(\v2\x1a.google.protobuf.TimestampR\tcreatedAt\x129\n" +
@@ -107,31 +107,30 @@ const file_common_v1_meta_proto_rawDesc = "" +
 	"updated_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\tupdatedAt\x129\n" +
 	"\n" +
 	"deleted_at\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampR\tdeletedAt\x12\x18\n" +
-	"\aversion\x18\x04 \x01(\x05R\aversionB\xa1\x01\n" +
-	"\rcom.common.v1B\tMetaProtoP\x01Z@github.com/versegeek/shared-generated/go/grpc/common/v1;commonv1\xa2\x02\x03CXX\xaa\x02\tCommon.V1\xca\x02\tCommon\\V1\xe2\x02\x15Common\\V1\\GPBMetadata\xea\x02\n" +
-	"Common::V1b\x06proto3"
+	"\aversion\x18\x04 \x01(\x05R\aversionB\xb4\x01\n" +
+	"\x10com.vg.shared.v1B\tMetaProtoP\x01ZCgithub.com/versegeek/shared-generated/go/grpc/vg/shared/v1;sharedv1\xa2\x02\x03VSX\xaa\x02\fVg.Shared.V1\xca\x02\fVg\\Shared\\V1\xe2\x02\x18Vg\\Shared\\V1\\GPBMetadata\xea\x02\x0eVg::Shared::V1b\x06proto3"
 
 var (
-	file_common_v1_meta_proto_rawDescOnce sync.Once
-	file_common_v1_meta_proto_rawDescData []byte
+	file_vg_shared_v1_meta_proto_rawDescOnce sync.Once
+	file_vg_shared_v1_meta_proto_rawDescData []byte
 )
 
-func file_common_v1_meta_proto_rawDescGZIP() []byte {
-	file_common_v1_meta_proto_rawDescOnce.Do(func() {
-		file_common_v1_meta_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_common_v1_meta_proto_rawDesc), len(file_common_v1_meta_proto_rawDesc)))
+func file_vg_shared_v1_meta_proto_rawDescGZIP() []byte {
+	file_vg_shared_v1_meta_proto_rawDescOnce.Do(func() {
+		file_vg_shared_v1_meta_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_shared_v1_meta_proto_rawDesc), len(file_vg_shared_v1_meta_proto_rawDesc)))
 	})
-	return file_common_v1_meta_proto_rawDescData
+	return file_vg_shared_v1_meta_proto_rawDescData
 }
 
-var file_common_v1_meta_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
-var file_common_v1_meta_proto_goTypes = []any{
-	(*Meta)(nil),                  // 0: common.v1.Meta
+var file_vg_shared_v1_meta_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
+var file_vg_shared_v1_meta_proto_goTypes = []any{
+	(*Meta)(nil),                  // 0: vg.shared.v1.Meta
 	(*timestamppb.Timestamp)(nil), // 1: google.protobuf.Timestamp
 }
-var file_common_v1_meta_proto_depIdxs = []int32{
-	1, // 0: common.v1.Meta.created_at:type_name -> google.protobuf.Timestamp
-	1, // 1: common.v1.Meta.updated_at:type_name -> google.protobuf.Timestamp
-	1, // 2: common.v1.Meta.deleted_at:type_name -> google.protobuf.Timestamp
+var file_vg_shared_v1_meta_proto_depIdxs = []int32{
+	1, // 0: vg.shared.v1.Meta.created_at:type_name -> google.protobuf.Timestamp
+	1, // 1: vg.shared.v1.Meta.updated_at:type_name -> google.protobuf.Timestamp
+	1, // 2: vg.shared.v1.Meta.deleted_at:type_name -> google.protobuf.Timestamp
 	3, // [3:3] is the sub-list for method output_type
 	3, // [3:3] is the sub-list for method input_type
 	3, // [3:3] is the sub-list for extension type_name
@@ -139,26 +138,26 @@ var file_common_v1_meta_proto_depIdxs = []int32{
 	0, // [0:3] is the sub-list for field type_name
 }
 
-func init() { file_common_v1_meta_proto_init() }
-func file_common_v1_meta_proto_init() {
-	if File_common_v1_meta_proto != nil {
+func init() { file_vg_shared_v1_meta_proto_init() }
+func file_vg_shared_v1_meta_proto_init() {
+	if File_vg_shared_v1_meta_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_common_v1_meta_proto_rawDesc), len(file_common_v1_meta_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_shared_v1_meta_proto_rawDesc), len(file_vg_shared_v1_meta_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   1,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_common_v1_meta_proto_goTypes,
-		DependencyIndexes: file_common_v1_meta_proto_depIdxs,
-		MessageInfos:      file_common_v1_meta_proto_msgTypes,
+		GoTypes:           file_vg_shared_v1_meta_proto_goTypes,
+		DependencyIndexes: file_vg_shared_v1_meta_proto_depIdxs,
+		MessageInfos:      file_vg_shared_v1_meta_proto_msgTypes,
 	}.Build()
-	File_common_v1_meta_proto = out.File
-	file_common_v1_meta_proto_goTypes = nil
-	file_common_v1_meta_proto_depIdxs = nil
+	File_vg_shared_v1_meta_proto = out.File
+	file_vg_shared_v1_meta_proto_goTypes = nil
+	file_vg_shared_v1_meta_proto_depIdxs = nil
 }

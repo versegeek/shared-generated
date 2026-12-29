@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: identity/v1/role_api.proto
+// source: vg/iam/identity/v1/role_api.proto
 
 package identityv1
 
@@ -19,11 +19,11 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	RoleAPI_CreateRole_FullMethodName     = "/identity.v1.RoleAPI/CreateRole"
-	RoleAPI_GetRoleByID_FullMethodName    = "/identity.v1.RoleAPI/GetRoleByID"
-	RoleAPI_UpdateRoleByID_FullMethodName = "/identity.v1.RoleAPI/UpdateRoleByID"
-	RoleAPI_DeleteRoleByID_FullMethodName = "/identity.v1.RoleAPI/DeleteRoleByID"
-	RoleAPI_ListRoles_FullMethodName      = "/identity.v1.RoleAPI/ListRoles"
+	RoleAPI_CreateRole_FullMethodName     = "/vg.iam.identity.v1.RoleAPI/CreateRole"
+	RoleAPI_GetRoleByID_FullMethodName    = "/vg.iam.identity.v1.RoleAPI/GetRoleByID"
+	RoleAPI_UpdateRoleByID_FullMethodName = "/vg.iam.identity.v1.RoleAPI/UpdateRoleByID"
+	RoleAPI_DeleteRoleByID_FullMethodName = "/vg.iam.identity.v1.RoleAPI/DeleteRoleByID"
+	RoleAPI_ListRoles_FullMethodName      = "/vg.iam.identity.v1.RoleAPI/ListRoles"
 )
 
 // RoleAPIClient is the client API for RoleAPI service.
@@ -248,7 +248,7 @@ func _RoleAPI_ListRoles_Handler(srv interface{}, ctx context.Context, dec func(i
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var RoleAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "identity.v1.RoleAPI",
+	ServiceName: "vg.iam.identity.v1.RoleAPI",
 	HandlerType: (*RoleAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -273,14 +273,14 @@ var RoleAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "identity/v1/role_api.proto",
+	Metadata: "vg/iam/identity/v1/role_api.proto",
 }
 
 const (
-	PermissionAPI_CreatePermission_FullMethodName     = "/identity.v1.PermissionAPI/CreatePermission"
-	PermissionAPI_GetPermissionByID_FullMethodName    = "/identity.v1.PermissionAPI/GetPermissionByID"
-	PermissionAPI_DeletePermissionByID_FullMethodName = "/identity.v1.PermissionAPI/DeletePermissionByID"
-	PermissionAPI_ListPermissions_FullMethodName      = "/identity.v1.PermissionAPI/ListPermissions"
+	PermissionAPI_CreatePermission_FullMethodName     = "/vg.iam.identity.v1.PermissionAPI/CreatePermission"
+	PermissionAPI_GetPermissionByID_FullMethodName    = "/vg.iam.identity.v1.PermissionAPI/GetPermissionByID"
+	PermissionAPI_DeletePermissionByID_FullMethodName = "/vg.iam.identity.v1.PermissionAPI/DeletePermissionByID"
+	PermissionAPI_ListPermissions_FullMethodName      = "/vg.iam.identity.v1.PermissionAPI/ListPermissions"
 )
 
 // PermissionAPIClient is the client API for PermissionAPI service.
@@ -470,7 +470,7 @@ func _PermissionAPI_ListPermissions_Handler(srv interface{}, ctx context.Context
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var PermissionAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "identity.v1.PermissionAPI",
+	ServiceName: "vg.iam.identity.v1.PermissionAPI",
 	HandlerType: (*PermissionAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -491,14 +491,14 @@ var PermissionAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "identity/v1/role_api.proto",
+	Metadata: "vg/iam/identity/v1/role_api.proto",
 }
 
 const (
-	RoleBindingAPI_AssignRole_FullMethodName         = "/identity.v1.RoleBindingAPI/AssignRole"
-	RoleBindingAPI_RevokeRole_FullMethodName         = "/identity.v1.RoleBindingAPI/RevokeRole"
-	RoleBindingAPI_ListRoleBindings_FullMethodName   = "/identity.v1.RoleBindingAPI/ListRoleBindings"
-	RoleBindingAPI_GetUserPermissions_FullMethodName = "/identity.v1.RoleBindingAPI/GetUserPermissions"
+	RoleBindingAPI_AssignRole_FullMethodName         = "/vg.iam.identity.v1.RoleBindingAPI/AssignRole"
+	RoleBindingAPI_RevokeRole_FullMethodName         = "/vg.iam.identity.v1.RoleBindingAPI/RevokeRole"
+	RoleBindingAPI_ListRoleBindings_FullMethodName   = "/vg.iam.identity.v1.RoleBindingAPI/ListRoleBindings"
+	RoleBindingAPI_GetUserPermissions_FullMethodName = "/vg.iam.identity.v1.RoleBindingAPI/GetUserPermissions"
 )
 
 // RoleBindingAPIClient is the client API for RoleBindingAPI service.
@@ -690,7 +690,7 @@ func _RoleBindingAPI_GetUserPermissions_Handler(srv interface{}, ctx context.Con
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var RoleBindingAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "identity.v1.RoleBindingAPI",
+	ServiceName: "vg.iam.identity.v1.RoleBindingAPI",
 	HandlerType: (*RoleBindingAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -711,5 +711,5 @@ var RoleBindingAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "identity/v1/role_api.proto",
+	Metadata: "vg/iam/identity/v1/role_api.proto",
 }

@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: auth/v1/client_api.proto
+// source: vg/iam/auth/v1/client_api.proto
 
 package authv1
 
@@ -31,7 +31,7 @@ type CreateClientRequest struct {
 
 func (x *CreateClientRequest) Reset() {
 	*x = CreateClientRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -43,7 +43,7 @@ func (x *CreateClientRequest) String() string {
 func (*CreateClientRequest) ProtoMessage() {}
 
 func (x *CreateClientRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -56,7 +56,7 @@ func (x *CreateClientRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateClientRequest.ProtoReflect.Descriptor instead.
 func (*CreateClientRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *CreateClientRequest) GetClient() *Client {
@@ -75,7 +75,7 @@ type CreateClientResponse struct {
 
 func (x *CreateClientResponse) Reset() {
 	*x = CreateClientResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[1]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -87,7 +87,7 @@ func (x *CreateClientResponse) String() string {
 func (*CreateClientResponse) ProtoMessage() {}
 
 func (x *CreateClientResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[1]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -100,7 +100,7 @@ func (x *CreateClientResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateClientResponse.ProtoReflect.Descriptor instead.
 func (*CreateClientResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *CreateClientResponse) GetClient() *Client {
@@ -119,7 +119,7 @@ type GetClientByIDRequest struct {
 
 func (x *GetClientByIDRequest) Reset() {
 	*x = GetClientByIDRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[2]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -131,7 +131,7 @@ func (x *GetClientByIDRequest) String() string {
 func (*GetClientByIDRequest) ProtoMessage() {}
 
 func (x *GetClientByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[2]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -144,7 +144,7 @@ func (x *GetClientByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetClientByIDRequest.ProtoReflect.Descriptor instead.
 func (*GetClientByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *GetClientByIDRequest) GetId() string {
@@ -163,7 +163,7 @@ type GetClientByIDResponse struct {
 
 func (x *GetClientByIDResponse) Reset() {
 	*x = GetClientByIDResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[3]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -175,7 +175,7 @@ func (x *GetClientByIDResponse) String() string {
 func (*GetClientByIDResponse) ProtoMessage() {}
 
 func (x *GetClientByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[3]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -188,7 +188,7 @@ func (x *GetClientByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetClientByIDResponse.ProtoReflect.Descriptor instead.
 func (*GetClientByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{3}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *GetClientByIDResponse) GetClient() *Client {
@@ -208,7 +208,7 @@ type UpdateClientByIDRequest struct {
 
 func (x *UpdateClientByIDRequest) Reset() {
 	*x = UpdateClientByIDRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[4]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -220,7 +220,7 @@ func (x *UpdateClientByIDRequest) String() string {
 func (*UpdateClientByIDRequest) ProtoMessage() {}
 
 func (x *UpdateClientByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[4]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -233,7 +233,7 @@ func (x *UpdateClientByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateClientByIDRequest.ProtoReflect.Descriptor instead.
 func (*UpdateClientByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{4}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *UpdateClientByIDRequest) GetId() string {
@@ -259,7 +259,7 @@ type UpdateClientByIDResponse struct {
 
 func (x *UpdateClientByIDResponse) Reset() {
 	*x = UpdateClientByIDResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[5]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -271,7 +271,7 @@ func (x *UpdateClientByIDResponse) String() string {
 func (*UpdateClientByIDResponse) ProtoMessage() {}
 
 func (x *UpdateClientByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[5]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -284,7 +284,7 @@ func (x *UpdateClientByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateClientByIDResponse.ProtoReflect.Descriptor instead.
 func (*UpdateClientByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{5}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *UpdateClientByIDResponse) GetClient() *Client {
@@ -303,7 +303,7 @@ type DeleteClientByIDRequest struct {
 
 func (x *DeleteClientByIDRequest) Reset() {
 	*x = DeleteClientByIDRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[6]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -315,7 +315,7 @@ func (x *DeleteClientByIDRequest) String() string {
 func (*DeleteClientByIDRequest) ProtoMessage() {}
 
 func (x *DeleteClientByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[6]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -328,7 +328,7 @@ func (x *DeleteClientByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteClientByIDRequest.ProtoReflect.Descriptor instead.
 func (*DeleteClientByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{6}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *DeleteClientByIDRequest) GetId() string {
@@ -346,7 +346,7 @@ type DeleteClientByIDResponse struct {
 
 func (x *DeleteClientByIDResponse) Reset() {
 	*x = DeleteClientByIDResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[7]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -358,7 +358,7 @@ func (x *DeleteClientByIDResponse) String() string {
 func (*DeleteClientByIDResponse) ProtoMessage() {}
 
 func (x *DeleteClientByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[7]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -371,7 +371,7 @@ func (x *DeleteClientByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteClientByIDResponse.ProtoReflect.Descriptor instead.
 func (*DeleteClientByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{7}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{7}
 }
 
 type ListClientsRequest struct {
@@ -385,7 +385,7 @@ type ListClientsRequest struct {
 
 func (x *ListClientsRequest) Reset() {
 	*x = ListClientsRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[8]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -397,7 +397,7 @@ func (x *ListClientsRequest) String() string {
 func (*ListClientsRequest) ProtoMessage() {}
 
 func (x *ListClientsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[8]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -410,7 +410,7 @@ func (x *ListClientsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListClientsRequest.ProtoReflect.Descriptor instead.
 func (*ListClientsRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{8}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListClientsRequest) GetTenantId() string {
@@ -444,7 +444,7 @@ type ListClientsResponse struct {
 
 func (x *ListClientsResponse) Reset() {
 	*x = ListClientsResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[9]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -456,7 +456,7 @@ func (x *ListClientsResponse) String() string {
 func (*ListClientsResponse) ProtoMessage() {}
 
 func (x *ListClientsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[9]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -469,7 +469,7 @@ func (x *ListClientsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListClientsResponse.ProtoReflect.Descriptor instead.
 func (*ListClientsResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{9}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListClientsResponse) GetClients() []*Client {
@@ -495,7 +495,7 @@ type RotateClientSecretRequest struct {
 
 func (x *RotateClientSecretRequest) Reset() {
 	*x = RotateClientSecretRequest{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[10]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -507,7 +507,7 @@ func (x *RotateClientSecretRequest) String() string {
 func (*RotateClientSecretRequest) ProtoMessage() {}
 
 func (x *RotateClientSecretRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[10]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -520,7 +520,7 @@ func (x *RotateClientSecretRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RotateClientSecretRequest.ProtoReflect.Descriptor instead.
 func (*RotateClientSecretRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{10}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *RotateClientSecretRequest) GetId() string {
@@ -540,7 +540,7 @@ type RotateClientSecretResponse struct {
 
 func (x *RotateClientSecretResponse) Reset() {
 	*x = RotateClientSecretResponse{}
-	mi := &file_auth_v1_client_api_proto_msgTypes[11]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -552,7 +552,7 @@ func (x *RotateClientSecretResponse) String() string {
 func (*RotateClientSecretResponse) ProtoMessage() {}
 
 func (x *RotateClientSecretResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_api_proto_msgTypes[11]
+	mi := &file_vg_iam_auth_v1_client_api_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -565,7 +565,7 @@ func (x *RotateClientSecretResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RotateClientSecretResponse.ProtoReflect.Descriptor instead.
 func (*RotateClientSecretResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_api_proto_rawDescGZIP(), []int{11}
+	return file_vg_iam_auth_v1_client_api_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *RotateClientSecretResponse) GetClient() *Client {
@@ -575,24 +575,24 @@ func (x *RotateClientSecretResponse) GetClient() *Client {
 	return nil
 }
 
-var File_auth_v1_client_api_proto protoreflect.FileDescriptor
+var File_vg_iam_auth_v1_client_api_proto protoreflect.FileDescriptor
 
-const file_auth_v1_client_api_proto_rawDesc = "" +
+const file_vg_iam_auth_v1_client_api_proto_rawDesc = "" +
 	"\n" +
-	"\x18auth/v1/client_api.proto\x12\aauth.v1\x1a\x14auth/v1/client.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"D\n" +
-	"\x13CreateClientRequest\x12-\n" +
-	"\x06client\x18\x01 \x01(\v2\x0f.auth.v1.ClientB\x04\xe2A\x01\x02R\x06client\"?\n" +
-	"\x14CreateClientResponse\x12'\n" +
-	"\x06client\x18\x01 \x01(\v2\x0f.auth.v1.ClientR\x06client\",\n" +
+	"\x1fvg/iam/auth/v1/client_api.proto\x12\x0evg.iam.auth.v1\x1a\x1bvg/iam/auth/v1/client.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"K\n" +
+	"\x13CreateClientRequest\x124\n" +
+	"\x06client\x18\x01 \x01(\v2\x16.vg.iam.auth.v1.ClientB\x04\xe2A\x01\x02R\x06client\"F\n" +
+	"\x14CreateClientResponse\x12.\n" +
+	"\x06client\x18\x01 \x01(\v2\x16.vg.iam.auth.v1.ClientR\x06client\",\n" +
 	"\x14GetClientByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"@\n" +
-	"\x15GetClientByIDResponse\x12'\n" +
-	"\x06client\x18\x01 \x01(\v2\x0f.auth.v1.ClientR\x06client\"^\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"G\n" +
+	"\x15GetClientByIDResponse\x12.\n" +
+	"\x06client\x18\x01 \x01(\v2\x16.vg.iam.auth.v1.ClientR\x06client\"e\n" +
 	"\x17UpdateClientByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x12-\n" +
-	"\x06client\x18\x02 \x01(\v2\x0f.auth.v1.ClientB\x04\xe2A\x01\x02R\x06client\"C\n" +
-	"\x18UpdateClientByIDResponse\x12'\n" +
-	"\x06client\x18\x01 \x01(\v2\x0f.auth.v1.ClientR\x06client\"/\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x124\n" +
+	"\x06client\x18\x02 \x01(\v2\x16.vg.iam.auth.v1.ClientB\x04\xe2A\x01\x02R\x06client\"J\n" +
+	"\x18UpdateClientByIDResponse\x12.\n" +
+	"\x06client\x18\x01 \x01(\v2\x16.vg.iam.auth.v1.ClientR\x06client\"/\n" +
 	"\x17DeleteClientByIDRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x1a\n" +
 	"\x18DeleteClientByIDResponse\"m\n" +
@@ -600,71 +600,71 @@ const file_auth_v1_client_api_proto_rawDesc = "" +
 	"\ttenant_id\x18\x01 \x01(\tR\btenantId\x12\x1b\n" +
 	"\tpage_size\x18\x02 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x03 \x01(\tR\tpageToken\"h\n" +
-	"\x13ListClientsResponse\x12)\n" +
-	"\aclients\x18\x01 \x03(\v2\x0f.auth.v1.ClientR\aclients\x12&\n" +
+	"page_token\x18\x03 \x01(\tR\tpageToken\"o\n" +
+	"\x13ListClientsResponse\x120\n" +
+	"\aclients\x18\x01 \x03(\v2\x16.vg.iam.auth.v1.ClientR\aclients\x12&\n" +
 	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken\"1\n" +
 	"\x19RotateClientSecretRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"E\n" +
-	"\x1aRotateClientSecretResponse\x12'\n" +
-	"\x06client\x18\x01 \x01(\v2\x0f.auth.v1.ClientR\x06client2\x8d\x06\n" +
-	"\tClientAPI\x12y\n" +
-	"\fCreateClient\x12\x1c.auth.v1.CreateClientRequest\x1a\x1d.auth.v1.CreateClientResponse\",\x82\xd3\xe4\x93\x02&:\x06clientb\x06client\"\x14/internal/v1/clients\x12y\n" +
-	"\rGetClientByID\x12\x1d.auth.v1.GetClientByIDRequest\x1a\x1e.auth.v1.GetClientByIDResponse\")\x82\xd3\xe4\x93\x02#b\x06client\x12\x19/internal/v1/clients/{id}\x12\x8a\x01\n" +
-	"\x10UpdateClientByID\x12 .auth.v1.UpdateClientByIDRequest\x1a!.auth.v1.UpdateClientByIDResponse\"1\x82\xd3\xe4\x93\x02+:\x06clientb\x06client\x1a\x19/internal/v1/clients/{id}\x12z\n" +
-	"\x10DeleteClientByID\x12 .auth.v1.DeleteClientByIDRequest\x1a!.auth.v1.DeleteClientByIDResponse\"!\x82\xd3\xe4\x93\x02\x1b*\x19/internal/v1/clients/{id}\x12f\n" +
-	"\vListClients\x12\x1b.auth.v1.ListClientsRequest\x1a\x1c.auth.v1.ListClientsResponse\"\x1c\x82\xd3\xe4\x93\x02\x16\x12\x14/internal/v1/clients\x12\x98\x01\n" +
-	"\x12RotateClientSecret\x12\".auth.v1.RotateClientSecretRequest\x1a#.auth.v1.RotateClientSecretResponse\"9\x82\xd3\xe4\x93\x023:\x01*b\x06client\"&/internal/v1/clients/{id}:rotateSecretB\x98\x01\n" +
-	"\vcom.auth.v1B\x0eClientApiProtoP\x01Z<github.com/versegeek/shared-generated/go/grpc/auth/v1;authv1\xa2\x02\x03AXX\xaa\x02\aAuth.V1\xca\x02\aAuth\\V1\xe2\x02\x13Auth\\V1\\GPBMetadata\xea\x02\bAuth::V1b\x06proto3"
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"L\n" +
+	"\x1aRotateClientSecretResponse\x12.\n" +
+	"\x06client\x18\x01 \x01(\v2\x16.vg.iam.auth.v1.ClientR\x06client2\xe4\x06\n" +
+	"\tClientAPI\x12\x87\x01\n" +
+	"\fCreateClient\x12#.vg.iam.auth.v1.CreateClientRequest\x1a$.vg.iam.auth.v1.CreateClientResponse\",\x82\xd3\xe4\x93\x02&:\x06clientb\x06client\"\x14/internal/v1/clients\x12\x87\x01\n" +
+	"\rGetClientByID\x12$.vg.iam.auth.v1.GetClientByIDRequest\x1a%.vg.iam.auth.v1.GetClientByIDResponse\")\x82\xd3\xe4\x93\x02#b\x06client\x12\x19/internal/v1/clients/{id}\x12\x98\x01\n" +
+	"\x10UpdateClientByID\x12'.vg.iam.auth.v1.UpdateClientByIDRequest\x1a(.vg.iam.auth.v1.UpdateClientByIDResponse\"1\x82\xd3\xe4\x93\x02+:\x06clientb\x06client\x1a\x19/internal/v1/clients/{id}\x12\x88\x01\n" +
+	"\x10DeleteClientByID\x12'.vg.iam.auth.v1.DeleteClientByIDRequest\x1a(.vg.iam.auth.v1.DeleteClientByIDResponse\"!\x82\xd3\xe4\x93\x02\x1b*\x19/internal/v1/clients/{id}\x12t\n" +
+	"\vListClients\x12\".vg.iam.auth.v1.ListClientsRequest\x1a#.vg.iam.auth.v1.ListClientsResponse\"\x1c\x82\xd3\xe4\x93\x02\x16\x12\x14/internal/v1/clients\x12\xa6\x01\n" +
+	"\x12RotateClientSecret\x12).vg.iam.auth.v1.RotateClientSecretRequest\x1a*.vg.iam.auth.v1.RotateClientSecretResponse\"9\x82\xd3\xe4\x93\x023:\x01*b\x06client\"&/internal/v1/clients/{id}:rotateSecretB\xc4\x01\n" +
+	"\x12com.vg.iam.auth.v1B\x0eClientApiProtoP\x01ZCgithub.com/versegeek/shared-generated/go/grpc/vg/iam/auth/v1;authv1\xa2\x02\x03VIA\xaa\x02\x0eVg.Iam.Auth.V1\xca\x02\x0eVg\\Iam\\Auth\\V1\xe2\x02\x1aVg\\Iam\\Auth\\V1\\GPBMetadata\xea\x02\x11Vg::Iam::Auth::V1b\x06proto3"
 
 var (
-	file_auth_v1_client_api_proto_rawDescOnce sync.Once
-	file_auth_v1_client_api_proto_rawDescData []byte
+	file_vg_iam_auth_v1_client_api_proto_rawDescOnce sync.Once
+	file_vg_iam_auth_v1_client_api_proto_rawDescData []byte
 )
 
-func file_auth_v1_client_api_proto_rawDescGZIP() []byte {
-	file_auth_v1_client_api_proto_rawDescOnce.Do(func() {
-		file_auth_v1_client_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_auth_v1_client_api_proto_rawDesc), len(file_auth_v1_client_api_proto_rawDesc)))
+func file_vg_iam_auth_v1_client_api_proto_rawDescGZIP() []byte {
+	file_vg_iam_auth_v1_client_api_proto_rawDescOnce.Do(func() {
+		file_vg_iam_auth_v1_client_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_client_api_proto_rawDesc), len(file_vg_iam_auth_v1_client_api_proto_rawDesc)))
 	})
-	return file_auth_v1_client_api_proto_rawDescData
+	return file_vg_iam_auth_v1_client_api_proto_rawDescData
 }
 
-var file_auth_v1_client_api_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
-var file_auth_v1_client_api_proto_goTypes = []any{
-	(*CreateClientRequest)(nil),        // 0: auth.v1.CreateClientRequest
-	(*CreateClientResponse)(nil),       // 1: auth.v1.CreateClientResponse
-	(*GetClientByIDRequest)(nil),       // 2: auth.v1.GetClientByIDRequest
-	(*GetClientByIDResponse)(nil),      // 3: auth.v1.GetClientByIDResponse
-	(*UpdateClientByIDRequest)(nil),    // 4: auth.v1.UpdateClientByIDRequest
-	(*UpdateClientByIDResponse)(nil),   // 5: auth.v1.UpdateClientByIDResponse
-	(*DeleteClientByIDRequest)(nil),    // 6: auth.v1.DeleteClientByIDRequest
-	(*DeleteClientByIDResponse)(nil),   // 7: auth.v1.DeleteClientByIDResponse
-	(*ListClientsRequest)(nil),         // 8: auth.v1.ListClientsRequest
-	(*ListClientsResponse)(nil),        // 9: auth.v1.ListClientsResponse
-	(*RotateClientSecretRequest)(nil),  // 10: auth.v1.RotateClientSecretRequest
-	(*RotateClientSecretResponse)(nil), // 11: auth.v1.RotateClientSecretResponse
-	(*Client)(nil),                     // 12: auth.v1.Client
+var file_vg_iam_auth_v1_client_api_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
+var file_vg_iam_auth_v1_client_api_proto_goTypes = []any{
+	(*CreateClientRequest)(nil),        // 0: vg.iam.auth.v1.CreateClientRequest
+	(*CreateClientResponse)(nil),       // 1: vg.iam.auth.v1.CreateClientResponse
+	(*GetClientByIDRequest)(nil),       // 2: vg.iam.auth.v1.GetClientByIDRequest
+	(*GetClientByIDResponse)(nil),      // 3: vg.iam.auth.v1.GetClientByIDResponse
+	(*UpdateClientByIDRequest)(nil),    // 4: vg.iam.auth.v1.UpdateClientByIDRequest
+	(*UpdateClientByIDResponse)(nil),   // 5: vg.iam.auth.v1.UpdateClientByIDResponse
+	(*DeleteClientByIDRequest)(nil),    // 6: vg.iam.auth.v1.DeleteClientByIDRequest
+	(*DeleteClientByIDResponse)(nil),   // 7: vg.iam.auth.v1.DeleteClientByIDResponse
+	(*ListClientsRequest)(nil),         // 8: vg.iam.auth.v1.ListClientsRequest
+	(*ListClientsResponse)(nil),        // 9: vg.iam.auth.v1.ListClientsResponse
+	(*RotateClientSecretRequest)(nil),  // 10: vg.iam.auth.v1.RotateClientSecretRequest
+	(*RotateClientSecretResponse)(nil), // 11: vg.iam.auth.v1.RotateClientSecretResponse
+	(*Client)(nil),                     // 12: vg.iam.auth.v1.Client
 }
-var file_auth_v1_client_api_proto_depIdxs = []int32{
-	12, // 0: auth.v1.CreateClientRequest.client:type_name -> auth.v1.Client
-	12, // 1: auth.v1.CreateClientResponse.client:type_name -> auth.v1.Client
-	12, // 2: auth.v1.GetClientByIDResponse.client:type_name -> auth.v1.Client
-	12, // 3: auth.v1.UpdateClientByIDRequest.client:type_name -> auth.v1.Client
-	12, // 4: auth.v1.UpdateClientByIDResponse.client:type_name -> auth.v1.Client
-	12, // 5: auth.v1.ListClientsResponse.clients:type_name -> auth.v1.Client
-	12, // 6: auth.v1.RotateClientSecretResponse.client:type_name -> auth.v1.Client
-	0,  // 7: auth.v1.ClientAPI.CreateClient:input_type -> auth.v1.CreateClientRequest
-	2,  // 8: auth.v1.ClientAPI.GetClientByID:input_type -> auth.v1.GetClientByIDRequest
-	4,  // 9: auth.v1.ClientAPI.UpdateClientByID:input_type -> auth.v1.UpdateClientByIDRequest
-	6,  // 10: auth.v1.ClientAPI.DeleteClientByID:input_type -> auth.v1.DeleteClientByIDRequest
-	8,  // 11: auth.v1.ClientAPI.ListClients:input_type -> auth.v1.ListClientsRequest
-	10, // 12: auth.v1.ClientAPI.RotateClientSecret:input_type -> auth.v1.RotateClientSecretRequest
-	1,  // 13: auth.v1.ClientAPI.CreateClient:output_type -> auth.v1.CreateClientResponse
-	3,  // 14: auth.v1.ClientAPI.GetClientByID:output_type -> auth.v1.GetClientByIDResponse
-	5,  // 15: auth.v1.ClientAPI.UpdateClientByID:output_type -> auth.v1.UpdateClientByIDResponse
-	7,  // 16: auth.v1.ClientAPI.DeleteClientByID:output_type -> auth.v1.DeleteClientByIDResponse
-	9,  // 17: auth.v1.ClientAPI.ListClients:output_type -> auth.v1.ListClientsResponse
-	11, // 18: auth.v1.ClientAPI.RotateClientSecret:output_type -> auth.v1.RotateClientSecretResponse
+var file_vg_iam_auth_v1_client_api_proto_depIdxs = []int32{
+	12, // 0: vg.iam.auth.v1.CreateClientRequest.client:type_name -> vg.iam.auth.v1.Client
+	12, // 1: vg.iam.auth.v1.CreateClientResponse.client:type_name -> vg.iam.auth.v1.Client
+	12, // 2: vg.iam.auth.v1.GetClientByIDResponse.client:type_name -> vg.iam.auth.v1.Client
+	12, // 3: vg.iam.auth.v1.UpdateClientByIDRequest.client:type_name -> vg.iam.auth.v1.Client
+	12, // 4: vg.iam.auth.v1.UpdateClientByIDResponse.client:type_name -> vg.iam.auth.v1.Client
+	12, // 5: vg.iam.auth.v1.ListClientsResponse.clients:type_name -> vg.iam.auth.v1.Client
+	12, // 6: vg.iam.auth.v1.RotateClientSecretResponse.client:type_name -> vg.iam.auth.v1.Client
+	0,  // 7: vg.iam.auth.v1.ClientAPI.CreateClient:input_type -> vg.iam.auth.v1.CreateClientRequest
+	2,  // 8: vg.iam.auth.v1.ClientAPI.GetClientByID:input_type -> vg.iam.auth.v1.GetClientByIDRequest
+	4,  // 9: vg.iam.auth.v1.ClientAPI.UpdateClientByID:input_type -> vg.iam.auth.v1.UpdateClientByIDRequest
+	6,  // 10: vg.iam.auth.v1.ClientAPI.DeleteClientByID:input_type -> vg.iam.auth.v1.DeleteClientByIDRequest
+	8,  // 11: vg.iam.auth.v1.ClientAPI.ListClients:input_type -> vg.iam.auth.v1.ListClientsRequest
+	10, // 12: vg.iam.auth.v1.ClientAPI.RotateClientSecret:input_type -> vg.iam.auth.v1.RotateClientSecretRequest
+	1,  // 13: vg.iam.auth.v1.ClientAPI.CreateClient:output_type -> vg.iam.auth.v1.CreateClientResponse
+	3,  // 14: vg.iam.auth.v1.ClientAPI.GetClientByID:output_type -> vg.iam.auth.v1.GetClientByIDResponse
+	5,  // 15: vg.iam.auth.v1.ClientAPI.UpdateClientByID:output_type -> vg.iam.auth.v1.UpdateClientByIDResponse
+	7,  // 16: vg.iam.auth.v1.ClientAPI.DeleteClientByID:output_type -> vg.iam.auth.v1.DeleteClientByIDResponse
+	9,  // 17: vg.iam.auth.v1.ClientAPI.ListClients:output_type -> vg.iam.auth.v1.ListClientsResponse
+	11, // 18: vg.iam.auth.v1.ClientAPI.RotateClientSecret:output_type -> vg.iam.auth.v1.RotateClientSecretResponse
 	13, // [13:19] is the sub-list for method output_type
 	7,  // [7:13] is the sub-list for method input_type
 	7,  // [7:7] is the sub-list for extension type_name
@@ -672,27 +672,27 @@ var file_auth_v1_client_api_proto_depIdxs = []int32{
 	0,  // [0:7] is the sub-list for field type_name
 }
 
-func init() { file_auth_v1_client_api_proto_init() }
-func file_auth_v1_client_api_proto_init() {
-	if File_auth_v1_client_api_proto != nil {
+func init() { file_vg_iam_auth_v1_client_api_proto_init() }
+func file_vg_iam_auth_v1_client_api_proto_init() {
+	if File_vg_iam_auth_v1_client_api_proto != nil {
 		return
 	}
-	file_auth_v1_client_proto_init()
+	file_vg_iam_auth_v1_client_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_auth_v1_client_api_proto_rawDesc), len(file_auth_v1_client_api_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_client_api_proto_rawDesc), len(file_vg_iam_auth_v1_client_api_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   12,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_auth_v1_client_api_proto_goTypes,
-		DependencyIndexes: file_auth_v1_client_api_proto_depIdxs,
-		MessageInfos:      file_auth_v1_client_api_proto_msgTypes,
+		GoTypes:           file_vg_iam_auth_v1_client_api_proto_goTypes,
+		DependencyIndexes: file_vg_iam_auth_v1_client_api_proto_depIdxs,
+		MessageInfos:      file_vg_iam_auth_v1_client_api_proto_msgTypes,
 	}.Build()
-	File_auth_v1_client_api_proto = out.File
-	file_auth_v1_client_api_proto_goTypes = nil
-	file_auth_v1_client_api_proto_depIdxs = nil
+	File_vg_iam_auth_v1_client_api_proto = out.File
+	file_vg_iam_auth_v1_client_api_proto_goTypes = nil
+	file_vg_iam_auth_v1_client_api_proto_depIdxs = nil
 }

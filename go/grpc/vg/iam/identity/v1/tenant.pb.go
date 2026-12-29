@@ -2,12 +2,12 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: identity/v1/tenant.proto
+// source: vg/iam/identity/v1/tenant.proto
 
 package identityv1
 
 import (
-	v1 "github.com/versegeek/shared-generated/go/grpc/common/v1"
+	v1 "github.com/versegeek/shared-generated/go/grpc/vg/shared/v1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -59,11 +59,11 @@ func (x TenantStatus) String() string {
 }
 
 func (TenantStatus) Descriptor() protoreflect.EnumDescriptor {
-	return file_identity_v1_tenant_proto_enumTypes[0].Descriptor()
+	return file_vg_iam_identity_v1_tenant_proto_enumTypes[0].Descriptor()
 }
 
 func (TenantStatus) Type() protoreflect.EnumType {
-	return &file_identity_v1_tenant_proto_enumTypes[0]
+	return &file_vg_iam_identity_v1_tenant_proto_enumTypes[0]
 }
 
 func (x TenantStatus) Number() protoreflect.EnumNumber {
@@ -72,7 +72,7 @@ func (x TenantStatus) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use TenantStatus.Descriptor instead.
 func (TenantStatus) EnumDescriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_tenant_proto_rawDescGZIP(), []int{0}
 }
 
 // Tenant is the isolation boundary for users, OAuth clients, IdPs, roles, and
@@ -87,7 +87,7 @@ type Tenant struct {
 	Name string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`
 	// Sign-in and token issuance require ACTIVE. Unspecified means ACTIVE on
 	// create and keeps the current status on update.
-	Status TenantStatus `protobuf:"varint,3,opt,name=status,proto3,enum=identity.v1.TenantStatus" json:"status,omitempty"`
+	Status TenantStatus `protobuf:"varint,3,opt,name=status,proto3,enum=vg.iam.identity.v1.TenantStatus" json:"status,omitempty"`
 	// Whether users can register themselves, e.g. on their first sign-in with an
 	// external IdP. Typical for consumer (toC) tenants; when false (the proto
 	// default), users must be created by an administrator.
@@ -100,7 +100,7 @@ type Tenant struct {
 
 func (x *Tenant) Reset() {
 	*x = Tenant{}
-	mi := &file_identity_v1_tenant_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_tenant_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -112,7 +112,7 @@ func (x *Tenant) String() string {
 func (*Tenant) ProtoMessage() {}
 
 func (x *Tenant) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_tenant_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_tenant_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -125,7 +125,7 @@ func (x *Tenant) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Tenant.ProtoReflect.Descriptor instead.
 func (*Tenant) Descriptor() ([]byte, []int) {
-	return file_identity_v1_tenant_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_tenant_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Tenant) GetId() string {
@@ -163,45 +163,45 @@ func (x *Tenant) GetMeta() *v1.Meta {
 	return nil
 }
 
-var File_identity_v1_tenant_proto protoreflect.FileDescriptor
+var File_vg_iam_identity_v1_tenant_proto protoreflect.FileDescriptor
 
-const file_identity_v1_tenant_proto_rawDesc = "" +
+const file_vg_iam_identity_v1_tenant_proto_rawDesc = "" +
 	"\n" +
-	"\x18identity/v1/tenant.proto\x12\videntity.v1\x1a\x14common/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xc7\x01\n" +
+	"\x1fvg/iam/identity/v1/tenant.proto\x12\x12vg.iam.identity.v1\x1a\x17vg/shared/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xd1\x01\n" +
 	"\x06Tenant\x12\x15\n" +
 	"\x02id\x18\x01 \x01(\tB\x05\xe2A\x02\x02\x05R\x02id\x12\x18\n" +
-	"\x04name\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x04name\x121\n" +
-	"\x06status\x18\x03 \x01(\x0e2\x19.identity.v1.TenantStatusR\x06status\x12.\n" +
-	"\x13self_signup_enabled\x18\x04 \x01(\bR\x11selfSignupEnabled\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta*d\n" +
+	"\x04name\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x04name\x128\n" +
+	"\x06status\x18\x03 \x01(\x0e2 .vg.iam.identity.v1.TenantStatusR\x06status\x12.\n" +
+	"\x13self_signup_enabled\x18\x04 \x01(\bR\x11selfSignupEnabled\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta*d\n" +
 	"\fTenantStatus\x12\x1d\n" +
 	"\x19TENANT_STATUS_UNSPECIFIED\x10\x00\x12\x18\n" +
 	"\x14TENANT_STATUS_ACTIVE\x10\x01\x12\x1b\n" +
-	"\x17TENANT_STATUS_SUSPENDED\x10\x02B\xb1\x01\n" +
-	"\x0fcom.identity.v1B\vTenantProtoP\x01ZDgithub.com/versegeek/shared-generated/go/grpc/identity/v1;identityv1\xa2\x02\x03IXX\xaa\x02\vIdentity.V1\xca\x02\vIdentity\\V1\xe2\x02\x17Identity\\V1\\GPBMetadata\xea\x02\fIdentity::V1b\x06proto3"
+	"\x17TENANT_STATUS_SUSPENDED\x10\x02B\xdd\x01\n" +
+	"\x16com.vg.iam.identity.v1B\vTenantProtoP\x01ZKgithub.com/versegeek/shared-generated/go/grpc/vg/iam/identity/v1;identityv1\xa2\x02\x03VII\xaa\x02\x12Vg.Iam.Identity.V1\xca\x02\x12Vg\\Iam\\Identity\\V1\xe2\x02\x1eVg\\Iam\\Identity\\V1\\GPBMetadata\xea\x02\x15Vg::Iam::Identity::V1b\x06proto3"
 
 var (
-	file_identity_v1_tenant_proto_rawDescOnce sync.Once
-	file_identity_v1_tenant_proto_rawDescData []byte
+	file_vg_iam_identity_v1_tenant_proto_rawDescOnce sync.Once
+	file_vg_iam_identity_v1_tenant_proto_rawDescData []byte
 )
 
-func file_identity_v1_tenant_proto_rawDescGZIP() []byte {
-	file_identity_v1_tenant_proto_rawDescOnce.Do(func() {
-		file_identity_v1_tenant_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_identity_v1_tenant_proto_rawDesc), len(file_identity_v1_tenant_proto_rawDesc)))
+func file_vg_iam_identity_v1_tenant_proto_rawDescGZIP() []byte {
+	file_vg_iam_identity_v1_tenant_proto_rawDescOnce.Do(func() {
+		file_vg_iam_identity_v1_tenant_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_tenant_proto_rawDesc), len(file_vg_iam_identity_v1_tenant_proto_rawDesc)))
 	})
-	return file_identity_v1_tenant_proto_rawDescData
+	return file_vg_iam_identity_v1_tenant_proto_rawDescData
 }
 
-var file_identity_v1_tenant_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_identity_v1_tenant_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
-var file_identity_v1_tenant_proto_goTypes = []any{
-	(TenantStatus)(0), // 0: identity.v1.TenantStatus
-	(*Tenant)(nil),    // 1: identity.v1.Tenant
-	(*v1.Meta)(nil),   // 2: common.v1.Meta
+var file_vg_iam_identity_v1_tenant_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_vg_iam_identity_v1_tenant_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
+var file_vg_iam_identity_v1_tenant_proto_goTypes = []any{
+	(TenantStatus)(0), // 0: vg.iam.identity.v1.TenantStatus
+	(*Tenant)(nil),    // 1: vg.iam.identity.v1.Tenant
+	(*v1.Meta)(nil),   // 2: vg.shared.v1.Meta
 }
-var file_identity_v1_tenant_proto_depIdxs = []int32{
-	0, // 0: identity.v1.Tenant.status:type_name -> identity.v1.TenantStatus
-	2, // 1: identity.v1.Tenant.meta:type_name -> common.v1.Meta
+var file_vg_iam_identity_v1_tenant_proto_depIdxs = []int32{
+	0, // 0: vg.iam.identity.v1.Tenant.status:type_name -> vg.iam.identity.v1.TenantStatus
+	2, // 1: vg.iam.identity.v1.Tenant.meta:type_name -> vg.shared.v1.Meta
 	2, // [2:2] is the sub-list for method output_type
 	2, // [2:2] is the sub-list for method input_type
 	2, // [2:2] is the sub-list for extension type_name
@@ -209,27 +209,27 @@ var file_identity_v1_tenant_proto_depIdxs = []int32{
 	0, // [0:2] is the sub-list for field type_name
 }
 
-func init() { file_identity_v1_tenant_proto_init() }
-func file_identity_v1_tenant_proto_init() {
-	if File_identity_v1_tenant_proto != nil {
+func init() { file_vg_iam_identity_v1_tenant_proto_init() }
+func file_vg_iam_identity_v1_tenant_proto_init() {
+	if File_vg_iam_identity_v1_tenant_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_identity_v1_tenant_proto_rawDesc), len(file_identity_v1_tenant_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_tenant_proto_rawDesc), len(file_vg_iam_identity_v1_tenant_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   1,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_identity_v1_tenant_proto_goTypes,
-		DependencyIndexes: file_identity_v1_tenant_proto_depIdxs,
-		EnumInfos:         file_identity_v1_tenant_proto_enumTypes,
-		MessageInfos:      file_identity_v1_tenant_proto_msgTypes,
+		GoTypes:           file_vg_iam_identity_v1_tenant_proto_goTypes,
+		DependencyIndexes: file_vg_iam_identity_v1_tenant_proto_depIdxs,
+		EnumInfos:         file_vg_iam_identity_v1_tenant_proto_enumTypes,
+		MessageInfos:      file_vg_iam_identity_v1_tenant_proto_msgTypes,
 	}.Build()
-	File_identity_v1_tenant_proto = out.File
-	file_identity_v1_tenant_proto_goTypes = nil
-	file_identity_v1_tenant_proto_depIdxs = nil
+	File_vg_iam_identity_v1_tenant_proto = out.File
+	file_vg_iam_identity_v1_tenant_proto_goTypes = nil
+	file_vg_iam_identity_v1_tenant_proto_depIdxs = nil
 }

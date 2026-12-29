@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: identity/v1/role_api.proto
+// source: vg/iam/identity/v1/role_api.proto
 
 package identityv1
 
@@ -31,7 +31,7 @@ type CreateRoleRequest struct {
 
 func (x *CreateRoleRequest) Reset() {
 	*x = CreateRoleRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -43,7 +43,7 @@ func (x *CreateRoleRequest) String() string {
 func (*CreateRoleRequest) ProtoMessage() {}
 
 func (x *CreateRoleRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -56,7 +56,7 @@ func (x *CreateRoleRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateRoleRequest.ProtoReflect.Descriptor instead.
 func (*CreateRoleRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *CreateRoleRequest) GetRole() *Role {
@@ -75,7 +75,7 @@ type CreateRoleResponse struct {
 
 func (x *CreateRoleResponse) Reset() {
 	*x = CreateRoleResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -87,7 +87,7 @@ func (x *CreateRoleResponse) String() string {
 func (*CreateRoleResponse) ProtoMessage() {}
 
 func (x *CreateRoleResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -100,7 +100,7 @@ func (x *CreateRoleResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateRoleResponse.ProtoReflect.Descriptor instead.
 func (*CreateRoleResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *CreateRoleResponse) GetRole() *Role {
@@ -119,7 +119,7 @@ type GetRoleByIDRequest struct {
 
 func (x *GetRoleByIDRequest) Reset() {
 	*x = GetRoleByIDRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -131,7 +131,7 @@ func (x *GetRoleByIDRequest) String() string {
 func (*GetRoleByIDRequest) ProtoMessage() {}
 
 func (x *GetRoleByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -144,7 +144,7 @@ func (x *GetRoleByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetRoleByIDRequest.ProtoReflect.Descriptor instead.
 func (*GetRoleByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *GetRoleByIDRequest) GetId() string {
@@ -163,7 +163,7 @@ type GetRoleByIDResponse struct {
 
 func (x *GetRoleByIDResponse) Reset() {
 	*x = GetRoleByIDResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[3]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -175,7 +175,7 @@ func (x *GetRoleByIDResponse) String() string {
 func (*GetRoleByIDResponse) ProtoMessage() {}
 
 func (x *GetRoleByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[3]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -188,7 +188,7 @@ func (x *GetRoleByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetRoleByIDResponse.ProtoReflect.Descriptor instead.
 func (*GetRoleByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{3}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *GetRoleByIDResponse) GetRole() *Role {
@@ -208,7 +208,7 @@ type UpdateRoleByIDRequest struct {
 
 func (x *UpdateRoleByIDRequest) Reset() {
 	*x = UpdateRoleByIDRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[4]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -220,7 +220,7 @@ func (x *UpdateRoleByIDRequest) String() string {
 func (*UpdateRoleByIDRequest) ProtoMessage() {}
 
 func (x *UpdateRoleByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[4]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -233,7 +233,7 @@ func (x *UpdateRoleByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateRoleByIDRequest.ProtoReflect.Descriptor instead.
 func (*UpdateRoleByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{4}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *UpdateRoleByIDRequest) GetId() string {
@@ -259,7 +259,7 @@ type UpdateRoleByIDResponse struct {
 
 func (x *UpdateRoleByIDResponse) Reset() {
 	*x = UpdateRoleByIDResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[5]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -271,7 +271,7 @@ func (x *UpdateRoleByIDResponse) String() string {
 func (*UpdateRoleByIDResponse) ProtoMessage() {}
 
 func (x *UpdateRoleByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[5]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -284,7 +284,7 @@ func (x *UpdateRoleByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateRoleByIDResponse.ProtoReflect.Descriptor instead.
 func (*UpdateRoleByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{5}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *UpdateRoleByIDResponse) GetRole() *Role {
@@ -303,7 +303,7 @@ type DeleteRoleByIDRequest struct {
 
 func (x *DeleteRoleByIDRequest) Reset() {
 	*x = DeleteRoleByIDRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[6]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -315,7 +315,7 @@ func (x *DeleteRoleByIDRequest) String() string {
 func (*DeleteRoleByIDRequest) ProtoMessage() {}
 
 func (x *DeleteRoleByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[6]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -328,7 +328,7 @@ func (x *DeleteRoleByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteRoleByIDRequest.ProtoReflect.Descriptor instead.
 func (*DeleteRoleByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{6}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *DeleteRoleByIDRequest) GetId() string {
@@ -346,7 +346,7 @@ type DeleteRoleByIDResponse struct {
 
 func (x *DeleteRoleByIDResponse) Reset() {
 	*x = DeleteRoleByIDResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[7]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -358,7 +358,7 @@ func (x *DeleteRoleByIDResponse) String() string {
 func (*DeleteRoleByIDResponse) ProtoMessage() {}
 
 func (x *DeleteRoleByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[7]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -371,7 +371,7 @@ func (x *DeleteRoleByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteRoleByIDResponse.ProtoReflect.Descriptor instead.
 func (*DeleteRoleByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{7}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{7}
 }
 
 type ListRolesRequest struct {
@@ -385,7 +385,7 @@ type ListRolesRequest struct {
 
 func (x *ListRolesRequest) Reset() {
 	*x = ListRolesRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[8]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -397,7 +397,7 @@ func (x *ListRolesRequest) String() string {
 func (*ListRolesRequest) ProtoMessage() {}
 
 func (x *ListRolesRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[8]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -410,7 +410,7 @@ func (x *ListRolesRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListRolesRequest.ProtoReflect.Descriptor instead.
 func (*ListRolesRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{8}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListRolesRequest) GetTenantId() string {
@@ -444,7 +444,7 @@ type ListRolesResponse struct {
 
 func (x *ListRolesResponse) Reset() {
 	*x = ListRolesResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[9]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -456,7 +456,7 @@ func (x *ListRolesResponse) String() string {
 func (*ListRolesResponse) ProtoMessage() {}
 
 func (x *ListRolesResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[9]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -469,7 +469,7 @@ func (x *ListRolesResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListRolesResponse.ProtoReflect.Descriptor instead.
 func (*ListRolesResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{9}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListRolesResponse) GetRoles() []*Role {
@@ -495,7 +495,7 @@ type CreatePermissionRequest struct {
 
 func (x *CreatePermissionRequest) Reset() {
 	*x = CreatePermissionRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[10]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -507,7 +507,7 @@ func (x *CreatePermissionRequest) String() string {
 func (*CreatePermissionRequest) ProtoMessage() {}
 
 func (x *CreatePermissionRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[10]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -520,7 +520,7 @@ func (x *CreatePermissionRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreatePermissionRequest.ProtoReflect.Descriptor instead.
 func (*CreatePermissionRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{10}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *CreatePermissionRequest) GetPermission() *Permission {
@@ -539,7 +539,7 @@ type CreatePermissionResponse struct {
 
 func (x *CreatePermissionResponse) Reset() {
 	*x = CreatePermissionResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[11]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -551,7 +551,7 @@ func (x *CreatePermissionResponse) String() string {
 func (*CreatePermissionResponse) ProtoMessage() {}
 
 func (x *CreatePermissionResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[11]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -564,7 +564,7 @@ func (x *CreatePermissionResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreatePermissionResponse.ProtoReflect.Descriptor instead.
 func (*CreatePermissionResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{11}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *CreatePermissionResponse) GetPermission() *Permission {
@@ -583,7 +583,7 @@ type GetPermissionByIDRequest struct {
 
 func (x *GetPermissionByIDRequest) Reset() {
 	*x = GetPermissionByIDRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[12]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -595,7 +595,7 @@ func (x *GetPermissionByIDRequest) String() string {
 func (*GetPermissionByIDRequest) ProtoMessage() {}
 
 func (x *GetPermissionByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[12]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -608,7 +608,7 @@ func (x *GetPermissionByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetPermissionByIDRequest.ProtoReflect.Descriptor instead.
 func (*GetPermissionByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{12}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *GetPermissionByIDRequest) GetId() string {
@@ -627,7 +627,7 @@ type GetPermissionByIDResponse struct {
 
 func (x *GetPermissionByIDResponse) Reset() {
 	*x = GetPermissionByIDResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[13]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -639,7 +639,7 @@ func (x *GetPermissionByIDResponse) String() string {
 func (*GetPermissionByIDResponse) ProtoMessage() {}
 
 func (x *GetPermissionByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[13]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -652,7 +652,7 @@ func (x *GetPermissionByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetPermissionByIDResponse.ProtoReflect.Descriptor instead.
 func (*GetPermissionByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{13}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *GetPermissionByIDResponse) GetPermission() *Permission {
@@ -671,7 +671,7 @@ type DeletePermissionByIDRequest struct {
 
 func (x *DeletePermissionByIDRequest) Reset() {
 	*x = DeletePermissionByIDRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[14]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -683,7 +683,7 @@ func (x *DeletePermissionByIDRequest) String() string {
 func (*DeletePermissionByIDRequest) ProtoMessage() {}
 
 func (x *DeletePermissionByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[14]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -696,7 +696,7 @@ func (x *DeletePermissionByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeletePermissionByIDRequest.ProtoReflect.Descriptor instead.
 func (*DeletePermissionByIDRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{14}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *DeletePermissionByIDRequest) GetId() string {
@@ -714,7 +714,7 @@ type DeletePermissionByIDResponse struct {
 
 func (x *DeletePermissionByIDResponse) Reset() {
 	*x = DeletePermissionByIDResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[15]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -726,7 +726,7 @@ func (x *DeletePermissionByIDResponse) String() string {
 func (*DeletePermissionByIDResponse) ProtoMessage() {}
 
 func (x *DeletePermissionByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[15]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -739,7 +739,7 @@ func (x *DeletePermissionByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeletePermissionByIDResponse.ProtoReflect.Descriptor instead.
 func (*DeletePermissionByIDResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{15}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{15}
 }
 
 type ListPermissionsRequest struct {
@@ -754,7 +754,7 @@ type ListPermissionsRequest struct {
 
 func (x *ListPermissionsRequest) Reset() {
 	*x = ListPermissionsRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[16]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -766,7 +766,7 @@ func (x *ListPermissionsRequest) String() string {
 func (*ListPermissionsRequest) ProtoMessage() {}
 
 func (x *ListPermissionsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[16]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -779,7 +779,7 @@ func (x *ListPermissionsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPermissionsRequest.ProtoReflect.Descriptor instead.
 func (*ListPermissionsRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{16}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *ListPermissionsRequest) GetTenantId() string {
@@ -820,7 +820,7 @@ type ListPermissionsResponse struct {
 
 func (x *ListPermissionsResponse) Reset() {
 	*x = ListPermissionsResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[17]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -832,7 +832,7 @@ func (x *ListPermissionsResponse) String() string {
 func (*ListPermissionsResponse) ProtoMessage() {}
 
 func (x *ListPermissionsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[17]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -845,7 +845,7 @@ func (x *ListPermissionsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListPermissionsResponse.ProtoReflect.Descriptor instead.
 func (*ListPermissionsResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{17}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *ListPermissionsResponse) GetPermissions() []*Permission {
@@ -877,7 +877,7 @@ type AssignRoleRequest struct {
 
 func (x *AssignRoleRequest) Reset() {
 	*x = AssignRoleRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[18]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -889,7 +889,7 @@ func (x *AssignRoleRequest) String() string {
 func (*AssignRoleRequest) ProtoMessage() {}
 
 func (x *AssignRoleRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[18]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -902,7 +902,7 @@ func (x *AssignRoleRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AssignRoleRequest.ProtoReflect.Descriptor instead.
 func (*AssignRoleRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{18}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *AssignRoleRequest) GetUserId() string {
@@ -942,7 +942,7 @@ type AssignRoleResponse struct {
 
 func (x *AssignRoleResponse) Reset() {
 	*x = AssignRoleResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[19]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[19]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -954,7 +954,7 @@ func (x *AssignRoleResponse) String() string {
 func (*AssignRoleResponse) ProtoMessage() {}
 
 func (x *AssignRoleResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[19]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[19]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -967,7 +967,7 @@ func (x *AssignRoleResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AssignRoleResponse.ProtoReflect.Descriptor instead.
 func (*AssignRoleResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{19}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *AssignRoleResponse) GetRoleBinding() *RoleBinding {
@@ -986,7 +986,7 @@ type RevokeRoleRequest struct {
 
 func (x *RevokeRoleRequest) Reset() {
 	*x = RevokeRoleRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[20]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[20]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -998,7 +998,7 @@ func (x *RevokeRoleRequest) String() string {
 func (*RevokeRoleRequest) ProtoMessage() {}
 
 func (x *RevokeRoleRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[20]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[20]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1011,7 +1011,7 @@ func (x *RevokeRoleRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RevokeRoleRequest.ProtoReflect.Descriptor instead.
 func (*RevokeRoleRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{20}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *RevokeRoleRequest) GetId() string {
@@ -1029,7 +1029,7 @@ type RevokeRoleResponse struct {
 
 func (x *RevokeRoleResponse) Reset() {
 	*x = RevokeRoleResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[21]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[21]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1041,7 +1041,7 @@ func (x *RevokeRoleResponse) String() string {
 func (*RevokeRoleResponse) ProtoMessage() {}
 
 func (x *RevokeRoleResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[21]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[21]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1054,7 +1054,7 @@ func (x *RevokeRoleResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RevokeRoleResponse.ProtoReflect.Descriptor instead.
 func (*RevokeRoleResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{21}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{21}
 }
 
 type ListRoleBindingsRequest struct {
@@ -1070,7 +1070,7 @@ type ListRoleBindingsRequest struct {
 
 func (x *ListRoleBindingsRequest) Reset() {
 	*x = ListRoleBindingsRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[22]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[22]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1082,7 +1082,7 @@ func (x *ListRoleBindingsRequest) String() string {
 func (*ListRoleBindingsRequest) ProtoMessage() {}
 
 func (x *ListRoleBindingsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[22]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[22]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1095,7 +1095,7 @@ func (x *ListRoleBindingsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListRoleBindingsRequest.ProtoReflect.Descriptor instead.
 func (*ListRoleBindingsRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{22}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *ListRoleBindingsRequest) GetUserId() string {
@@ -1143,7 +1143,7 @@ type ListRoleBindingsResponse struct {
 
 func (x *ListRoleBindingsResponse) Reset() {
 	*x = ListRoleBindingsResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[23]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[23]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1155,7 +1155,7 @@ func (x *ListRoleBindingsResponse) String() string {
 func (*ListRoleBindingsResponse) ProtoMessage() {}
 
 func (x *ListRoleBindingsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[23]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[23]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1168,7 +1168,7 @@ func (x *ListRoleBindingsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListRoleBindingsResponse.ProtoReflect.Descriptor instead.
 func (*ListRoleBindingsResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{23}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{23}
 }
 
 func (x *ListRoleBindingsResponse) GetRoleBindings() []*RoleBinding {
@@ -1199,7 +1199,7 @@ type GetUserPermissionsRequest struct {
 
 func (x *GetUserPermissionsRequest) Reset() {
 	*x = GetUserPermissionsRequest{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[24]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[24]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1211,7 +1211,7 @@ func (x *GetUserPermissionsRequest) String() string {
 func (*GetUserPermissionsRequest) ProtoMessage() {}
 
 func (x *GetUserPermissionsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[24]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[24]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1224,7 +1224,7 @@ func (x *GetUserPermissionsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetUserPermissionsRequest.ProtoReflect.Descriptor instead.
 func (*GetUserPermissionsRequest) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{24}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{24}
 }
 
 func (x *GetUserPermissionsRequest) GetUserId() string {
@@ -1258,7 +1258,7 @@ type GetUserPermissionsResponse struct {
 
 func (x *GetUserPermissionsResponse) Reset() {
 	*x = GetUserPermissionsResponse{}
-	mi := &file_identity_v1_role_api_proto_msgTypes[25]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[25]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1270,7 +1270,7 @@ func (x *GetUserPermissionsResponse) String() string {
 func (*GetUserPermissionsResponse) ProtoMessage() {}
 
 func (x *GetUserPermissionsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_api_proto_msgTypes[25]
+	mi := &file_vg_iam_identity_v1_role_api_proto_msgTypes[25]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1283,7 +1283,7 @@ func (x *GetUserPermissionsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetUserPermissionsResponse.ProtoReflect.Descriptor instead.
 func (*GetUserPermissionsResponse) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_api_proto_rawDescGZIP(), []int{25}
+	return file_vg_iam_identity_v1_role_api_proto_rawDescGZIP(), []int{25}
 }
 
 func (x *GetUserPermissionsResponse) GetPermissions() []*Permission {
@@ -1293,24 +1293,24 @@ func (x *GetUserPermissionsResponse) GetPermissions() []*Permission {
 	return nil
 }
 
-var File_identity_v1_role_api_proto protoreflect.FileDescriptor
+var File_vg_iam_identity_v1_role_api_proto protoreflect.FileDescriptor
 
-const file_identity_v1_role_api_proto_rawDesc = "" +
+const file_vg_iam_identity_v1_role_api_proto_rawDesc = "" +
 	"\n" +
-	"\x1aidentity/v1/role_api.proto\x12\videntity.v1\x1a\x16identity/v1/role.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"@\n" +
-	"\x11CreateRoleRequest\x12+\n" +
-	"\x04role\x18\x01 \x01(\v2\x11.identity.v1.RoleB\x04\xe2A\x01\x02R\x04role\";\n" +
-	"\x12CreateRoleResponse\x12%\n" +
-	"\x04role\x18\x01 \x01(\v2\x11.identity.v1.RoleR\x04role\"*\n" +
+	"!vg/iam/identity/v1/role_api.proto\x12\x12vg.iam.identity.v1\x1a\x1dvg/iam/identity/v1/role.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"G\n" +
+	"\x11CreateRoleRequest\x122\n" +
+	"\x04role\x18\x01 \x01(\v2\x18.vg.iam.identity.v1.RoleB\x04\xe2A\x01\x02R\x04role\"B\n" +
+	"\x12CreateRoleResponse\x12,\n" +
+	"\x04role\x18\x01 \x01(\v2\x18.vg.iam.identity.v1.RoleR\x04role\"*\n" +
 	"\x12GetRoleByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"<\n" +
-	"\x13GetRoleByIDResponse\x12%\n" +
-	"\x04role\x18\x01 \x01(\v2\x11.identity.v1.RoleR\x04role\"Z\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"C\n" +
+	"\x13GetRoleByIDResponse\x12,\n" +
+	"\x04role\x18\x01 \x01(\v2\x18.vg.iam.identity.v1.RoleR\x04role\"a\n" +
 	"\x15UpdateRoleByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x12+\n" +
-	"\x04role\x18\x02 \x01(\v2\x11.identity.v1.RoleB\x04\xe2A\x01\x02R\x04role\"?\n" +
-	"\x16UpdateRoleByIDResponse\x12%\n" +
-	"\x04role\x18\x01 \x01(\v2\x11.identity.v1.RoleR\x04role\"-\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x122\n" +
+	"\x04role\x18\x02 \x01(\v2\x18.vg.iam.identity.v1.RoleB\x04\xe2A\x01\x02R\x04role\"F\n" +
+	"\x16UpdateRoleByIDResponse\x12,\n" +
+	"\x04role\x18\x01 \x01(\v2\x18.vg.iam.identity.v1.RoleR\x04role\"-\n" +
 	"\x15DeleteRoleByIDRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x18\n" +
 	"\x16DeleteRoleByIDResponse\"k\n" +
@@ -1318,23 +1318,23 @@ const file_identity_v1_role_api_proto_rawDesc = "" +
 	"\ttenant_id\x18\x01 \x01(\tR\btenantId\x12\x1b\n" +
 	"\tpage_size\x18\x02 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x03 \x01(\tR\tpageToken\"d\n" +
-	"\x11ListRolesResponse\x12'\n" +
-	"\x05roles\x18\x01 \x03(\v2\x11.identity.v1.RoleR\x05roles\x12&\n" +
-	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken\"X\n" +
-	"\x17CreatePermissionRequest\x12=\n" +
+	"page_token\x18\x03 \x01(\tR\tpageToken\"k\n" +
+	"\x11ListRolesResponse\x12.\n" +
+	"\x05roles\x18\x01 \x03(\v2\x18.vg.iam.identity.v1.RoleR\x05roles\x12&\n" +
+	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken\"_\n" +
+	"\x17CreatePermissionRequest\x12D\n" +
 	"\n" +
-	"permission\x18\x01 \x01(\v2\x17.identity.v1.PermissionB\x04\xe2A\x01\x02R\n" +
-	"permission\"S\n" +
-	"\x18CreatePermissionResponse\x127\n" +
+	"permission\x18\x01 \x01(\v2\x1e.vg.iam.identity.v1.PermissionB\x04\xe2A\x01\x02R\n" +
+	"permission\"Z\n" +
+	"\x18CreatePermissionResponse\x12>\n" +
 	"\n" +
-	"permission\x18\x01 \x01(\v2\x17.identity.v1.PermissionR\n" +
+	"permission\x18\x01 \x01(\v2\x1e.vg.iam.identity.v1.PermissionR\n" +
 	"permission\"0\n" +
 	"\x18GetPermissionByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"T\n" +
-	"\x19GetPermissionByIDResponse\x127\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"[\n" +
+	"\x19GetPermissionByIDResponse\x12>\n" +
 	"\n" +
-	"permission\x18\x01 \x01(\v2\x17.identity.v1.PermissionR\n" +
+	"permission\x18\x01 \x01(\v2\x1e.vg.iam.identity.v1.PermissionR\n" +
 	"permission\"3\n" +
 	"\x1bDeletePermissionByIDRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x1e\n" +
@@ -1344,17 +1344,17 @@ const file_identity_v1_role_api_proto_rawDesc = "" +
 	"\bresource\x18\x02 \x01(\tR\bresource\x12\x1b\n" +
 	"\tpage_size\x18\x03 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x04 \x01(\tR\tpageToken\"|\n" +
-	"\x17ListPermissionsResponse\x129\n" +
-	"\vpermissions\x18\x01 \x03(\v2\x17.identity.v1.PermissionR\vpermissions\x12&\n" +
+	"page_token\x18\x04 \x01(\tR\tpageToken\"\x83\x01\n" +
+	"\x17ListPermissionsResponse\x12@\n" +
+	"\vpermissions\x18\x01 \x03(\v2\x1e.vg.iam.identity.v1.PermissionR\vpermissions\x12&\n" +
 	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken\"\x9b\x01\n" +
 	"\x11AssignRoleRequest\x12\x1d\n" +
 	"\auser_id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x06userId\x12\x1d\n" +
 	"\arole_id\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x06roleId\x12!\n" +
 	"\ttenant_id\x18\x03 \x01(\tB\x04\xe2A\x01\x02R\btenantId\x12%\n" +
-	"\x0eresource_scope\x18\x04 \x01(\tR\rresourceScope\"Q\n" +
-	"\x12AssignRoleResponse\x12;\n" +
-	"\frole_binding\x18\x01 \x01(\v2\x18.identity.v1.RoleBindingR\vroleBinding\")\n" +
+	"\x0eresource_scope\x18\x04 \x01(\tR\rresourceScope\"X\n" +
+	"\x12AssignRoleResponse\x12B\n" +
+	"\frole_binding\x18\x01 \x01(\v2\x1f.vg.iam.identity.v1.RoleBindingR\vroleBinding\")\n" +
 	"\x11RevokeRoleRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x14\n" +
 	"\x12RevokeRoleResponse\"\xa4\x01\n" +
@@ -1364,124 +1364,124 @@ const file_identity_v1_role_api_proto_rawDesc = "" +
 	"\ttenant_id\x18\x03 \x01(\tR\btenantId\x12\x1b\n" +
 	"\tpage_size\x18\x04 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x05 \x01(\tR\tpageToken\"\x81\x01\n" +
-	"\x18ListRoleBindingsResponse\x12=\n" +
-	"\rrole_bindings\x18\x01 \x03(\v2\x18.identity.v1.RoleBindingR\froleBindings\x12&\n" +
+	"page_token\x18\x05 \x01(\tR\tpageToken\"\x88\x01\n" +
+	"\x18ListRoleBindingsResponse\x12D\n" +
+	"\rrole_bindings\x18\x01 \x03(\v2\x1f.vg.iam.identity.v1.RoleBindingR\froleBindings\x12&\n" +
 	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken\"~\n" +
 	"\x19GetUserPermissionsRequest\x12\x1d\n" +
 	"\auser_id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x06userId\x12\x1b\n" +
 	"\ttenant_id\x18\x02 \x01(\tR\btenantId\x12%\n" +
-	"\x0eresource_scope\x18\x03 \x01(\tR\rresourceScope\"W\n" +
-	"\x1aGetUserPermissionsResponse\x129\n" +
-	"\vpermissions\x18\x01 \x03(\v2\x17.identity.v1.PermissionR\vpermissions2\xe6\x04\n" +
-	"\aRoleAPI\x12u\n" +
+	"\x0eresource_scope\x18\x03 \x01(\tR\rresourceScope\"^\n" +
+	"\x1aGetUserPermissionsResponse\x12@\n" +
+	"\vpermissions\x18\x01 \x03(\v2\x1e.vg.iam.identity.v1.PermissionR\vpermissions2\xaf\x05\n" +
+	"\aRoleAPI\x12\x83\x01\n" +
 	"\n" +
-	"CreateRole\x12\x1e.identity.v1.CreateRoleRequest\x1a\x1f.identity.v1.CreateRoleResponse\"&\x82\xd3\xe4\x93\x02 :\x04roleb\x04role\"\x12/internal/v1/roles\x12w\n" +
-	"\vGetRoleByID\x12\x1f.identity.v1.GetRoleByIDRequest\x1a .identity.v1.GetRoleByIDResponse\"%\x82\xd3\xe4\x93\x02\x1fb\x04role\x12\x17/internal/v1/roles/{id}\x12\x86\x01\n" +
-	"\x0eUpdateRoleByID\x12\".identity.v1.UpdateRoleByIDRequest\x1a#.identity.v1.UpdateRoleByIDResponse\"+\x82\xd3\xe4\x93\x02%:\x04roleb\x04role\x1a\x17/internal/v1/roles/{id}\x12z\n" +
-	"\x0eDeleteRoleByID\x12\".identity.v1.DeleteRoleByIDRequest\x1a#.identity.v1.DeleteRoleByIDResponse\"\x1f\x82\xd3\xe4\x93\x02\x19*\x17/internal/v1/roles/{id}\x12f\n" +
-	"\tListRoles\x12\x1d.identity.v1.ListRolesRequest\x1a\x1e.identity.v1.ListRolesResponse\"\x1a\x82\xd3\xe4\x93\x02\x14\x12\x12/internal/v1/roles2\xd8\x04\n" +
-	"\rPermissionAPI\x12\x99\x01\n" +
-	"\x10CreatePermission\x12$.identity.v1.CreatePermissionRequest\x1a%.identity.v1.CreatePermissionResponse\"8\x82\xd3\xe4\x93\x022:\n" +
+	"CreateRole\x12%.vg.iam.identity.v1.CreateRoleRequest\x1a&.vg.iam.identity.v1.CreateRoleResponse\"&\x82\xd3\xe4\x93\x02 :\x04roleb\x04role\"\x12/internal/v1/roles\x12\x85\x01\n" +
+	"\vGetRoleByID\x12&.vg.iam.identity.v1.GetRoleByIDRequest\x1a'.vg.iam.identity.v1.GetRoleByIDResponse\"%\x82\xd3\xe4\x93\x02\x1fb\x04role\x12\x17/internal/v1/roles/{id}\x12\x94\x01\n" +
+	"\x0eUpdateRoleByID\x12).vg.iam.identity.v1.UpdateRoleByIDRequest\x1a*.vg.iam.identity.v1.UpdateRoleByIDResponse\"+\x82\xd3\xe4\x93\x02%:\x04roleb\x04role\x1a\x17/internal/v1/roles/{id}\x12\x88\x01\n" +
+	"\x0eDeleteRoleByID\x12).vg.iam.identity.v1.DeleteRoleByIDRequest\x1a*.vg.iam.identity.v1.DeleteRoleByIDResponse\"\x1f\x82\xd3\xe4\x93\x02\x19*\x17/internal/v1/roles/{id}\x12t\n" +
+	"\tListRoles\x12$.vg.iam.identity.v1.ListRolesRequest\x1a%.vg.iam.identity.v1.ListRolesResponse\"\x1a\x82\xd3\xe4\x93\x02\x14\x12\x12/internal/v1/roles2\x91\x05\n" +
+	"\rPermissionAPI\x12\xa7\x01\n" +
+	"\x10CreatePermission\x12+.vg.iam.identity.v1.CreatePermissionRequest\x1a,.vg.iam.identity.v1.CreatePermissionResponse\"8\x82\xd3\xe4\x93\x022:\n" +
 	"permissionb\n" +
-	"permission\"\x18/internal/v1/permissions\x12\x95\x01\n" +
-	"\x11GetPermissionByID\x12%.identity.v1.GetPermissionByIDRequest\x1a&.identity.v1.GetPermissionByIDResponse\"1\x82\xd3\xe4\x93\x02+b\n" +
-	"permission\x12\x1d/internal/v1/permissions/{id}\x12\x92\x01\n" +
-	"\x14DeletePermissionByID\x12(.identity.v1.DeletePermissionByIDRequest\x1a).identity.v1.DeletePermissionByIDResponse\"%\x82\xd3\xe4\x93\x02\x1f*\x1d/internal/v1/permissions/{id}\x12~\n" +
-	"\x0fListPermissions\x12#.identity.v1.ListPermissionsRequest\x1a$.identity.v1.ListPermissionsResponse\" \x82\xd3\xe4\x93\x02\x1a\x12\x18/internal/v1/permissions2\x9e\x04\n" +
-	"\x0eRoleBindingAPI\x12t\n" +
+	"permission\"\x18/internal/v1/permissions\x12\xa3\x01\n" +
+	"\x11GetPermissionByID\x12,.vg.iam.identity.v1.GetPermissionByIDRequest\x1a-.vg.iam.identity.v1.GetPermissionByIDResponse\"1\x82\xd3\xe4\x93\x02+b\n" +
+	"permission\x12\x1d/internal/v1/permissions/{id}\x12\xa0\x01\n" +
+	"\x14DeletePermissionByID\x12/.vg.iam.identity.v1.DeletePermissionByIDRequest\x1a0.vg.iam.identity.v1.DeletePermissionByIDResponse\"%\x82\xd3\xe4\x93\x02\x1f*\x1d/internal/v1/permissions/{id}\x12\x8c\x01\n" +
+	"\x0fListPermissions\x12*.vg.iam.identity.v1.ListPermissionsRequest\x1a+.vg.iam.identity.v1.ListPermissionsResponse\" \x82\xd3\xe4\x93\x02\x1a\x12\x18/internal/v1/permissions2\xd8\x04\n" +
+	"\x0eRoleBindingAPI\x12\x82\x01\n" +
 	"\n" +
-	"AssignRole\x12\x1e.identity.v1.AssignRoleRequest\x1a\x1f.identity.v1.AssignRoleResponse\"%\x82\xd3\xe4\x93\x02\x1f:\x01*\"\x1a/internal/v1/role-bindings\x12v\n" +
+	"AssignRole\x12%.vg.iam.identity.v1.AssignRoleRequest\x1a&.vg.iam.identity.v1.AssignRoleResponse\"%\x82\xd3\xe4\x93\x02\x1f:\x01*\"\x1a/internal/v1/role-bindings\x12\x84\x01\n" +
 	"\n" +
-	"RevokeRole\x12\x1e.identity.v1.RevokeRoleRequest\x1a\x1f.identity.v1.RevokeRoleResponse\"'\x82\xd3\xe4\x93\x02!*\x1f/internal/v1/role-bindings/{id}\x12\x83\x01\n" +
-	"\x10ListRoleBindings\x12$.identity.v1.ListRoleBindingsRequest\x1a%.identity.v1.ListRoleBindingsResponse\"\"\x82\xd3\xe4\x93\x02\x1c\x12\x1a/internal/v1/role-bindings\x12\x97\x01\n" +
-	"\x12GetUserPermissions\x12&.identity.v1.GetUserPermissionsRequest\x1a'.identity.v1.GetUserPermissionsResponse\"0\x82\xd3\xe4\x93\x02*\x12(/internal/v1/users/{user_id}/permissionsB\xb2\x01\n" +
-	"\x0fcom.identity.v1B\fRoleApiProtoP\x01ZDgithub.com/versegeek/shared-generated/go/grpc/identity/v1;identityv1\xa2\x02\x03IXX\xaa\x02\vIdentity.V1\xca\x02\vIdentity\\V1\xe2\x02\x17Identity\\V1\\GPBMetadata\xea\x02\fIdentity::V1b\x06proto3"
+	"RevokeRole\x12%.vg.iam.identity.v1.RevokeRoleRequest\x1a&.vg.iam.identity.v1.RevokeRoleResponse\"'\x82\xd3\xe4\x93\x02!*\x1f/internal/v1/role-bindings/{id}\x12\x91\x01\n" +
+	"\x10ListRoleBindings\x12+.vg.iam.identity.v1.ListRoleBindingsRequest\x1a,.vg.iam.identity.v1.ListRoleBindingsResponse\"\"\x82\xd3\xe4\x93\x02\x1c\x12\x1a/internal/v1/role-bindings\x12\xa5\x01\n" +
+	"\x12GetUserPermissions\x12-.vg.iam.identity.v1.GetUserPermissionsRequest\x1a..vg.iam.identity.v1.GetUserPermissionsResponse\"0\x82\xd3\xe4\x93\x02*\x12(/internal/v1/users/{user_id}/permissionsB\xde\x01\n" +
+	"\x16com.vg.iam.identity.v1B\fRoleApiProtoP\x01ZKgithub.com/versegeek/shared-generated/go/grpc/vg/iam/identity/v1;identityv1\xa2\x02\x03VII\xaa\x02\x12Vg.Iam.Identity.V1\xca\x02\x12Vg\\Iam\\Identity\\V1\xe2\x02\x1eVg\\Iam\\Identity\\V1\\GPBMetadata\xea\x02\x15Vg::Iam::Identity::V1b\x06proto3"
 
 var (
-	file_identity_v1_role_api_proto_rawDescOnce sync.Once
-	file_identity_v1_role_api_proto_rawDescData []byte
+	file_vg_iam_identity_v1_role_api_proto_rawDescOnce sync.Once
+	file_vg_iam_identity_v1_role_api_proto_rawDescData []byte
 )
 
-func file_identity_v1_role_api_proto_rawDescGZIP() []byte {
-	file_identity_v1_role_api_proto_rawDescOnce.Do(func() {
-		file_identity_v1_role_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_identity_v1_role_api_proto_rawDesc), len(file_identity_v1_role_api_proto_rawDesc)))
+func file_vg_iam_identity_v1_role_api_proto_rawDescGZIP() []byte {
+	file_vg_iam_identity_v1_role_api_proto_rawDescOnce.Do(func() {
+		file_vg_iam_identity_v1_role_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_role_api_proto_rawDesc), len(file_vg_iam_identity_v1_role_api_proto_rawDesc)))
 	})
-	return file_identity_v1_role_api_proto_rawDescData
+	return file_vg_iam_identity_v1_role_api_proto_rawDescData
 }
 
-var file_identity_v1_role_api_proto_msgTypes = make([]protoimpl.MessageInfo, 26)
-var file_identity_v1_role_api_proto_goTypes = []any{
-	(*CreateRoleRequest)(nil),            // 0: identity.v1.CreateRoleRequest
-	(*CreateRoleResponse)(nil),           // 1: identity.v1.CreateRoleResponse
-	(*GetRoleByIDRequest)(nil),           // 2: identity.v1.GetRoleByIDRequest
-	(*GetRoleByIDResponse)(nil),          // 3: identity.v1.GetRoleByIDResponse
-	(*UpdateRoleByIDRequest)(nil),        // 4: identity.v1.UpdateRoleByIDRequest
-	(*UpdateRoleByIDResponse)(nil),       // 5: identity.v1.UpdateRoleByIDResponse
-	(*DeleteRoleByIDRequest)(nil),        // 6: identity.v1.DeleteRoleByIDRequest
-	(*DeleteRoleByIDResponse)(nil),       // 7: identity.v1.DeleteRoleByIDResponse
-	(*ListRolesRequest)(nil),             // 8: identity.v1.ListRolesRequest
-	(*ListRolesResponse)(nil),            // 9: identity.v1.ListRolesResponse
-	(*CreatePermissionRequest)(nil),      // 10: identity.v1.CreatePermissionRequest
-	(*CreatePermissionResponse)(nil),     // 11: identity.v1.CreatePermissionResponse
-	(*GetPermissionByIDRequest)(nil),     // 12: identity.v1.GetPermissionByIDRequest
-	(*GetPermissionByIDResponse)(nil),    // 13: identity.v1.GetPermissionByIDResponse
-	(*DeletePermissionByIDRequest)(nil),  // 14: identity.v1.DeletePermissionByIDRequest
-	(*DeletePermissionByIDResponse)(nil), // 15: identity.v1.DeletePermissionByIDResponse
-	(*ListPermissionsRequest)(nil),       // 16: identity.v1.ListPermissionsRequest
-	(*ListPermissionsResponse)(nil),      // 17: identity.v1.ListPermissionsResponse
-	(*AssignRoleRequest)(nil),            // 18: identity.v1.AssignRoleRequest
-	(*AssignRoleResponse)(nil),           // 19: identity.v1.AssignRoleResponse
-	(*RevokeRoleRequest)(nil),            // 20: identity.v1.RevokeRoleRequest
-	(*RevokeRoleResponse)(nil),           // 21: identity.v1.RevokeRoleResponse
-	(*ListRoleBindingsRequest)(nil),      // 22: identity.v1.ListRoleBindingsRequest
-	(*ListRoleBindingsResponse)(nil),     // 23: identity.v1.ListRoleBindingsResponse
-	(*GetUserPermissionsRequest)(nil),    // 24: identity.v1.GetUserPermissionsRequest
-	(*GetUserPermissionsResponse)(nil),   // 25: identity.v1.GetUserPermissionsResponse
-	(*Role)(nil),                         // 26: identity.v1.Role
-	(*Permission)(nil),                   // 27: identity.v1.Permission
-	(*RoleBinding)(nil),                  // 28: identity.v1.RoleBinding
+var file_vg_iam_identity_v1_role_api_proto_msgTypes = make([]protoimpl.MessageInfo, 26)
+var file_vg_iam_identity_v1_role_api_proto_goTypes = []any{
+	(*CreateRoleRequest)(nil),            // 0: vg.iam.identity.v1.CreateRoleRequest
+	(*CreateRoleResponse)(nil),           // 1: vg.iam.identity.v1.CreateRoleResponse
+	(*GetRoleByIDRequest)(nil),           // 2: vg.iam.identity.v1.GetRoleByIDRequest
+	(*GetRoleByIDResponse)(nil),          // 3: vg.iam.identity.v1.GetRoleByIDResponse
+	(*UpdateRoleByIDRequest)(nil),        // 4: vg.iam.identity.v1.UpdateRoleByIDRequest
+	(*UpdateRoleByIDResponse)(nil),       // 5: vg.iam.identity.v1.UpdateRoleByIDResponse
+	(*DeleteRoleByIDRequest)(nil),        // 6: vg.iam.identity.v1.DeleteRoleByIDRequest
+	(*DeleteRoleByIDResponse)(nil),       // 7: vg.iam.identity.v1.DeleteRoleByIDResponse
+	(*ListRolesRequest)(nil),             // 8: vg.iam.identity.v1.ListRolesRequest
+	(*ListRolesResponse)(nil),            // 9: vg.iam.identity.v1.ListRolesResponse
+	(*CreatePermissionRequest)(nil),      // 10: vg.iam.identity.v1.CreatePermissionRequest
+	(*CreatePermissionResponse)(nil),     // 11: vg.iam.identity.v1.CreatePermissionResponse
+	(*GetPermissionByIDRequest)(nil),     // 12: vg.iam.identity.v1.GetPermissionByIDRequest
+	(*GetPermissionByIDResponse)(nil),    // 13: vg.iam.identity.v1.GetPermissionByIDResponse
+	(*DeletePermissionByIDRequest)(nil),  // 14: vg.iam.identity.v1.DeletePermissionByIDRequest
+	(*DeletePermissionByIDResponse)(nil), // 15: vg.iam.identity.v1.DeletePermissionByIDResponse
+	(*ListPermissionsRequest)(nil),       // 16: vg.iam.identity.v1.ListPermissionsRequest
+	(*ListPermissionsResponse)(nil),      // 17: vg.iam.identity.v1.ListPermissionsResponse
+	(*AssignRoleRequest)(nil),            // 18: vg.iam.identity.v1.AssignRoleRequest
+	(*AssignRoleResponse)(nil),           // 19: vg.iam.identity.v1.AssignRoleResponse
+	(*RevokeRoleRequest)(nil),            // 20: vg.iam.identity.v1.RevokeRoleRequest
+	(*RevokeRoleResponse)(nil),           // 21: vg.iam.identity.v1.RevokeRoleResponse
+	(*ListRoleBindingsRequest)(nil),      // 22: vg.iam.identity.v1.ListRoleBindingsRequest
+	(*ListRoleBindingsResponse)(nil),     // 23: vg.iam.identity.v1.ListRoleBindingsResponse
+	(*GetUserPermissionsRequest)(nil),    // 24: vg.iam.identity.v1.GetUserPermissionsRequest
+	(*GetUserPermissionsResponse)(nil),   // 25: vg.iam.identity.v1.GetUserPermissionsResponse
+	(*Role)(nil),                         // 26: vg.iam.identity.v1.Role
+	(*Permission)(nil),                   // 27: vg.iam.identity.v1.Permission
+	(*RoleBinding)(nil),                  // 28: vg.iam.identity.v1.RoleBinding
 }
-var file_identity_v1_role_api_proto_depIdxs = []int32{
-	26, // 0: identity.v1.CreateRoleRequest.role:type_name -> identity.v1.Role
-	26, // 1: identity.v1.CreateRoleResponse.role:type_name -> identity.v1.Role
-	26, // 2: identity.v1.GetRoleByIDResponse.role:type_name -> identity.v1.Role
-	26, // 3: identity.v1.UpdateRoleByIDRequest.role:type_name -> identity.v1.Role
-	26, // 4: identity.v1.UpdateRoleByIDResponse.role:type_name -> identity.v1.Role
-	26, // 5: identity.v1.ListRolesResponse.roles:type_name -> identity.v1.Role
-	27, // 6: identity.v1.CreatePermissionRequest.permission:type_name -> identity.v1.Permission
-	27, // 7: identity.v1.CreatePermissionResponse.permission:type_name -> identity.v1.Permission
-	27, // 8: identity.v1.GetPermissionByIDResponse.permission:type_name -> identity.v1.Permission
-	27, // 9: identity.v1.ListPermissionsResponse.permissions:type_name -> identity.v1.Permission
-	28, // 10: identity.v1.AssignRoleResponse.role_binding:type_name -> identity.v1.RoleBinding
-	28, // 11: identity.v1.ListRoleBindingsResponse.role_bindings:type_name -> identity.v1.RoleBinding
-	27, // 12: identity.v1.GetUserPermissionsResponse.permissions:type_name -> identity.v1.Permission
-	0,  // 13: identity.v1.RoleAPI.CreateRole:input_type -> identity.v1.CreateRoleRequest
-	2,  // 14: identity.v1.RoleAPI.GetRoleByID:input_type -> identity.v1.GetRoleByIDRequest
-	4,  // 15: identity.v1.RoleAPI.UpdateRoleByID:input_type -> identity.v1.UpdateRoleByIDRequest
-	6,  // 16: identity.v1.RoleAPI.DeleteRoleByID:input_type -> identity.v1.DeleteRoleByIDRequest
-	8,  // 17: identity.v1.RoleAPI.ListRoles:input_type -> identity.v1.ListRolesRequest
-	10, // 18: identity.v1.PermissionAPI.CreatePermission:input_type -> identity.v1.CreatePermissionRequest
-	12, // 19: identity.v1.PermissionAPI.GetPermissionByID:input_type -> identity.v1.GetPermissionByIDRequest
-	14, // 20: identity.v1.PermissionAPI.DeletePermissionByID:input_type -> identity.v1.DeletePermissionByIDRequest
-	16, // 21: identity.v1.PermissionAPI.ListPermissions:input_type -> identity.v1.ListPermissionsRequest
-	18, // 22: identity.v1.RoleBindingAPI.AssignRole:input_type -> identity.v1.AssignRoleRequest
-	20, // 23: identity.v1.RoleBindingAPI.RevokeRole:input_type -> identity.v1.RevokeRoleRequest
-	22, // 24: identity.v1.RoleBindingAPI.ListRoleBindings:input_type -> identity.v1.ListRoleBindingsRequest
-	24, // 25: identity.v1.RoleBindingAPI.GetUserPermissions:input_type -> identity.v1.GetUserPermissionsRequest
-	1,  // 26: identity.v1.RoleAPI.CreateRole:output_type -> identity.v1.CreateRoleResponse
-	3,  // 27: identity.v1.RoleAPI.GetRoleByID:output_type -> identity.v1.GetRoleByIDResponse
-	5,  // 28: identity.v1.RoleAPI.UpdateRoleByID:output_type -> identity.v1.UpdateRoleByIDResponse
-	7,  // 29: identity.v1.RoleAPI.DeleteRoleByID:output_type -> identity.v1.DeleteRoleByIDResponse
-	9,  // 30: identity.v1.RoleAPI.ListRoles:output_type -> identity.v1.ListRolesResponse
-	11, // 31: identity.v1.PermissionAPI.CreatePermission:output_type -> identity.v1.CreatePermissionResponse
-	13, // 32: identity.v1.PermissionAPI.GetPermissionByID:output_type -> identity.v1.GetPermissionByIDResponse
-	15, // 33: identity.v1.PermissionAPI.DeletePermissionByID:output_type -> identity.v1.DeletePermissionByIDResponse
-	17, // 34: identity.v1.PermissionAPI.ListPermissions:output_type -> identity.v1.ListPermissionsResponse
-	19, // 35: identity.v1.RoleBindingAPI.AssignRole:output_type -> identity.v1.AssignRoleResponse
-	21, // 36: identity.v1.RoleBindingAPI.RevokeRole:output_type -> identity.v1.RevokeRoleResponse
-	23, // 37: identity.v1.RoleBindingAPI.ListRoleBindings:output_type -> identity.v1.ListRoleBindingsResponse
-	25, // 38: identity.v1.RoleBindingAPI.GetUserPermissions:output_type -> identity.v1.GetUserPermissionsResponse
+var file_vg_iam_identity_v1_role_api_proto_depIdxs = []int32{
+	26, // 0: vg.iam.identity.v1.CreateRoleRequest.role:type_name -> vg.iam.identity.v1.Role
+	26, // 1: vg.iam.identity.v1.CreateRoleResponse.role:type_name -> vg.iam.identity.v1.Role
+	26, // 2: vg.iam.identity.v1.GetRoleByIDResponse.role:type_name -> vg.iam.identity.v1.Role
+	26, // 3: vg.iam.identity.v1.UpdateRoleByIDRequest.role:type_name -> vg.iam.identity.v1.Role
+	26, // 4: vg.iam.identity.v1.UpdateRoleByIDResponse.role:type_name -> vg.iam.identity.v1.Role
+	26, // 5: vg.iam.identity.v1.ListRolesResponse.roles:type_name -> vg.iam.identity.v1.Role
+	27, // 6: vg.iam.identity.v1.CreatePermissionRequest.permission:type_name -> vg.iam.identity.v1.Permission
+	27, // 7: vg.iam.identity.v1.CreatePermissionResponse.permission:type_name -> vg.iam.identity.v1.Permission
+	27, // 8: vg.iam.identity.v1.GetPermissionByIDResponse.permission:type_name -> vg.iam.identity.v1.Permission
+	27, // 9: vg.iam.identity.v1.ListPermissionsResponse.permissions:type_name -> vg.iam.identity.v1.Permission
+	28, // 10: vg.iam.identity.v1.AssignRoleResponse.role_binding:type_name -> vg.iam.identity.v1.RoleBinding
+	28, // 11: vg.iam.identity.v1.ListRoleBindingsResponse.role_bindings:type_name -> vg.iam.identity.v1.RoleBinding
+	27, // 12: vg.iam.identity.v1.GetUserPermissionsResponse.permissions:type_name -> vg.iam.identity.v1.Permission
+	0,  // 13: vg.iam.identity.v1.RoleAPI.CreateRole:input_type -> vg.iam.identity.v1.CreateRoleRequest
+	2,  // 14: vg.iam.identity.v1.RoleAPI.GetRoleByID:input_type -> vg.iam.identity.v1.GetRoleByIDRequest
+	4,  // 15: vg.iam.identity.v1.RoleAPI.UpdateRoleByID:input_type -> vg.iam.identity.v1.UpdateRoleByIDRequest
+	6,  // 16: vg.iam.identity.v1.RoleAPI.DeleteRoleByID:input_type -> vg.iam.identity.v1.DeleteRoleByIDRequest
+	8,  // 17: vg.iam.identity.v1.RoleAPI.ListRoles:input_type -> vg.iam.identity.v1.ListRolesRequest
+	10, // 18: vg.iam.identity.v1.PermissionAPI.CreatePermission:input_type -> vg.iam.identity.v1.CreatePermissionRequest
+	12, // 19: vg.iam.identity.v1.PermissionAPI.GetPermissionByID:input_type -> vg.iam.identity.v1.GetPermissionByIDRequest
+	14, // 20: vg.iam.identity.v1.PermissionAPI.DeletePermissionByID:input_type -> vg.iam.identity.v1.DeletePermissionByIDRequest
+	16, // 21: vg.iam.identity.v1.PermissionAPI.ListPermissions:input_type -> vg.iam.identity.v1.ListPermissionsRequest
+	18, // 22: vg.iam.identity.v1.RoleBindingAPI.AssignRole:input_type -> vg.iam.identity.v1.AssignRoleRequest
+	20, // 23: vg.iam.identity.v1.RoleBindingAPI.RevokeRole:input_type -> vg.iam.identity.v1.RevokeRoleRequest
+	22, // 24: vg.iam.identity.v1.RoleBindingAPI.ListRoleBindings:input_type -> vg.iam.identity.v1.ListRoleBindingsRequest
+	24, // 25: vg.iam.identity.v1.RoleBindingAPI.GetUserPermissions:input_type -> vg.iam.identity.v1.GetUserPermissionsRequest
+	1,  // 26: vg.iam.identity.v1.RoleAPI.CreateRole:output_type -> vg.iam.identity.v1.CreateRoleResponse
+	3,  // 27: vg.iam.identity.v1.RoleAPI.GetRoleByID:output_type -> vg.iam.identity.v1.GetRoleByIDResponse
+	5,  // 28: vg.iam.identity.v1.RoleAPI.UpdateRoleByID:output_type -> vg.iam.identity.v1.UpdateRoleByIDResponse
+	7,  // 29: vg.iam.identity.v1.RoleAPI.DeleteRoleByID:output_type -> vg.iam.identity.v1.DeleteRoleByIDResponse
+	9,  // 30: vg.iam.identity.v1.RoleAPI.ListRoles:output_type -> vg.iam.identity.v1.ListRolesResponse
+	11, // 31: vg.iam.identity.v1.PermissionAPI.CreatePermission:output_type -> vg.iam.identity.v1.CreatePermissionResponse
+	13, // 32: vg.iam.identity.v1.PermissionAPI.GetPermissionByID:output_type -> vg.iam.identity.v1.GetPermissionByIDResponse
+	15, // 33: vg.iam.identity.v1.PermissionAPI.DeletePermissionByID:output_type -> vg.iam.identity.v1.DeletePermissionByIDResponse
+	17, // 34: vg.iam.identity.v1.PermissionAPI.ListPermissions:output_type -> vg.iam.identity.v1.ListPermissionsResponse
+	19, // 35: vg.iam.identity.v1.RoleBindingAPI.AssignRole:output_type -> vg.iam.identity.v1.AssignRoleResponse
+	21, // 36: vg.iam.identity.v1.RoleBindingAPI.RevokeRole:output_type -> vg.iam.identity.v1.RevokeRoleResponse
+	23, // 37: vg.iam.identity.v1.RoleBindingAPI.ListRoleBindings:output_type -> vg.iam.identity.v1.ListRoleBindingsResponse
+	25, // 38: vg.iam.identity.v1.RoleBindingAPI.GetUserPermissions:output_type -> vg.iam.identity.v1.GetUserPermissionsResponse
 	26, // [26:39] is the sub-list for method output_type
 	13, // [13:26] is the sub-list for method input_type
 	13, // [13:13] is the sub-list for extension type_name
@@ -1489,27 +1489,27 @@ var file_identity_v1_role_api_proto_depIdxs = []int32{
 	0,  // [0:13] is the sub-list for field type_name
 }
 
-func init() { file_identity_v1_role_api_proto_init() }
-func file_identity_v1_role_api_proto_init() {
-	if File_identity_v1_role_api_proto != nil {
+func init() { file_vg_iam_identity_v1_role_api_proto_init() }
+func file_vg_iam_identity_v1_role_api_proto_init() {
+	if File_vg_iam_identity_v1_role_api_proto != nil {
 		return
 	}
-	file_identity_v1_role_proto_init()
+	file_vg_iam_identity_v1_role_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_identity_v1_role_api_proto_rawDesc), len(file_identity_v1_role_api_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_role_api_proto_rawDesc), len(file_vg_iam_identity_v1_role_api_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   26,
 			NumExtensions: 0,
 			NumServices:   3,
 		},
-		GoTypes:           file_identity_v1_role_api_proto_goTypes,
-		DependencyIndexes: file_identity_v1_role_api_proto_depIdxs,
-		MessageInfos:      file_identity_v1_role_api_proto_msgTypes,
+		GoTypes:           file_vg_iam_identity_v1_role_api_proto_goTypes,
+		DependencyIndexes: file_vg_iam_identity_v1_role_api_proto_depIdxs,
+		MessageInfos:      file_vg_iam_identity_v1_role_api_proto_msgTypes,
 	}.Build()
-	File_identity_v1_role_api_proto = out.File
-	file_identity_v1_role_api_proto_goTypes = nil
-	file_identity_v1_role_api_proto_depIdxs = nil
+	File_vg_iam_identity_v1_role_api_proto = out.File
+	file_vg_iam_identity_v1_role_api_proto_goTypes = nil
+	file_vg_iam_identity_v1_role_api_proto_depIdxs = nil
 }

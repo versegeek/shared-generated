@@ -2,12 +2,12 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: auth/v1/client.proto
+// source: vg/iam/auth/v1/client.proto
 
 package authv1
 
 import (
-	v1 "github.com/versegeek/shared-generated/go/grpc/common/v1"
+	v1 "github.com/versegeek/shared-generated/go/grpc/vg/shared/v1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -73,11 +73,11 @@ func (x GrantType) String() string {
 }
 
 func (GrantType) Descriptor() protoreflect.EnumDescriptor {
-	return file_auth_v1_client_proto_enumTypes[0].Descriptor()
+	return file_vg_iam_auth_v1_client_proto_enumTypes[0].Descriptor()
 }
 
 func (GrantType) Type() protoreflect.EnumType {
-	return &file_auth_v1_client_proto_enumTypes[0]
+	return &file_vg_iam_auth_v1_client_proto_enumTypes[0]
 }
 
 func (x GrantType) Number() protoreflect.EnumNumber {
@@ -86,7 +86,7 @@ func (x GrantType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use GrantType.Descriptor instead.
 func (GrantType) EnumDescriptor() ([]byte, []int) {
-	return file_auth_v1_client_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_client_proto_rawDescGZIP(), []int{0}
 }
 
 // ResponseType enumerates OAuth 2.0 response types.
@@ -126,11 +126,11 @@ func (x ResponseType) String() string {
 }
 
 func (ResponseType) Descriptor() protoreflect.EnumDescriptor {
-	return file_auth_v1_client_proto_enumTypes[1].Descriptor()
+	return file_vg_iam_auth_v1_client_proto_enumTypes[1].Descriptor()
 }
 
 func (ResponseType) Type() protoreflect.EnumType {
-	return &file_auth_v1_client_proto_enumTypes[1]
+	return &file_vg_iam_auth_v1_client_proto_enumTypes[1]
 }
 
 func (x ResponseType) Number() protoreflect.EnumNumber {
@@ -139,7 +139,7 @@ func (x ResponseType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use ResponseType.Descriptor instead.
 func (ResponseType) EnumDescriptor() ([]byte, []int) {
-	return file_auth_v1_client_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_auth_v1_client_proto_rawDescGZIP(), []int{1}
 }
 
 // TokenEndpointAuthMethod enumerates client authentication methods.
@@ -182,11 +182,11 @@ func (x TokenEndpointAuthMethod) String() string {
 }
 
 func (TokenEndpointAuthMethod) Descriptor() protoreflect.EnumDescriptor {
-	return file_auth_v1_client_proto_enumTypes[2].Descriptor()
+	return file_vg_iam_auth_v1_client_proto_enumTypes[2].Descriptor()
 }
 
 func (TokenEndpointAuthMethod) Type() protoreflect.EnumType {
-	return &file_auth_v1_client_proto_enumTypes[2]
+	return &file_vg_iam_auth_v1_client_proto_enumTypes[2]
 }
 
 func (x TokenEndpointAuthMethod) Number() protoreflect.EnumNumber {
@@ -195,7 +195,7 @@ func (x TokenEndpointAuthMethod) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use TokenEndpointAuthMethod.Descriptor instead.
 func (TokenEndpointAuthMethod) EnumDescriptor() ([]byte, []int) {
-	return file_auth_v1_client_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_auth_v1_client_proto_rawDescGZIP(), []int{2}
 }
 
 // SubjectType enumerates OIDC subject identifier types.
@@ -232,11 +232,11 @@ func (x SubjectType) String() string {
 }
 
 func (SubjectType) Descriptor() protoreflect.EnumDescriptor {
-	return file_auth_v1_client_proto_enumTypes[3].Descriptor()
+	return file_vg_iam_auth_v1_client_proto_enumTypes[3].Descriptor()
 }
 
 func (SubjectType) Type() protoreflect.EnumType {
-	return &file_auth_v1_client_proto_enumTypes[3]
+	return &file_vg_iam_auth_v1_client_proto_enumTypes[3]
 }
 
 func (x SubjectType) Number() protoreflect.EnumNumber {
@@ -245,7 +245,7 @@ func (x SubjectType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use SubjectType.Descriptor instead.
 func (SubjectType) EnumDescriptor() ([]byte, []int) {
-	return file_auth_v1_client_proto_rawDescGZIP(), []int{3}
+	return file_vg_iam_auth_v1_client_proto_rawDescGZIP(), []int{3}
 }
 
 // Client represents an OAuth 2.0 client application.
@@ -270,9 +270,9 @@ type Client struct {
 	PostLogoutRedirectUris []string `protobuf:"bytes,7,rep,name=post_logout_redirect_uris,json=postLogoutRedirectUris,proto3" json:"post_logout_redirect_uris,omitempty"`
 	// Allowed grant types; at least one is required. CLIENT_CREDENTIALS and
 	// PASSWORD require a confidential client.
-	GrantTypes []GrantType `protobuf:"varint,8,rep,packed,name=grant_types,json=grantTypes,proto3,enum=auth.v1.GrantType" json:"grant_types,omitempty"`
+	GrantTypes []GrantType `protobuf:"varint,8,rep,packed,name=grant_types,json=grantTypes,proto3,enum=vg.iam.auth.v1.GrantType" json:"grant_types,omitempty"`
 	// Allowed response types
-	ResponseTypes []ResponseType `protobuf:"varint,9,rep,packed,name=response_types,json=responseTypes,proto3,enum=auth.v1.ResponseType" json:"response_types,omitempty"`
+	ResponseTypes []ResponseType `protobuf:"varint,9,rep,packed,name=response_types,json=responseTypes,proto3,enum=vg.iam.auth.v1.ResponseType" json:"response_types,omitempty"`
 	// Scopes the client may request; empty allows none
 	Scopes []string `protobuf:"bytes,10,rep,name=scopes,proto3" json:"scopes,omitempty"`
 	// Audiences the client may request tokens for; empty allows none
@@ -280,21 +280,21 @@ type Client struct {
 	// Client authentication method at the token endpoint. Unspecified defaults
 	// to CLIENT_SECRET_BASIC for confidential clients and NONE for public
 	// clients; NONE is allowed only for public clients.
-	TokenEndpointAuthMethod TokenEndpointAuthMethod `protobuf:"varint,12,opt,name=token_endpoint_auth_method,json=tokenEndpointAuthMethod,proto3,enum=auth.v1.TokenEndpointAuthMethod" json:"token_endpoint_auth_method,omitempty"`
+	TokenEndpointAuthMethod TokenEndpointAuthMethod `protobuf:"varint,12,opt,name=token_endpoint_auth_method,json=tokenEndpointAuthMethod,proto3,enum=vg.iam.auth.v1.TokenEndpointAuthMethod" json:"token_endpoint_auth_method,omitempty"`
 	// URL of the client's JSON Web Key Set; required for PRIVATE_KEY_JWT
 	JwksUri string `protobuf:"bytes,21,opt,name=jwks_uri,json=jwksUri,proto3" json:"jwks_uri,omitempty"`
 	// Public client: no secret is issued, PKCE is required, and the
 	// authentication method must be NONE
 	IsPublic bool `protobuf:"varint,13,opt,name=is_public,json=isPublic,proto3" json:"is_public,omitempty"`
 	// OIDC subject type: public or pairwise
-	SubjectType SubjectType `protobuf:"varint,14,opt,name=subject_type,json=subjectType,proto3,enum=auth.v1.SubjectType" json:"subject_type,omitempty"`
+	SubjectType SubjectType `protobuf:"varint,14,opt,name=subject_type,json=subjectType,proto3,enum=vg.iam.auth.v1.SubjectType" json:"subject_type,omitempty"`
 	// Access token lifetime override; unset means server default
 	AccessTokenTtl *durationpb.Duration `protobuf:"bytes,15,opt,name=access_token_ttl,json=accessTokenTtl,proto3" json:"access_token_ttl,omitempty"`
 	// Refresh token lifetime override; unset means server default
 	RefreshTokenTtl *durationpb.Duration `protobuf:"bytes,16,opt,name=refresh_token_ttl,json=refreshTokenTtl,proto3" json:"refresh_token_ttl,omitempty"`
 	// Contact email addresses for this client
 	Contacts []string `protobuf:"bytes,17,rep,name=contacts,proto3" json:"contacts,omitempty"`
-	// Tenant this client belongs to (identity.v1.Tenant.id)
+	// Tenant this client belongs to (vg.iam.identity.v1.Tenant.id)
 	TenantId string `protobuf:"bytes,18,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Whether the client is enabled; false (the proto default) disables it
 	Active bool `protobuf:"varint,19,opt,name=active,proto3" json:"active,omitempty"`
@@ -306,7 +306,7 @@ type Client struct {
 
 func (x *Client) Reset() {
 	*x = Client{}
-	mi := &file_auth_v1_client_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_client_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -318,7 +318,7 @@ func (x *Client) String() string {
 func (*Client) ProtoMessage() {}
 
 func (x *Client) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_client_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_client_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -331,7 +331,7 @@ func (x *Client) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Client.ProtoReflect.Descriptor instead.
 func (*Client) Descriptor() ([]byte, []int) {
-	return file_auth_v1_client_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_client_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Client) GetId() string {
@@ -481,11 +481,11 @@ func (x *Client) GetMeta() *v1.Meta {
 	return nil
 }
 
-var File_auth_v1_client_proto protoreflect.FileDescriptor
+var File_vg_iam_auth_v1_client_proto protoreflect.FileDescriptor
 
-const file_auth_v1_client_proto_rawDesc = "" +
+const file_vg_iam_auth_v1_client_proto_rawDesc = "" +
 	"\n" +
-	"\x14auth/v1/client.proto\x12\aauth.v1\x1a\x14common/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1egoogle/protobuf/duration.proto\"\x9c\a\n" +
+	"\x1bvg/iam/auth/v1/client.proto\x12\x0evg.iam.auth.v1\x1a\x17vg/shared/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1egoogle/protobuf/duration.proto\"\xbb\a\n" +
 	"\x06Client\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12)\n" +
 	"\rclient_secret\x18\x14 \x01(\tB\x04\xe2A\x01\x03R\fclientSecret\x12\x18\n" +
@@ -494,23 +494,23 @@ const file_auth_v1_client_proto_rawDesc = "" +
 	"client_uri\x18\x04 \x01(\tR\tclientUri\x12\x19\n" +
 	"\blogo_uri\x18\x05 \x01(\tR\alogoUri\x12#\n" +
 	"\rredirect_uris\x18\x06 \x03(\tR\fredirectUris\x129\n" +
-	"\x19post_logout_redirect_uris\x18\a \x03(\tR\x16postLogoutRedirectUris\x129\n" +
-	"\vgrant_types\x18\b \x03(\x0e2\x12.auth.v1.GrantTypeB\x04\xe2A\x01\x02R\n" +
-	"grantTypes\x12<\n" +
-	"\x0eresponse_types\x18\t \x03(\x0e2\x15.auth.v1.ResponseTypeR\rresponseTypes\x12\x16\n" +
+	"\x19post_logout_redirect_uris\x18\a \x03(\tR\x16postLogoutRedirectUris\x12@\n" +
+	"\vgrant_types\x18\b \x03(\x0e2\x19.vg.iam.auth.v1.GrantTypeB\x04\xe2A\x01\x02R\n" +
+	"grantTypes\x12C\n" +
+	"\x0eresponse_types\x18\t \x03(\x0e2\x1c.vg.iam.auth.v1.ResponseTypeR\rresponseTypes\x12\x16\n" +
 	"\x06scopes\x18\n" +
 	" \x03(\tR\x06scopes\x12\x1a\n" +
-	"\baudience\x18\v \x03(\tR\baudience\x12]\n" +
-	"\x1atoken_endpoint_auth_method\x18\f \x01(\x0e2 .auth.v1.TokenEndpointAuthMethodR\x17tokenEndpointAuthMethod\x12\x19\n" +
+	"\baudience\x18\v \x03(\tR\baudience\x12d\n" +
+	"\x1atoken_endpoint_auth_method\x18\f \x01(\x0e2'.vg.iam.auth.v1.TokenEndpointAuthMethodR\x17tokenEndpointAuthMethod\x12\x19\n" +
 	"\bjwks_uri\x18\x15 \x01(\tR\ajwksUri\x12\x1b\n" +
-	"\tis_public\x18\r \x01(\bR\bisPublic\x127\n" +
-	"\fsubject_type\x18\x0e \x01(\x0e2\x14.auth.v1.SubjectTypeR\vsubjectType\x12C\n" +
+	"\tis_public\x18\r \x01(\bR\bisPublic\x12>\n" +
+	"\fsubject_type\x18\x0e \x01(\x0e2\x1b.vg.iam.auth.v1.SubjectTypeR\vsubjectType\x12C\n" +
 	"\x10access_token_ttl\x18\x0f \x01(\v2\x19.google.protobuf.DurationR\x0eaccessTokenTtl\x12E\n" +
 	"\x11refresh_token_ttl\x18\x10 \x01(\v2\x19.google.protobuf.DurationR\x0frefreshTokenTtl\x12\x1a\n" +
 	"\bcontacts\x18\x11 \x03(\tR\bcontacts\x12\"\n" +
 	"\ttenant_id\x18\x12 \x01(\tB\x05\xe2A\x02\x02\x05R\btenantId\x12\x16\n" +
-	"\x06active\x18\x13 \x01(\bR\x06active\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04metaJ\x04\b\x02\x10\x03R\vsecret_hash*\xf4\x01\n" +
+	"\x06active\x18\x13 \x01(\bR\x06active\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04metaJ\x04\b\x02\x10\x03R\vsecret_hash*\xf4\x01\n" +
 	"\tGrantType\x12\x1a\n" +
 	"\x16GRANT_TYPE_UNSPECIFIED\x10\x00\x12!\n" +
 	"\x1dGRANT_TYPE_AUTHORIZATION_CODE\x10\x01\x12\x17\n" +
@@ -534,40 +534,40 @@ const file_auth_v1_client_proto_rawDesc = "" +
 	"\vSubjectType\x12\x1c\n" +
 	"\x18SUBJECT_TYPE_UNSPECIFIED\x10\x00\x12\x17\n" +
 	"\x13SUBJECT_TYPE_PUBLIC\x10\x01\x12\x19\n" +
-	"\x15SUBJECT_TYPE_PAIRWISE\x10\x02B\x95\x01\n" +
-	"\vcom.auth.v1B\vClientProtoP\x01Z<github.com/versegeek/shared-generated/go/grpc/auth/v1;authv1\xa2\x02\x03AXX\xaa\x02\aAuth.V1\xca\x02\aAuth\\V1\xe2\x02\x13Auth\\V1\\GPBMetadata\xea\x02\bAuth::V1b\x06proto3"
+	"\x15SUBJECT_TYPE_PAIRWISE\x10\x02B\xc1\x01\n" +
+	"\x12com.vg.iam.auth.v1B\vClientProtoP\x01ZCgithub.com/versegeek/shared-generated/go/grpc/vg/iam/auth/v1;authv1\xa2\x02\x03VIA\xaa\x02\x0eVg.Iam.Auth.V1\xca\x02\x0eVg\\Iam\\Auth\\V1\xe2\x02\x1aVg\\Iam\\Auth\\V1\\GPBMetadata\xea\x02\x11Vg::Iam::Auth::V1b\x06proto3"
 
 var (
-	file_auth_v1_client_proto_rawDescOnce sync.Once
-	file_auth_v1_client_proto_rawDescData []byte
+	file_vg_iam_auth_v1_client_proto_rawDescOnce sync.Once
+	file_vg_iam_auth_v1_client_proto_rawDescData []byte
 )
 
-func file_auth_v1_client_proto_rawDescGZIP() []byte {
-	file_auth_v1_client_proto_rawDescOnce.Do(func() {
-		file_auth_v1_client_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_auth_v1_client_proto_rawDesc), len(file_auth_v1_client_proto_rawDesc)))
+func file_vg_iam_auth_v1_client_proto_rawDescGZIP() []byte {
+	file_vg_iam_auth_v1_client_proto_rawDescOnce.Do(func() {
+		file_vg_iam_auth_v1_client_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_client_proto_rawDesc), len(file_vg_iam_auth_v1_client_proto_rawDesc)))
 	})
-	return file_auth_v1_client_proto_rawDescData
+	return file_vg_iam_auth_v1_client_proto_rawDescData
 }
 
-var file_auth_v1_client_proto_enumTypes = make([]protoimpl.EnumInfo, 4)
-var file_auth_v1_client_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
-var file_auth_v1_client_proto_goTypes = []any{
-	(GrantType)(0),               // 0: auth.v1.GrantType
-	(ResponseType)(0),            // 1: auth.v1.ResponseType
-	(TokenEndpointAuthMethod)(0), // 2: auth.v1.TokenEndpointAuthMethod
-	(SubjectType)(0),             // 3: auth.v1.SubjectType
-	(*Client)(nil),               // 4: auth.v1.Client
+var file_vg_iam_auth_v1_client_proto_enumTypes = make([]protoimpl.EnumInfo, 4)
+var file_vg_iam_auth_v1_client_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
+var file_vg_iam_auth_v1_client_proto_goTypes = []any{
+	(GrantType)(0),               // 0: vg.iam.auth.v1.GrantType
+	(ResponseType)(0),            // 1: vg.iam.auth.v1.ResponseType
+	(TokenEndpointAuthMethod)(0), // 2: vg.iam.auth.v1.TokenEndpointAuthMethod
+	(SubjectType)(0),             // 3: vg.iam.auth.v1.SubjectType
+	(*Client)(nil),               // 4: vg.iam.auth.v1.Client
 	(*durationpb.Duration)(nil),  // 5: google.protobuf.Duration
-	(*v1.Meta)(nil),              // 6: common.v1.Meta
+	(*v1.Meta)(nil),              // 6: vg.shared.v1.Meta
 }
-var file_auth_v1_client_proto_depIdxs = []int32{
-	0, // 0: auth.v1.Client.grant_types:type_name -> auth.v1.GrantType
-	1, // 1: auth.v1.Client.response_types:type_name -> auth.v1.ResponseType
-	2, // 2: auth.v1.Client.token_endpoint_auth_method:type_name -> auth.v1.TokenEndpointAuthMethod
-	3, // 3: auth.v1.Client.subject_type:type_name -> auth.v1.SubjectType
-	5, // 4: auth.v1.Client.access_token_ttl:type_name -> google.protobuf.Duration
-	5, // 5: auth.v1.Client.refresh_token_ttl:type_name -> google.protobuf.Duration
-	6, // 6: auth.v1.Client.meta:type_name -> common.v1.Meta
+var file_vg_iam_auth_v1_client_proto_depIdxs = []int32{
+	0, // 0: vg.iam.auth.v1.Client.grant_types:type_name -> vg.iam.auth.v1.GrantType
+	1, // 1: vg.iam.auth.v1.Client.response_types:type_name -> vg.iam.auth.v1.ResponseType
+	2, // 2: vg.iam.auth.v1.Client.token_endpoint_auth_method:type_name -> vg.iam.auth.v1.TokenEndpointAuthMethod
+	3, // 3: vg.iam.auth.v1.Client.subject_type:type_name -> vg.iam.auth.v1.SubjectType
+	5, // 4: vg.iam.auth.v1.Client.access_token_ttl:type_name -> google.protobuf.Duration
+	5, // 5: vg.iam.auth.v1.Client.refresh_token_ttl:type_name -> google.protobuf.Duration
+	6, // 6: vg.iam.auth.v1.Client.meta:type_name -> vg.shared.v1.Meta
 	7, // [7:7] is the sub-list for method output_type
 	7, // [7:7] is the sub-list for method input_type
 	7, // [7:7] is the sub-list for extension type_name
@@ -575,27 +575,27 @@ var file_auth_v1_client_proto_depIdxs = []int32{
 	0, // [0:7] is the sub-list for field type_name
 }
 
-func init() { file_auth_v1_client_proto_init() }
-func file_auth_v1_client_proto_init() {
-	if File_auth_v1_client_proto != nil {
+func init() { file_vg_iam_auth_v1_client_proto_init() }
+func file_vg_iam_auth_v1_client_proto_init() {
+	if File_vg_iam_auth_v1_client_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_auth_v1_client_proto_rawDesc), len(file_auth_v1_client_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_client_proto_rawDesc), len(file_vg_iam_auth_v1_client_proto_rawDesc)),
 			NumEnums:      4,
 			NumMessages:   1,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_auth_v1_client_proto_goTypes,
-		DependencyIndexes: file_auth_v1_client_proto_depIdxs,
-		EnumInfos:         file_auth_v1_client_proto_enumTypes,
-		MessageInfos:      file_auth_v1_client_proto_msgTypes,
+		GoTypes:           file_vg_iam_auth_v1_client_proto_goTypes,
+		DependencyIndexes: file_vg_iam_auth_v1_client_proto_depIdxs,
+		EnumInfos:         file_vg_iam_auth_v1_client_proto_enumTypes,
+		MessageInfos:      file_vg_iam_auth_v1_client_proto_msgTypes,
 	}.Build()
-	File_auth_v1_client_proto = out.File
-	file_auth_v1_client_proto_goTypes = nil
-	file_auth_v1_client_proto_depIdxs = nil
+	File_vg_iam_auth_v1_client_proto = out.File
+	file_vg_iam_auth_v1_client_proto_goTypes = nil
+	file_vg_iam_auth_v1_client_proto_depIdxs = nil
 }

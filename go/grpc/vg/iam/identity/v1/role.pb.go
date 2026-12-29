@@ -2,12 +2,12 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: identity/v1/role.proto
+// source: vg/iam/identity/v1/role.proto
 
 package identityv1
 
 import (
-	v1 "github.com/versegeek/shared-generated/go/grpc/common/v1"
+	v1 "github.com/versegeek/shared-generated/go/grpc/vg/shared/v1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -36,7 +36,7 @@ type Permission struct {
 	Action string `protobuf:"bytes,4,opt,name=action,proto3" json:"action,omitempty"`
 	// Human-readable description
 	Description string `protobuf:"bytes,5,opt,name=description,proto3" json:"description,omitempty"`
-	// Tenant (identity.v1.Tenant.id) this permission belongs to; empty means system-wide
+	// Tenant (vg.iam.identity.v1.Tenant.id) this permission belongs to; empty means system-wide
 	TenantId string `protobuf:"bytes,6,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Metadata
 	Meta          *v1.Meta `protobuf:"bytes,100,opt,name=meta,proto3" json:"meta,omitempty"`
@@ -46,7 +46,7 @@ type Permission struct {
 
 func (x *Permission) Reset() {
 	*x = Permission{}
-	mi := &file_identity_v1_role_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -58,7 +58,7 @@ func (x *Permission) String() string {
 func (*Permission) ProtoMessage() {}
 
 func (x *Permission) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -71,7 +71,7 @@ func (x *Permission) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Permission.ProtoReflect.Descriptor instead.
 func (*Permission) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_role_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Permission) GetId() string {
@@ -137,7 +137,7 @@ type Role struct {
 	PermissionIds []string `protobuf:"bytes,6,rep,name=permission_ids,json=permissionIds,proto3" json:"permission_ids,omitempty"`
 	// The permissions referenced by permission_ids
 	Permissions []*Permission `protobuf:"bytes,4,rep,name=permissions,proto3" json:"permissions,omitempty"`
-	// Tenant (identity.v1.Tenant.id) this role belongs to; empty means system-wide
+	// Tenant (vg.iam.identity.v1.Tenant.id) this role belongs to; empty means system-wide
 	TenantId string `protobuf:"bytes,5,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Metadata
 	Meta          *v1.Meta `protobuf:"bytes,100,opt,name=meta,proto3" json:"meta,omitempty"`
@@ -147,7 +147,7 @@ type Role struct {
 
 func (x *Role) Reset() {
 	*x = Role{}
-	mi := &file_identity_v1_role_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -159,7 +159,7 @@ func (x *Role) String() string {
 func (*Role) ProtoMessage() {}
 
 func (x *Role) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -172,7 +172,7 @@ func (x *Role) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Role.ProtoReflect.Descriptor instead.
 func (*Role) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_identity_v1_role_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *Role) GetId() string {
@@ -230,13 +230,13 @@ type RoleBinding struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
 	// Unique binding identifier
 	Id string `protobuf:"bytes,1,opt,name=id,proto3" json:"id,omitempty"`
-	// References identity.v1.Role.id
+	// References vg.iam.identity.v1.Role.id
 	RoleId string `protobuf:"bytes,2,opt,name=role_id,json=roleId,proto3" json:"role_id,omitempty"`
-	// References identity.v1.User.id
+	// References vg.iam.identity.v1.User.id
 	UserId string `protobuf:"bytes,3,opt,name=user_id,json=userId,proto3" json:"user_id,omitempty"`
 	// Optional resource the binding is scoped to; empty means tenant-wide
 	ResourceScope string `protobuf:"bytes,4,opt,name=resource_scope,json=resourceScope,proto3" json:"resource_scope,omitempty"`
-	// Tenant this binding belongs to (identity.v1.Tenant.id)
+	// Tenant this binding belongs to (vg.iam.identity.v1.Tenant.id)
 	TenantId string `protobuf:"bytes,5,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Metadata
 	Meta          *v1.Meta `protobuf:"bytes,100,opt,name=meta,proto3" json:"meta,omitempty"`
@@ -246,7 +246,7 @@ type RoleBinding struct {
 
 func (x *RoleBinding) Reset() {
 	*x = RoleBinding{}
-	mi := &file_identity_v1_role_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -258,7 +258,7 @@ func (x *RoleBinding) String() string {
 func (*RoleBinding) ProtoMessage() {}
 
 func (x *RoleBinding) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_role_proto_msgTypes[2]
+	mi := &file_vg_iam_identity_v1_role_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -271,7 +271,7 @@ func (x *RoleBinding) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RoleBinding.ProtoReflect.Descriptor instead.
 func (*RoleBinding) Descriptor() ([]byte, []int) {
-	return file_identity_v1_role_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_identity_v1_role_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *RoleBinding) GetId() string {
@@ -316,11 +316,11 @@ func (x *RoleBinding) GetMeta() *v1.Meta {
 	return nil
 }
 
-var File_identity_v1_role_proto protoreflect.FileDescriptor
+var File_vg_iam_identity_v1_role_proto protoreflect.FileDescriptor
 
-const file_identity_v1_role_proto_rawDesc = "" +
+const file_vg_iam_identity_v1_role_proto_rawDesc = "" +
 	"\n" +
-	"\x16identity/v1/role.proto\x12\videntity.v1\x1a\x14common/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xec\x01\n" +
+	"\x1dvg/iam/identity/v1/role.proto\x12\x12vg.iam.identity.v1\x1a\x17vg/shared/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xef\x01\n" +
 	"\n" +
 	"Permission\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12\x18\n" +
@@ -328,49 +328,49 @@ const file_identity_v1_role_proto_rawDesc = "" +
 	"\bresource\x18\x03 \x01(\tB\x04\xe2A\x01\x02R\bresource\x12\x1c\n" +
 	"\x06action\x18\x04 \x01(\tB\x04\xe2A\x01\x02R\x06action\x12 \n" +
 	"\vdescription\x18\x05 \x01(\tR\vdescription\x12!\n" +
-	"\ttenant_id\x18\x06 \x01(\tB\x04\xe2A\x01\x05R\btenantId\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\x8e\x02\n" +
+	"\ttenant_id\x18\x06 \x01(\tB\x04\xe2A\x01\x05R\btenantId\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\x98\x02\n" +
 	"\x04Role\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12\x18\n" +
 	"\x04name\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x04name\x12 \n" +
 	"\vdescription\x18\x03 \x01(\tR\vdescription\x12%\n" +
-	"\x0epermission_ids\x18\x06 \x03(\tR\rpermissionIds\x12?\n" +
-	"\vpermissions\x18\x04 \x03(\v2\x17.identity.v1.PermissionB\x04\xe2A\x01\x03R\vpermissions\x12!\n" +
-	"\ttenant_id\x18\x05 \x01(\tB\x04\xe2A\x01\x05R\btenantId\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\xc4\x01\n" +
+	"\x0epermission_ids\x18\x06 \x03(\tR\rpermissionIds\x12F\n" +
+	"\vpermissions\x18\x04 \x03(\v2\x1e.vg.iam.identity.v1.PermissionB\x04\xe2A\x01\x03R\vpermissions\x12!\n" +
+	"\ttenant_id\x18\x05 \x01(\tB\x04\xe2A\x01\x05R\btenantId\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\xc7\x01\n" +
 	"\vRoleBinding\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12\x17\n" +
 	"\arole_id\x18\x02 \x01(\tR\x06roleId\x12\x17\n" +
 	"\auser_id\x18\x03 \x01(\tR\x06userId\x12%\n" +
 	"\x0eresource_scope\x18\x04 \x01(\tR\rresourceScope\x12\x1b\n" +
-	"\ttenant_id\x18\x05 \x01(\tR\btenantId\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04metaB\xaf\x01\n" +
-	"\x0fcom.identity.v1B\tRoleProtoP\x01ZDgithub.com/versegeek/shared-generated/go/grpc/identity/v1;identityv1\xa2\x02\x03IXX\xaa\x02\vIdentity.V1\xca\x02\vIdentity\\V1\xe2\x02\x17Identity\\V1\\GPBMetadata\xea\x02\fIdentity::V1b\x06proto3"
+	"\ttenant_id\x18\x05 \x01(\tR\btenantId\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04metaB\xdb\x01\n" +
+	"\x16com.vg.iam.identity.v1B\tRoleProtoP\x01ZKgithub.com/versegeek/shared-generated/go/grpc/vg/iam/identity/v1;identityv1\xa2\x02\x03VII\xaa\x02\x12Vg.Iam.Identity.V1\xca\x02\x12Vg\\Iam\\Identity\\V1\xe2\x02\x1eVg\\Iam\\Identity\\V1\\GPBMetadata\xea\x02\x15Vg::Iam::Identity::V1b\x06proto3"
 
 var (
-	file_identity_v1_role_proto_rawDescOnce sync.Once
-	file_identity_v1_role_proto_rawDescData []byte
+	file_vg_iam_identity_v1_role_proto_rawDescOnce sync.Once
+	file_vg_iam_identity_v1_role_proto_rawDescData []byte
 )
 
-func file_identity_v1_role_proto_rawDescGZIP() []byte {
-	file_identity_v1_role_proto_rawDescOnce.Do(func() {
-		file_identity_v1_role_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_identity_v1_role_proto_rawDesc), len(file_identity_v1_role_proto_rawDesc)))
+func file_vg_iam_identity_v1_role_proto_rawDescGZIP() []byte {
+	file_vg_iam_identity_v1_role_proto_rawDescOnce.Do(func() {
+		file_vg_iam_identity_v1_role_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_role_proto_rawDesc), len(file_vg_iam_identity_v1_role_proto_rawDesc)))
 	})
-	return file_identity_v1_role_proto_rawDescData
+	return file_vg_iam_identity_v1_role_proto_rawDescData
 }
 
-var file_identity_v1_role_proto_msgTypes = make([]protoimpl.MessageInfo, 3)
-var file_identity_v1_role_proto_goTypes = []any{
-	(*Permission)(nil),  // 0: identity.v1.Permission
-	(*Role)(nil),        // 1: identity.v1.Role
-	(*RoleBinding)(nil), // 2: identity.v1.RoleBinding
-	(*v1.Meta)(nil),     // 3: common.v1.Meta
+var file_vg_iam_identity_v1_role_proto_msgTypes = make([]protoimpl.MessageInfo, 3)
+var file_vg_iam_identity_v1_role_proto_goTypes = []any{
+	(*Permission)(nil),  // 0: vg.iam.identity.v1.Permission
+	(*Role)(nil),        // 1: vg.iam.identity.v1.Role
+	(*RoleBinding)(nil), // 2: vg.iam.identity.v1.RoleBinding
+	(*v1.Meta)(nil),     // 3: vg.shared.v1.Meta
 }
-var file_identity_v1_role_proto_depIdxs = []int32{
-	3, // 0: identity.v1.Permission.meta:type_name -> common.v1.Meta
-	0, // 1: identity.v1.Role.permissions:type_name -> identity.v1.Permission
-	3, // 2: identity.v1.Role.meta:type_name -> common.v1.Meta
-	3, // 3: identity.v1.RoleBinding.meta:type_name -> common.v1.Meta
+var file_vg_iam_identity_v1_role_proto_depIdxs = []int32{
+	3, // 0: vg.iam.identity.v1.Permission.meta:type_name -> vg.shared.v1.Meta
+	0, // 1: vg.iam.identity.v1.Role.permissions:type_name -> vg.iam.identity.v1.Permission
+	3, // 2: vg.iam.identity.v1.Role.meta:type_name -> vg.shared.v1.Meta
+	3, // 3: vg.iam.identity.v1.RoleBinding.meta:type_name -> vg.shared.v1.Meta
 	4, // [4:4] is the sub-list for method output_type
 	4, // [4:4] is the sub-list for method input_type
 	4, // [4:4] is the sub-list for extension type_name
@@ -378,26 +378,26 @@ var file_identity_v1_role_proto_depIdxs = []int32{
 	0, // [0:4] is the sub-list for field type_name
 }
 
-func init() { file_identity_v1_role_proto_init() }
-func file_identity_v1_role_proto_init() {
-	if File_identity_v1_role_proto != nil {
+func init() { file_vg_iam_identity_v1_role_proto_init() }
+func file_vg_iam_identity_v1_role_proto_init() {
+	if File_vg_iam_identity_v1_role_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_identity_v1_role_proto_rawDesc), len(file_identity_v1_role_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_role_proto_rawDesc), len(file_vg_iam_identity_v1_role_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   3,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_identity_v1_role_proto_goTypes,
-		DependencyIndexes: file_identity_v1_role_proto_depIdxs,
-		MessageInfos:      file_identity_v1_role_proto_msgTypes,
+		GoTypes:           file_vg_iam_identity_v1_role_proto_goTypes,
+		DependencyIndexes: file_vg_iam_identity_v1_role_proto_depIdxs,
+		MessageInfos:      file_vg_iam_identity_v1_role_proto_msgTypes,
 	}.Build()
-	File_identity_v1_role_proto = out.File
-	file_identity_v1_role_proto_goTypes = nil
-	file_identity_v1_role_proto_depIdxs = nil
+	File_vg_iam_identity_v1_role_proto = out.File
+	file_vg_iam_identity_v1_role_proto_goTypes = nil
+	file_vg_iam_identity_v1_role_proto_depIdxs = nil
 }

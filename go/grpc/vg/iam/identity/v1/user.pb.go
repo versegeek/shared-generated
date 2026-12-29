@@ -2,12 +2,12 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: identity/v1/user.proto
+// source: vg/iam/identity/v1/user.proto
 
 package identityv1
 
 import (
-	v1 "github.com/versegeek/shared-generated/go/grpc/common/v1"
+	v1 "github.com/versegeek/shared-generated/go/grpc/vg/shared/v1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -63,11 +63,11 @@ func (x UserStatus) String() string {
 }
 
 func (UserStatus) Descriptor() protoreflect.EnumDescriptor {
-	return file_identity_v1_user_proto_enumTypes[0].Descriptor()
+	return file_vg_iam_identity_v1_user_proto_enumTypes[0].Descriptor()
 }
 
 func (UserStatus) Type() protoreflect.EnumType {
-	return &file_identity_v1_user_proto_enumTypes[0]
+	return &file_vg_iam_identity_v1_user_proto_enumTypes[0]
 }
 
 func (x UserStatus) Number() protoreflect.EnumNumber {
@@ -76,12 +76,12 @@ func (x UserStatus) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use UserStatus.Descriptor instead.
 func (UserStatus) EnumDescriptor() ([]byte, []int) {
-	return file_identity_v1_user_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_user_proto_rawDescGZIP(), []int{0}
 }
 
 // User represents an end-user identity in the system. A user belongs to one
 // tenant, signs in through linked IdP identities, and receives roles through
-// identity.v1.RoleBinding.
+// vg.iam.identity.v1.RoleBinding.
 type User struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
 	// Unique user identifier
@@ -103,11 +103,11 @@ type User struct {
 	PictureUrl string `protobuf:"bytes,11,opt,name=picture_url,json=pictureUrl,proto3" json:"picture_url,omitempty"`
 	// BCP47 locale tag (e.g. "en-US", "zh-CN")
 	Locale string `protobuf:"bytes,12,opt,name=locale,proto3" json:"locale,omitempty"`
-	// Tenant this user belongs to (identity.v1.Tenant.id)
+	// Tenant this user belongs to (vg.iam.identity.v1.Tenant.id)
 	TenantId string `protobuf:"bytes,13,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Account status. Unspecified means ACTIVE on create and keeps the current
 	// status on update. DELETED is set only by DeleteUserByID.
-	Status UserStatus `protobuf:"varint,14,opt,name=status,proto3,enum=identity.v1.UserStatus" json:"status,omitempty"`
+	Status UserStatus `protobuf:"varint,14,opt,name=status,proto3,enum=vg.iam.identity.v1.UserStatus" json:"status,omitempty"`
 	// Linked external IdP identities, at most one per provider. May be set on
 	// create to link identities atomically; afterwards use LinkIdpIdentity and
 	// UnlinkIdpIdentity.
@@ -120,7 +120,7 @@ type User struct {
 
 func (x *User) Reset() {
 	*x = User{}
-	mi := &file_identity_v1_user_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_user_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -132,7 +132,7 @@ func (x *User) String() string {
 func (*User) ProtoMessage() {}
 
 func (x *User) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_user_proto_msgTypes[0]
+	mi := &file_vg_iam_identity_v1_user_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -145,7 +145,7 @@ func (x *User) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use User.ProtoReflect.Descriptor instead.
 func (*User) Descriptor() ([]byte, []int) {
-	return file_identity_v1_user_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_identity_v1_user_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *User) GetId() string {
@@ -264,7 +264,7 @@ func (x *User) GetMeta() *v1.Meta {
 // The pair (idp_provider_id, subject) is unique within a tenant.
 type UserIdpIdentity struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
-	// References auth.v1.IdpProvider.id; must be a provider of the user's tenant
+	// References vg.iam.auth.v1.IdpProvider.id; must be a provider of the user's tenant
 	IdpProviderId string `protobuf:"bytes,1,opt,name=idp_provider_id,json=idpProviderId,proto3" json:"idp_provider_id,omitempty"`
 	// Subject identifier returned by the IdP
 	Subject string `protobuf:"bytes,2,opt,name=subject,proto3" json:"subject,omitempty"`
@@ -278,7 +278,7 @@ type UserIdpIdentity struct {
 
 func (x *UserIdpIdentity) Reset() {
 	*x = UserIdpIdentity{}
-	mi := &file_identity_v1_user_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_user_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -290,7 +290,7 @@ func (x *UserIdpIdentity) String() string {
 func (*UserIdpIdentity) ProtoMessage() {}
 
 func (x *UserIdpIdentity) ProtoReflect() protoreflect.Message {
-	mi := &file_identity_v1_user_proto_msgTypes[1]
+	mi := &file_vg_iam_identity_v1_user_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -303,7 +303,7 @@ func (x *UserIdpIdentity) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UserIdpIdentity.ProtoReflect.Descriptor instead.
 func (*UserIdpIdentity) Descriptor() ([]byte, []int) {
-	return file_identity_v1_user_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_identity_v1_user_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *UserIdpIdentity) GetIdpProviderId() string {
@@ -334,11 +334,11 @@ func (x *UserIdpIdentity) GetMeta() *v1.Meta {
 	return nil
 }
 
-var File_identity_v1_user_proto protoreflect.FileDescriptor
+var File_vg_iam_identity_v1_user_proto protoreflect.FileDescriptor
 
-const file_identity_v1_user_proto_rawDesc = "" +
+const file_vg_iam_identity_v1_user_proto_rawDesc = "" +
 	"\n" +
-	"\x16identity/v1/user.proto\x12\videntity.v1\x1a\x14common/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xc1\x04\n" +
+	"\x1dvg/iam/identity/v1/user.proto\x12\x12vg.iam.identity.v1\x1a\x17vg/shared/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xd2\x04\n" +
 	"\x04User\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12\x14\n" +
 	"\x05email\x18\x02 \x01(\tR\x05email\x12%\n" +
@@ -357,50 +357,50 @@ const file_identity_v1_user_proto_rawDesc = "" +
 	"\vpicture_url\x18\v \x01(\tR\n" +
 	"pictureUrl\x12\x16\n" +
 	"\x06locale\x18\f \x01(\tR\x06locale\x12\"\n" +
-	"\ttenant_id\x18\r \x01(\tB\x05\xe2A\x02\x02\x05R\btenantId\x12/\n" +
-	"\x06status\x18\x0e \x01(\x0e2\x17.identity.v1.UserStatusR\x06status\x12C\n" +
-	"\x0eidp_identities\x18\x0f \x03(\v2\x1c.identity.v1.UserIdpIdentityR\ridpIdentities\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\xab\x01\n" +
+	"\ttenant_id\x18\r \x01(\tB\x05\xe2A\x02\x02\x05R\btenantId\x126\n" +
+	"\x06status\x18\x0e \x01(\x0e2\x1e.vg.iam.identity.v1.UserStatusR\x06status\x12J\n" +
+	"\x0eidp_identities\x18\x0f \x03(\v2#.vg.iam.identity.v1.UserIdpIdentityR\ridpIdentities\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta\"\xae\x01\n" +
 	"\x0fUserIdpIdentity\x12,\n" +
 	"\x0fidp_provider_id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\ridpProviderId\x12\x1e\n" +
 	"\asubject\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\asubject\x12\x1f\n" +
 	"\vraw_profile\x18\x03 \x01(\tR\n" +
-	"rawProfile\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta*\x9b\x01\n" +
+	"rawProfile\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta*\x9b\x01\n" +
 	"\n" +
 	"UserStatus\x12\x1b\n" +
 	"\x17USER_STATUS_UNSPECIFIED\x10\x00\x12\x16\n" +
 	"\x12USER_STATUS_ACTIVE\x10\x01\x12\x19\n" +
 	"\x15USER_STATUS_SUSPENDED\x10\x02\x12$\n" +
 	" USER_STATUS_PENDING_VERIFICATION\x10\x03\x12\x17\n" +
-	"\x13USER_STATUS_DELETED\x10\x04B\xaf\x01\n" +
-	"\x0fcom.identity.v1B\tUserProtoP\x01ZDgithub.com/versegeek/shared-generated/go/grpc/identity/v1;identityv1\xa2\x02\x03IXX\xaa\x02\vIdentity.V1\xca\x02\vIdentity\\V1\xe2\x02\x17Identity\\V1\\GPBMetadata\xea\x02\fIdentity::V1b\x06proto3"
+	"\x13USER_STATUS_DELETED\x10\x04B\xdb\x01\n" +
+	"\x16com.vg.iam.identity.v1B\tUserProtoP\x01ZKgithub.com/versegeek/shared-generated/go/grpc/vg/iam/identity/v1;identityv1\xa2\x02\x03VII\xaa\x02\x12Vg.Iam.Identity.V1\xca\x02\x12Vg\\Iam\\Identity\\V1\xe2\x02\x1eVg\\Iam\\Identity\\V1\\GPBMetadata\xea\x02\x15Vg::Iam::Identity::V1b\x06proto3"
 
 var (
-	file_identity_v1_user_proto_rawDescOnce sync.Once
-	file_identity_v1_user_proto_rawDescData []byte
+	file_vg_iam_identity_v1_user_proto_rawDescOnce sync.Once
+	file_vg_iam_identity_v1_user_proto_rawDescData []byte
 )
 
-func file_identity_v1_user_proto_rawDescGZIP() []byte {
-	file_identity_v1_user_proto_rawDescOnce.Do(func() {
-		file_identity_v1_user_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_identity_v1_user_proto_rawDesc), len(file_identity_v1_user_proto_rawDesc)))
+func file_vg_iam_identity_v1_user_proto_rawDescGZIP() []byte {
+	file_vg_iam_identity_v1_user_proto_rawDescOnce.Do(func() {
+		file_vg_iam_identity_v1_user_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_user_proto_rawDesc), len(file_vg_iam_identity_v1_user_proto_rawDesc)))
 	})
-	return file_identity_v1_user_proto_rawDescData
+	return file_vg_iam_identity_v1_user_proto_rawDescData
 }
 
-var file_identity_v1_user_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_identity_v1_user_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
-var file_identity_v1_user_proto_goTypes = []any{
-	(UserStatus)(0),         // 0: identity.v1.UserStatus
-	(*User)(nil),            // 1: identity.v1.User
-	(*UserIdpIdentity)(nil), // 2: identity.v1.UserIdpIdentity
-	(*v1.Meta)(nil),         // 3: common.v1.Meta
+var file_vg_iam_identity_v1_user_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_vg_iam_identity_v1_user_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
+var file_vg_iam_identity_v1_user_proto_goTypes = []any{
+	(UserStatus)(0),         // 0: vg.iam.identity.v1.UserStatus
+	(*User)(nil),            // 1: vg.iam.identity.v1.User
+	(*UserIdpIdentity)(nil), // 2: vg.iam.identity.v1.UserIdpIdentity
+	(*v1.Meta)(nil),         // 3: vg.shared.v1.Meta
 }
-var file_identity_v1_user_proto_depIdxs = []int32{
-	0, // 0: identity.v1.User.status:type_name -> identity.v1.UserStatus
-	2, // 1: identity.v1.User.idp_identities:type_name -> identity.v1.UserIdpIdentity
-	3, // 2: identity.v1.User.meta:type_name -> common.v1.Meta
-	3, // 3: identity.v1.UserIdpIdentity.meta:type_name -> common.v1.Meta
+var file_vg_iam_identity_v1_user_proto_depIdxs = []int32{
+	0, // 0: vg.iam.identity.v1.User.status:type_name -> vg.iam.identity.v1.UserStatus
+	2, // 1: vg.iam.identity.v1.User.idp_identities:type_name -> vg.iam.identity.v1.UserIdpIdentity
+	3, // 2: vg.iam.identity.v1.User.meta:type_name -> vg.shared.v1.Meta
+	3, // 3: vg.iam.identity.v1.UserIdpIdentity.meta:type_name -> vg.shared.v1.Meta
 	4, // [4:4] is the sub-list for method output_type
 	4, // [4:4] is the sub-list for method input_type
 	4, // [4:4] is the sub-list for extension type_name
@@ -408,27 +408,27 @@ var file_identity_v1_user_proto_depIdxs = []int32{
 	0, // [0:4] is the sub-list for field type_name
 }
 
-func init() { file_identity_v1_user_proto_init() }
-func file_identity_v1_user_proto_init() {
-	if File_identity_v1_user_proto != nil {
+func init() { file_vg_iam_identity_v1_user_proto_init() }
+func file_vg_iam_identity_v1_user_proto_init() {
+	if File_vg_iam_identity_v1_user_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_identity_v1_user_proto_rawDesc), len(file_identity_v1_user_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_identity_v1_user_proto_rawDesc), len(file_vg_iam_identity_v1_user_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   2,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_identity_v1_user_proto_goTypes,
-		DependencyIndexes: file_identity_v1_user_proto_depIdxs,
-		EnumInfos:         file_identity_v1_user_proto_enumTypes,
-		MessageInfos:      file_identity_v1_user_proto_msgTypes,
+		GoTypes:           file_vg_iam_identity_v1_user_proto_goTypes,
+		DependencyIndexes: file_vg_iam_identity_v1_user_proto_depIdxs,
+		EnumInfos:         file_vg_iam_identity_v1_user_proto_enumTypes,
+		MessageInfos:      file_vg_iam_identity_v1_user_proto_msgTypes,
 	}.Build()
-	File_identity_v1_user_proto = out.File
-	file_identity_v1_user_proto_goTypes = nil
-	file_identity_v1_user_proto_depIdxs = nil
+	File_vg_iam_identity_v1_user_proto = out.File
+	file_vg_iam_identity_v1_user_proto_goTypes = nil
+	file_vg_iam_identity_v1_user_proto_depIdxs = nil
 }

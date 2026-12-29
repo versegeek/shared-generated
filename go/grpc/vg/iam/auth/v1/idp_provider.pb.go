@@ -2,12 +2,12 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: auth/v1/idp_provider.proto
+// source: vg/iam/auth/v1/idp_provider.proto
 
 package authv1
 
 import (
-	v1 "github.com/versegeek/shared-generated/go/grpc/common/v1"
+	v1 "github.com/versegeek/shared-generated/go/grpc/vg/shared/v1"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
@@ -82,11 +82,11 @@ func (x IdpProviderType) String() string {
 }
 
 func (IdpProviderType) Descriptor() protoreflect.EnumDescriptor {
-	return file_auth_v1_idp_provider_proto_enumTypes[0].Descriptor()
+	return file_vg_iam_auth_v1_idp_provider_proto_enumTypes[0].Descriptor()
 }
 
 func (IdpProviderType) Type() protoreflect.EnumType {
-	return &file_auth_v1_idp_provider_proto_enumTypes[0]
+	return &file_vg_iam_auth_v1_idp_provider_proto_enumTypes[0]
 }
 
 func (x IdpProviderType) Number() protoreflect.EnumNumber {
@@ -95,7 +95,7 @@ func (x IdpProviderType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use IdpProviderType.Descriptor instead.
 func (IdpProviderType) EnumDescriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_idp_provider_proto_rawDescGZIP(), []int{0}
 }
 
 // IdpProvider represents an external identity provider such as Google, GitHub, or WeChat.
@@ -109,7 +109,7 @@ type IdpProvider struct {
 	// Human-readable name
 	Name string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`
 	// Provider type
-	Type IdpProviderType `protobuf:"varint,3,opt,name=type,proto3,enum=auth.v1.IdpProviderType" json:"type,omitempty"`
+	Type IdpProviderType `protobuf:"varint,3,opt,name=type,proto3,enum=vg.iam.auth.v1.IdpProviderType" json:"type,omitempty"`
 	// OAuth app client ID registered at the IdP
 	ClientId string `protobuf:"bytes,4,opt,name=client_id,json=clientId,proto3" json:"client_id,omitempty"`
 	// Credential for the IdP, such as the OAuth app client secret or the LDAP
@@ -128,7 +128,7 @@ type IdpProvider struct {
 	JwksUri string `protobuf:"bytes,10,opt,name=jwks_uri,json=jwksUri,proto3" json:"jwks_uri,omitempty"`
 	// Issuer override (used for OIDC discovery)
 	Issuer string `protobuf:"bytes,11,opt,name=issuer,proto3" json:"issuer,omitempty"`
-	// Tenant this IdP belongs to (identity.v1.Tenant.id)
+	// Tenant this IdP belongs to (vg.iam.identity.v1.Tenant.id)
 	TenantId string `protobuf:"bytes,12,opt,name=tenant_id,json=tenantId,proto3" json:"tenant_id,omitempty"`
 	// Whether users can sign in with this IdP; false (the proto default) disables it
 	Enabled bool `protobuf:"varint,13,opt,name=enabled,proto3" json:"enabled,omitempty"`
@@ -143,7 +143,7 @@ type IdpProvider struct {
 
 func (x *IdpProvider) Reset() {
 	*x = IdpProvider{}
-	mi := &file_auth_v1_idp_provider_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_idp_provider_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -155,7 +155,7 @@ func (x *IdpProvider) String() string {
 func (*IdpProvider) ProtoMessage() {}
 
 func (x *IdpProvider) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_idp_provider_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -168,7 +168,7 @@ func (x *IdpProvider) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IdpProvider.ProtoReflect.Descriptor instead.
 func (*IdpProvider) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_idp_provider_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *IdpProvider) GetId() string {
@@ -276,15 +276,15 @@ func (x *IdpProvider) GetMeta() *v1.Meta {
 	return nil
 }
 
-var File_auth_v1_idp_provider_proto protoreflect.FileDescriptor
+var File_vg_iam_auth_v1_idp_provider_proto protoreflect.FileDescriptor
 
-const file_auth_v1_idp_provider_proto_rawDesc = "" +
+const file_vg_iam_auth_v1_idp_provider_proto_rawDesc = "" +
 	"\n" +
-	"\x1aauth/v1/idp_provider.proto\x12\aauth.v1\x1a\x14common/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\x9c\x04\n" +
+	"!vg/iam/auth/v1/idp_provider.proto\x12\x0evg.iam.auth.v1\x1a\x17vg/shared/v1/meta.proto\x1a\x1fgoogle/api/field_behavior.proto\"\xa6\x04\n" +
 	"\vIdpProvider\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x03R\x02id\x12\x18\n" +
-	"\x04name\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x04name\x123\n" +
-	"\x04type\x18\x03 \x01(\x0e2\x18.auth.v1.IdpProviderTypeB\x05\xe2A\x02\x02\x05R\x04type\x12\x1b\n" +
+	"\x04name\x18\x02 \x01(\tB\x04\xe2A\x01\x02R\x04name\x12:\n" +
+	"\x04type\x18\x03 \x01(\x0e2\x1f.vg.iam.auth.v1.IdpProviderTypeB\x05\xe2A\x02\x02\x05R\x04type\x12\x1b\n" +
 	"\tclient_id\x18\x04 \x01(\tR\bclientId\x12)\n" +
 	"\rclient_secret\x18\x05 \x01(\tB\x04\xe2A\x01\x04R\fclientSecret\x12\x16\n" +
 	"\x06scopes\x18\x06 \x03(\tR\x06scopes\x125\n" +
@@ -296,8 +296,8 @@ const file_auth_v1_idp_provider_proto_rawDesc = "" +
 	"\x06issuer\x18\v \x01(\tR\x06issuer\x12\"\n" +
 	"\ttenant_id\x18\f \x01(\tB\x05\xe2A\x02\x02\x05R\btenantId\x12\x18\n" +
 	"\aenabled\x18\r \x01(\bR\aenabled\x12!\n" +
-	"\fextra_config\x18\x0e \x01(\tR\vextraConfig\x12)\n" +
-	"\x04meta\x18d \x01(\v2\x0f.common.v1.MetaB\x04\xe2A\x01\x03R\x04meta*\xc0\x02\n" +
+	"\fextra_config\x18\x0e \x01(\tR\vextraConfig\x12,\n" +
+	"\x04meta\x18d \x01(\v2\x12.vg.shared.v1.MetaB\x04\xe2A\x01\x03R\x04meta*\xc0\x02\n" +
 	"\x0fIdpProviderType\x12!\n" +
 	"\x1dIDP_PROVIDER_TYPE_UNSPECIFIED\x10\x00\x12\x1c\n" +
 	"\x18IDP_PROVIDER_TYPE_GOOGLE\x10\x01\x12\x1c\n" +
@@ -308,31 +308,31 @@ const file_auth_v1_idp_provider_proto_rawDesc = "" +
 	"\x1bIDP_PROVIDER_TYPE_MICROSOFT\x10\x06\x12\x1a\n" +
 	"\x16IDP_PROVIDER_TYPE_SAML\x10\a\x12\x1a\n" +
 	"\x16IDP_PROVIDER_TYPE_OIDC\x10\b\x12\x1a\n" +
-	"\x16IDP_PROVIDER_TYPE_LDAP\x10\tB\x9a\x01\n" +
-	"\vcom.auth.v1B\x10IdpProviderProtoP\x01Z<github.com/versegeek/shared-generated/go/grpc/auth/v1;authv1\xa2\x02\x03AXX\xaa\x02\aAuth.V1\xca\x02\aAuth\\V1\xe2\x02\x13Auth\\V1\\GPBMetadata\xea\x02\bAuth::V1b\x06proto3"
+	"\x16IDP_PROVIDER_TYPE_LDAP\x10\tB\xc6\x01\n" +
+	"\x12com.vg.iam.auth.v1B\x10IdpProviderProtoP\x01ZCgithub.com/versegeek/shared-generated/go/grpc/vg/iam/auth/v1;authv1\xa2\x02\x03VIA\xaa\x02\x0eVg.Iam.Auth.V1\xca\x02\x0eVg\\Iam\\Auth\\V1\xe2\x02\x1aVg\\Iam\\Auth\\V1\\GPBMetadata\xea\x02\x11Vg::Iam::Auth::V1b\x06proto3"
 
 var (
-	file_auth_v1_idp_provider_proto_rawDescOnce sync.Once
-	file_auth_v1_idp_provider_proto_rawDescData []byte
+	file_vg_iam_auth_v1_idp_provider_proto_rawDescOnce sync.Once
+	file_vg_iam_auth_v1_idp_provider_proto_rawDescData []byte
 )
 
-func file_auth_v1_idp_provider_proto_rawDescGZIP() []byte {
-	file_auth_v1_idp_provider_proto_rawDescOnce.Do(func() {
-		file_auth_v1_idp_provider_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_auth_v1_idp_provider_proto_rawDesc), len(file_auth_v1_idp_provider_proto_rawDesc)))
+func file_vg_iam_auth_v1_idp_provider_proto_rawDescGZIP() []byte {
+	file_vg_iam_auth_v1_idp_provider_proto_rawDescOnce.Do(func() {
+		file_vg_iam_auth_v1_idp_provider_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_idp_provider_proto_rawDesc), len(file_vg_iam_auth_v1_idp_provider_proto_rawDesc)))
 	})
-	return file_auth_v1_idp_provider_proto_rawDescData
+	return file_vg_iam_auth_v1_idp_provider_proto_rawDescData
 }
 
-var file_auth_v1_idp_provider_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_auth_v1_idp_provider_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
-var file_auth_v1_idp_provider_proto_goTypes = []any{
-	(IdpProviderType)(0), // 0: auth.v1.IdpProviderType
-	(*IdpProvider)(nil),  // 1: auth.v1.IdpProvider
-	(*v1.Meta)(nil),      // 2: common.v1.Meta
+var file_vg_iam_auth_v1_idp_provider_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_vg_iam_auth_v1_idp_provider_proto_msgTypes = make([]protoimpl.MessageInfo, 1)
+var file_vg_iam_auth_v1_idp_provider_proto_goTypes = []any{
+	(IdpProviderType)(0), // 0: vg.iam.auth.v1.IdpProviderType
+	(*IdpProvider)(nil),  // 1: vg.iam.auth.v1.IdpProvider
+	(*v1.Meta)(nil),      // 2: vg.shared.v1.Meta
 }
-var file_auth_v1_idp_provider_proto_depIdxs = []int32{
-	0, // 0: auth.v1.IdpProvider.type:type_name -> auth.v1.IdpProviderType
-	2, // 1: auth.v1.IdpProvider.meta:type_name -> common.v1.Meta
+var file_vg_iam_auth_v1_idp_provider_proto_depIdxs = []int32{
+	0, // 0: vg.iam.auth.v1.IdpProvider.type:type_name -> vg.iam.auth.v1.IdpProviderType
+	2, // 1: vg.iam.auth.v1.IdpProvider.meta:type_name -> vg.shared.v1.Meta
 	2, // [2:2] is the sub-list for method output_type
 	2, // [2:2] is the sub-list for method input_type
 	2, // [2:2] is the sub-list for extension type_name
@@ -340,27 +340,27 @@ var file_auth_v1_idp_provider_proto_depIdxs = []int32{
 	0, // [0:2] is the sub-list for field type_name
 }
 
-func init() { file_auth_v1_idp_provider_proto_init() }
-func file_auth_v1_idp_provider_proto_init() {
-	if File_auth_v1_idp_provider_proto != nil {
+func init() { file_vg_iam_auth_v1_idp_provider_proto_init() }
+func file_vg_iam_auth_v1_idp_provider_proto_init() {
+	if File_vg_iam_auth_v1_idp_provider_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_auth_v1_idp_provider_proto_rawDesc), len(file_auth_v1_idp_provider_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_idp_provider_proto_rawDesc), len(file_vg_iam_auth_v1_idp_provider_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   1,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_auth_v1_idp_provider_proto_goTypes,
-		DependencyIndexes: file_auth_v1_idp_provider_proto_depIdxs,
-		EnumInfos:         file_auth_v1_idp_provider_proto_enumTypes,
-		MessageInfos:      file_auth_v1_idp_provider_proto_msgTypes,
+		GoTypes:           file_vg_iam_auth_v1_idp_provider_proto_goTypes,
+		DependencyIndexes: file_vg_iam_auth_v1_idp_provider_proto_depIdxs,
+		EnumInfos:         file_vg_iam_auth_v1_idp_provider_proto_enumTypes,
+		MessageInfos:      file_vg_iam_auth_v1_idp_provider_proto_msgTypes,
 	}.Build()
-	File_auth_v1_idp_provider_proto = out.File
-	file_auth_v1_idp_provider_proto_goTypes = nil
-	file_auth_v1_idp_provider_proto_depIdxs = nil
+	File_vg_iam_auth_v1_idp_provider_proto = out.File
+	file_vg_iam_auth_v1_idp_provider_proto_goTypes = nil
+	file_vg_iam_auth_v1_idp_provider_proto_depIdxs = nil
 }

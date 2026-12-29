@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        (unknown)
-// source: auth/v1/idp_provider_api.proto
+// source: vg/iam/auth/v1/idp_provider_api.proto
 
 package authv1
 
@@ -31,7 +31,7 @@ type CreateIdpProviderRequest struct {
 
 func (x *CreateIdpProviderRequest) Reset() {
 	*x = CreateIdpProviderRequest{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -43,7 +43,7 @@ func (x *CreateIdpProviderRequest) String() string {
 func (*CreateIdpProviderRequest) ProtoMessage() {}
 
 func (x *CreateIdpProviderRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[0]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -56,7 +56,7 @@ func (x *CreateIdpProviderRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateIdpProviderRequest.ProtoReflect.Descriptor instead.
 func (*CreateIdpProviderRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{0}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *CreateIdpProviderRequest) GetIdpProvider() *IdpProvider {
@@ -75,7 +75,7 @@ type CreateIdpProviderResponse struct {
 
 func (x *CreateIdpProviderResponse) Reset() {
 	*x = CreateIdpProviderResponse{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[1]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -87,7 +87,7 @@ func (x *CreateIdpProviderResponse) String() string {
 func (*CreateIdpProviderResponse) ProtoMessage() {}
 
 func (x *CreateIdpProviderResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[1]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -100,7 +100,7 @@ func (x *CreateIdpProviderResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateIdpProviderResponse.ProtoReflect.Descriptor instead.
 func (*CreateIdpProviderResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{1}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *CreateIdpProviderResponse) GetIdpProvider() *IdpProvider {
@@ -119,7 +119,7 @@ type GetIdpProviderByIDRequest struct {
 
 func (x *GetIdpProviderByIDRequest) Reset() {
 	*x = GetIdpProviderByIDRequest{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[2]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -131,7 +131,7 @@ func (x *GetIdpProviderByIDRequest) String() string {
 func (*GetIdpProviderByIDRequest) ProtoMessage() {}
 
 func (x *GetIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[2]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -144,7 +144,7 @@ func (x *GetIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetIdpProviderByIDRequest.ProtoReflect.Descriptor instead.
 func (*GetIdpProviderByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{2}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *GetIdpProviderByIDRequest) GetId() string {
@@ -163,7 +163,7 @@ type GetIdpProviderByIDResponse struct {
 
 func (x *GetIdpProviderByIDResponse) Reset() {
 	*x = GetIdpProviderByIDResponse{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[3]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -175,7 +175,7 @@ func (x *GetIdpProviderByIDResponse) String() string {
 func (*GetIdpProviderByIDResponse) ProtoMessage() {}
 
 func (x *GetIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[3]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -188,7 +188,7 @@ func (x *GetIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetIdpProviderByIDResponse.ProtoReflect.Descriptor instead.
 func (*GetIdpProviderByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{3}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *GetIdpProviderByIDResponse) GetIdpProvider() *IdpProvider {
@@ -208,7 +208,7 @@ type UpdateIdpProviderByIDRequest struct {
 
 func (x *UpdateIdpProviderByIDRequest) Reset() {
 	*x = UpdateIdpProviderByIDRequest{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[4]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -220,7 +220,7 @@ func (x *UpdateIdpProviderByIDRequest) String() string {
 func (*UpdateIdpProviderByIDRequest) ProtoMessage() {}
 
 func (x *UpdateIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[4]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -233,7 +233,7 @@ func (x *UpdateIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateIdpProviderByIDRequest.ProtoReflect.Descriptor instead.
 func (*UpdateIdpProviderByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{4}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *UpdateIdpProviderByIDRequest) GetId() string {
@@ -259,7 +259,7 @@ type UpdateIdpProviderByIDResponse struct {
 
 func (x *UpdateIdpProviderByIDResponse) Reset() {
 	*x = UpdateIdpProviderByIDResponse{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[5]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -271,7 +271,7 @@ func (x *UpdateIdpProviderByIDResponse) String() string {
 func (*UpdateIdpProviderByIDResponse) ProtoMessage() {}
 
 func (x *UpdateIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[5]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -284,7 +284,7 @@ func (x *UpdateIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateIdpProviderByIDResponse.ProtoReflect.Descriptor instead.
 func (*UpdateIdpProviderByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{5}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *UpdateIdpProviderByIDResponse) GetIdpProvider() *IdpProvider {
@@ -303,7 +303,7 @@ type DeleteIdpProviderByIDRequest struct {
 
 func (x *DeleteIdpProviderByIDRequest) Reset() {
 	*x = DeleteIdpProviderByIDRequest{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[6]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -315,7 +315,7 @@ func (x *DeleteIdpProviderByIDRequest) String() string {
 func (*DeleteIdpProviderByIDRequest) ProtoMessage() {}
 
 func (x *DeleteIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[6]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -328,7 +328,7 @@ func (x *DeleteIdpProviderByIDRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteIdpProviderByIDRequest.ProtoReflect.Descriptor instead.
 func (*DeleteIdpProviderByIDRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{6}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *DeleteIdpProviderByIDRequest) GetId() string {
@@ -346,7 +346,7 @@ type DeleteIdpProviderByIDResponse struct {
 
 func (x *DeleteIdpProviderByIDResponse) Reset() {
 	*x = DeleteIdpProviderByIDResponse{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[7]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -358,7 +358,7 @@ func (x *DeleteIdpProviderByIDResponse) String() string {
 func (*DeleteIdpProviderByIDResponse) ProtoMessage() {}
 
 func (x *DeleteIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[7]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -371,7 +371,7 @@ func (x *DeleteIdpProviderByIDResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteIdpProviderByIDResponse.ProtoReflect.Descriptor instead.
 func (*DeleteIdpProviderByIDResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{7}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{7}
 }
 
 type ListIdpProvidersRequest struct {
@@ -385,7 +385,7 @@ type ListIdpProvidersRequest struct {
 
 func (x *ListIdpProvidersRequest) Reset() {
 	*x = ListIdpProvidersRequest{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[8]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -397,7 +397,7 @@ func (x *ListIdpProvidersRequest) String() string {
 func (*ListIdpProvidersRequest) ProtoMessage() {}
 
 func (x *ListIdpProvidersRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[8]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -410,7 +410,7 @@ func (x *ListIdpProvidersRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListIdpProvidersRequest.ProtoReflect.Descriptor instead.
 func (*ListIdpProvidersRequest) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{8}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListIdpProvidersRequest) GetTenantId() string {
@@ -444,7 +444,7 @@ type ListIdpProvidersResponse struct {
 
 func (x *ListIdpProvidersResponse) Reset() {
 	*x = ListIdpProvidersResponse{}
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[9]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -456,7 +456,7 @@ func (x *ListIdpProvidersResponse) String() string {
 func (*ListIdpProvidersResponse) ProtoMessage() {}
 
 func (x *ListIdpProvidersResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_auth_v1_idp_provider_api_proto_msgTypes[9]
+	mi := &file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -469,7 +469,7 @@ func (x *ListIdpProvidersResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListIdpProvidersResponse.ProtoReflect.Descriptor instead.
 func (*ListIdpProvidersResponse) Descriptor() ([]byte, []int) {
-	return file_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{9}
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListIdpProvidersResponse) GetIdpProviders() []*IdpProvider {
@@ -486,24 +486,24 @@ func (x *ListIdpProvidersResponse) GetNextPageToken() string {
 	return ""
 }
 
-var File_auth_v1_idp_provider_api_proto protoreflect.FileDescriptor
+var File_vg_iam_auth_v1_idp_provider_api_proto protoreflect.FileDescriptor
 
-const file_auth_v1_idp_provider_api_proto_rawDesc = "" +
+const file_vg_iam_auth_v1_idp_provider_api_proto_rawDesc = "" +
 	"\n" +
-	"\x1eauth/v1/idp_provider_api.proto\x12\aauth.v1\x1a\x1aauth/v1/idp_provider.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"Y\n" +
-	"\x18CreateIdpProviderRequest\x12=\n" +
-	"\fidp_provider\x18\x01 \x01(\v2\x14.auth.v1.IdpProviderB\x04\xe2A\x01\x02R\vidpProvider\"T\n" +
-	"\x19CreateIdpProviderResponse\x127\n" +
-	"\fidp_provider\x18\x01 \x01(\v2\x14.auth.v1.IdpProviderR\vidpProvider\"1\n" +
+	"%vg/iam/auth/v1/idp_provider_api.proto\x12\x0evg.iam.auth.v1\x1a!vg/iam/auth/v1/idp_provider.proto\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\"`\n" +
+	"\x18CreateIdpProviderRequest\x12D\n" +
+	"\fidp_provider\x18\x01 \x01(\v2\x1b.vg.iam.auth.v1.IdpProviderB\x04\xe2A\x01\x02R\vidpProvider\"[\n" +
+	"\x19CreateIdpProviderResponse\x12>\n" +
+	"\fidp_provider\x18\x01 \x01(\v2\x1b.vg.iam.auth.v1.IdpProviderR\vidpProvider\"1\n" +
 	"\x19GetIdpProviderByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"U\n" +
-	"\x1aGetIdpProviderByIDResponse\x127\n" +
-	"\fidp_provider\x18\x01 \x01(\v2\x14.auth.v1.IdpProviderR\vidpProvider\"s\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\\\n" +
+	"\x1aGetIdpProviderByIDResponse\x12>\n" +
+	"\fidp_provider\x18\x01 \x01(\v2\x1b.vg.iam.auth.v1.IdpProviderR\vidpProvider\"z\n" +
 	"\x1cUpdateIdpProviderByIDRequest\x12\x14\n" +
-	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x12=\n" +
-	"\fidp_provider\x18\x02 \x01(\v2\x14.auth.v1.IdpProviderB\x04\xe2A\x01\x02R\vidpProvider\"X\n" +
-	"\x1dUpdateIdpProviderByIDResponse\x127\n" +
-	"\fidp_provider\x18\x01 \x01(\v2\x14.auth.v1.IdpProviderR\vidpProvider\"4\n" +
+	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\x12D\n" +
+	"\fidp_provider\x18\x02 \x01(\v2\x1b.vg.iam.auth.v1.IdpProviderB\x04\xe2A\x01\x02R\vidpProvider\"_\n" +
+	"\x1dUpdateIdpProviderByIDResponse\x12>\n" +
+	"\fidp_provider\x18\x01 \x01(\v2\x1b.vg.iam.auth.v1.IdpProviderR\vidpProvider\"4\n" +
 	"\x1cDeleteIdpProviderByIDRequest\x12\x14\n" +
 	"\x02id\x18\x01 \x01(\tB\x04\xe2A\x01\x02R\x02id\"\x1f\n" +
 	"\x1dDeleteIdpProviderByIDResponse\"r\n" +
@@ -511,61 +511,61 @@ const file_auth_v1_idp_provider_api_proto_rawDesc = "" +
 	"\ttenant_id\x18\x01 \x01(\tR\btenantId\x12\x1b\n" +
 	"\tpage_size\x18\x02 \x01(\x05R\bpageSize\x12\x1d\n" +
 	"\n" +
-	"page_token\x18\x03 \x01(\tR\tpageToken\"}\n" +
-	"\x18ListIdpProvidersResponse\x129\n" +
-	"\ridp_providers\x18\x01 \x03(\v2\x14.auth.v1.IdpProviderR\fidpProviders\x12&\n" +
-	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken2\x81\x06\n" +
-	"\x0eIdpProviderAPI\x12\x9a\x01\n" +
-	"\x11CreateIdpProvider\x12!.auth.v1.CreateIdpProviderRequest\x1a\".auth.v1.CreateIdpProviderResponse\">\x82\xd3\xe4\x93\x028:\fidp_providerb\fidp_provider\"\x1a/internal/v1/idp-providers\x12\x94\x01\n" +
-	"\x12GetIdpProviderByID\x12\".auth.v1.GetIdpProviderByIDRequest\x1a#.auth.v1.GetIdpProviderByIDResponse\"5\x82\xd3\xe4\x93\x02/b\fidp_provider\x12\x1f/internal/v1/idp-providers/{id}\x12\xab\x01\n" +
-	"\x15UpdateIdpProviderByID\x12%.auth.v1.UpdateIdpProviderByIDRequest\x1a&.auth.v1.UpdateIdpProviderByIDResponse\"C\x82\xd3\xe4\x93\x02=:\fidp_providerb\fidp_provider\x1a\x1f/internal/v1/idp-providers/{id}\x12\x8f\x01\n" +
-	"\x15DeleteIdpProviderByID\x12%.auth.v1.DeleteIdpProviderByIDRequest\x1a&.auth.v1.DeleteIdpProviderByIDResponse\"'\x82\xd3\xe4\x93\x02!*\x1f/internal/v1/idp-providers/{id}\x12{\n" +
-	"\x10ListIdpProviders\x12 .auth.v1.ListIdpProvidersRequest\x1a!.auth.v1.ListIdpProvidersResponse\"\"\x82\xd3\xe4\x93\x02\x1c\x12\x1a/internal/v1/idp-providersB\x9d\x01\n" +
-	"\vcom.auth.v1B\x13IdpProviderApiProtoP\x01Z<github.com/versegeek/shared-generated/go/grpc/auth/v1;authv1\xa2\x02\x03AXX\xaa\x02\aAuth.V1\xca\x02\aAuth\\V1\xe2\x02\x13Auth\\V1\\GPBMetadata\xea\x02\bAuth::V1b\x06proto3"
+	"page_token\x18\x03 \x01(\tR\tpageToken\"\x84\x01\n" +
+	"\x18ListIdpProvidersResponse\x12@\n" +
+	"\ridp_providers\x18\x01 \x03(\v2\x1b.vg.iam.auth.v1.IdpProviderR\fidpProviders\x12&\n" +
+	"\x0fnext_page_token\x18\x02 \x01(\tR\rnextPageToken2\xc8\x06\n" +
+	"\x0eIdpProviderAPI\x12\xa8\x01\n" +
+	"\x11CreateIdpProvider\x12(.vg.iam.auth.v1.CreateIdpProviderRequest\x1a).vg.iam.auth.v1.CreateIdpProviderResponse\">\x82\xd3\xe4\x93\x028:\fidp_providerb\fidp_provider\"\x1a/internal/v1/idp-providers\x12\xa2\x01\n" +
+	"\x12GetIdpProviderByID\x12).vg.iam.auth.v1.GetIdpProviderByIDRequest\x1a*.vg.iam.auth.v1.GetIdpProviderByIDResponse\"5\x82\xd3\xe4\x93\x02/b\fidp_provider\x12\x1f/internal/v1/idp-providers/{id}\x12\xb9\x01\n" +
+	"\x15UpdateIdpProviderByID\x12,.vg.iam.auth.v1.UpdateIdpProviderByIDRequest\x1a-.vg.iam.auth.v1.UpdateIdpProviderByIDResponse\"C\x82\xd3\xe4\x93\x02=:\fidp_providerb\fidp_provider\x1a\x1f/internal/v1/idp-providers/{id}\x12\x9d\x01\n" +
+	"\x15DeleteIdpProviderByID\x12,.vg.iam.auth.v1.DeleteIdpProviderByIDRequest\x1a-.vg.iam.auth.v1.DeleteIdpProviderByIDResponse\"'\x82\xd3\xe4\x93\x02!*\x1f/internal/v1/idp-providers/{id}\x12\x89\x01\n" +
+	"\x10ListIdpProviders\x12'.vg.iam.auth.v1.ListIdpProvidersRequest\x1a(.vg.iam.auth.v1.ListIdpProvidersResponse\"\"\x82\xd3\xe4\x93\x02\x1c\x12\x1a/internal/v1/idp-providersB\xc9\x01\n" +
+	"\x12com.vg.iam.auth.v1B\x13IdpProviderApiProtoP\x01ZCgithub.com/versegeek/shared-generated/go/grpc/vg/iam/auth/v1;authv1\xa2\x02\x03VIA\xaa\x02\x0eVg.Iam.Auth.V1\xca\x02\x0eVg\\Iam\\Auth\\V1\xe2\x02\x1aVg\\Iam\\Auth\\V1\\GPBMetadata\xea\x02\x11Vg::Iam::Auth::V1b\x06proto3"
 
 var (
-	file_auth_v1_idp_provider_api_proto_rawDescOnce sync.Once
-	file_auth_v1_idp_provider_api_proto_rawDescData []byte
+	file_vg_iam_auth_v1_idp_provider_api_proto_rawDescOnce sync.Once
+	file_vg_iam_auth_v1_idp_provider_api_proto_rawDescData []byte
 )
 
-func file_auth_v1_idp_provider_api_proto_rawDescGZIP() []byte {
-	file_auth_v1_idp_provider_api_proto_rawDescOnce.Do(func() {
-		file_auth_v1_idp_provider_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_auth_v1_idp_provider_api_proto_rawDesc), len(file_auth_v1_idp_provider_api_proto_rawDesc)))
+func file_vg_iam_auth_v1_idp_provider_api_proto_rawDescGZIP() []byte {
+	file_vg_iam_auth_v1_idp_provider_api_proto_rawDescOnce.Do(func() {
+		file_vg_iam_auth_v1_idp_provider_api_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_idp_provider_api_proto_rawDesc), len(file_vg_iam_auth_v1_idp_provider_api_proto_rawDesc)))
 	})
-	return file_auth_v1_idp_provider_api_proto_rawDescData
+	return file_vg_iam_auth_v1_idp_provider_api_proto_rawDescData
 }
 
-var file_auth_v1_idp_provider_api_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
-var file_auth_v1_idp_provider_api_proto_goTypes = []any{
-	(*CreateIdpProviderRequest)(nil),      // 0: auth.v1.CreateIdpProviderRequest
-	(*CreateIdpProviderResponse)(nil),     // 1: auth.v1.CreateIdpProviderResponse
-	(*GetIdpProviderByIDRequest)(nil),     // 2: auth.v1.GetIdpProviderByIDRequest
-	(*GetIdpProviderByIDResponse)(nil),    // 3: auth.v1.GetIdpProviderByIDResponse
-	(*UpdateIdpProviderByIDRequest)(nil),  // 4: auth.v1.UpdateIdpProviderByIDRequest
-	(*UpdateIdpProviderByIDResponse)(nil), // 5: auth.v1.UpdateIdpProviderByIDResponse
-	(*DeleteIdpProviderByIDRequest)(nil),  // 6: auth.v1.DeleteIdpProviderByIDRequest
-	(*DeleteIdpProviderByIDResponse)(nil), // 7: auth.v1.DeleteIdpProviderByIDResponse
-	(*ListIdpProvidersRequest)(nil),       // 8: auth.v1.ListIdpProvidersRequest
-	(*ListIdpProvidersResponse)(nil),      // 9: auth.v1.ListIdpProvidersResponse
-	(*IdpProvider)(nil),                   // 10: auth.v1.IdpProvider
+var file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
+var file_vg_iam_auth_v1_idp_provider_api_proto_goTypes = []any{
+	(*CreateIdpProviderRequest)(nil),      // 0: vg.iam.auth.v1.CreateIdpProviderRequest
+	(*CreateIdpProviderResponse)(nil),     // 1: vg.iam.auth.v1.CreateIdpProviderResponse
+	(*GetIdpProviderByIDRequest)(nil),     // 2: vg.iam.auth.v1.GetIdpProviderByIDRequest
+	(*GetIdpProviderByIDResponse)(nil),    // 3: vg.iam.auth.v1.GetIdpProviderByIDResponse
+	(*UpdateIdpProviderByIDRequest)(nil),  // 4: vg.iam.auth.v1.UpdateIdpProviderByIDRequest
+	(*UpdateIdpProviderByIDResponse)(nil), // 5: vg.iam.auth.v1.UpdateIdpProviderByIDResponse
+	(*DeleteIdpProviderByIDRequest)(nil),  // 6: vg.iam.auth.v1.DeleteIdpProviderByIDRequest
+	(*DeleteIdpProviderByIDResponse)(nil), // 7: vg.iam.auth.v1.DeleteIdpProviderByIDResponse
+	(*ListIdpProvidersRequest)(nil),       // 8: vg.iam.auth.v1.ListIdpProvidersRequest
+	(*ListIdpProvidersResponse)(nil),      // 9: vg.iam.auth.v1.ListIdpProvidersResponse
+	(*IdpProvider)(nil),                   // 10: vg.iam.auth.v1.IdpProvider
 }
-var file_auth_v1_idp_provider_api_proto_depIdxs = []int32{
-	10, // 0: auth.v1.CreateIdpProviderRequest.idp_provider:type_name -> auth.v1.IdpProvider
-	10, // 1: auth.v1.CreateIdpProviderResponse.idp_provider:type_name -> auth.v1.IdpProvider
-	10, // 2: auth.v1.GetIdpProviderByIDResponse.idp_provider:type_name -> auth.v1.IdpProvider
-	10, // 3: auth.v1.UpdateIdpProviderByIDRequest.idp_provider:type_name -> auth.v1.IdpProvider
-	10, // 4: auth.v1.UpdateIdpProviderByIDResponse.idp_provider:type_name -> auth.v1.IdpProvider
-	10, // 5: auth.v1.ListIdpProvidersResponse.idp_providers:type_name -> auth.v1.IdpProvider
-	0,  // 6: auth.v1.IdpProviderAPI.CreateIdpProvider:input_type -> auth.v1.CreateIdpProviderRequest
-	2,  // 7: auth.v1.IdpProviderAPI.GetIdpProviderByID:input_type -> auth.v1.GetIdpProviderByIDRequest
-	4,  // 8: auth.v1.IdpProviderAPI.UpdateIdpProviderByID:input_type -> auth.v1.UpdateIdpProviderByIDRequest
-	6,  // 9: auth.v1.IdpProviderAPI.DeleteIdpProviderByID:input_type -> auth.v1.DeleteIdpProviderByIDRequest
-	8,  // 10: auth.v1.IdpProviderAPI.ListIdpProviders:input_type -> auth.v1.ListIdpProvidersRequest
-	1,  // 11: auth.v1.IdpProviderAPI.CreateIdpProvider:output_type -> auth.v1.CreateIdpProviderResponse
-	3,  // 12: auth.v1.IdpProviderAPI.GetIdpProviderByID:output_type -> auth.v1.GetIdpProviderByIDResponse
-	5,  // 13: auth.v1.IdpProviderAPI.UpdateIdpProviderByID:output_type -> auth.v1.UpdateIdpProviderByIDResponse
-	7,  // 14: auth.v1.IdpProviderAPI.DeleteIdpProviderByID:output_type -> auth.v1.DeleteIdpProviderByIDResponse
-	9,  // 15: auth.v1.IdpProviderAPI.ListIdpProviders:output_type -> auth.v1.ListIdpProvidersResponse
+var file_vg_iam_auth_v1_idp_provider_api_proto_depIdxs = []int32{
+	10, // 0: vg.iam.auth.v1.CreateIdpProviderRequest.idp_provider:type_name -> vg.iam.auth.v1.IdpProvider
+	10, // 1: vg.iam.auth.v1.CreateIdpProviderResponse.idp_provider:type_name -> vg.iam.auth.v1.IdpProvider
+	10, // 2: vg.iam.auth.v1.GetIdpProviderByIDResponse.idp_provider:type_name -> vg.iam.auth.v1.IdpProvider
+	10, // 3: vg.iam.auth.v1.UpdateIdpProviderByIDRequest.idp_provider:type_name -> vg.iam.auth.v1.IdpProvider
+	10, // 4: vg.iam.auth.v1.UpdateIdpProviderByIDResponse.idp_provider:type_name -> vg.iam.auth.v1.IdpProvider
+	10, // 5: vg.iam.auth.v1.ListIdpProvidersResponse.idp_providers:type_name -> vg.iam.auth.v1.IdpProvider
+	0,  // 6: vg.iam.auth.v1.IdpProviderAPI.CreateIdpProvider:input_type -> vg.iam.auth.v1.CreateIdpProviderRequest
+	2,  // 7: vg.iam.auth.v1.IdpProviderAPI.GetIdpProviderByID:input_type -> vg.iam.auth.v1.GetIdpProviderByIDRequest
+	4,  // 8: vg.iam.auth.v1.IdpProviderAPI.UpdateIdpProviderByID:input_type -> vg.iam.auth.v1.UpdateIdpProviderByIDRequest
+	6,  // 9: vg.iam.auth.v1.IdpProviderAPI.DeleteIdpProviderByID:input_type -> vg.iam.auth.v1.DeleteIdpProviderByIDRequest
+	8,  // 10: vg.iam.auth.v1.IdpProviderAPI.ListIdpProviders:input_type -> vg.iam.auth.v1.ListIdpProvidersRequest
+	1,  // 11: vg.iam.auth.v1.IdpProviderAPI.CreateIdpProvider:output_type -> vg.iam.auth.v1.CreateIdpProviderResponse
+	3,  // 12: vg.iam.auth.v1.IdpProviderAPI.GetIdpProviderByID:output_type -> vg.iam.auth.v1.GetIdpProviderByIDResponse
+	5,  // 13: vg.iam.auth.v1.IdpProviderAPI.UpdateIdpProviderByID:output_type -> vg.iam.auth.v1.UpdateIdpProviderByIDResponse
+	7,  // 14: vg.iam.auth.v1.IdpProviderAPI.DeleteIdpProviderByID:output_type -> vg.iam.auth.v1.DeleteIdpProviderByIDResponse
+	9,  // 15: vg.iam.auth.v1.IdpProviderAPI.ListIdpProviders:output_type -> vg.iam.auth.v1.ListIdpProvidersResponse
 	11, // [11:16] is the sub-list for method output_type
 	6,  // [6:11] is the sub-list for method input_type
 	6,  // [6:6] is the sub-list for extension type_name
@@ -573,27 +573,27 @@ var file_auth_v1_idp_provider_api_proto_depIdxs = []int32{
 	0,  // [0:6] is the sub-list for field type_name
 }
 
-func init() { file_auth_v1_idp_provider_api_proto_init() }
-func file_auth_v1_idp_provider_api_proto_init() {
-	if File_auth_v1_idp_provider_api_proto != nil {
+func init() { file_vg_iam_auth_v1_idp_provider_api_proto_init() }
+func file_vg_iam_auth_v1_idp_provider_api_proto_init() {
+	if File_vg_iam_auth_v1_idp_provider_api_proto != nil {
 		return
 	}
-	file_auth_v1_idp_provider_proto_init()
+	file_vg_iam_auth_v1_idp_provider_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_auth_v1_idp_provider_api_proto_rawDesc), len(file_auth_v1_idp_provider_api_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_vg_iam_auth_v1_idp_provider_api_proto_rawDesc), len(file_vg_iam_auth_v1_idp_provider_api_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   10,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_auth_v1_idp_provider_api_proto_goTypes,
-		DependencyIndexes: file_auth_v1_idp_provider_api_proto_depIdxs,
-		MessageInfos:      file_auth_v1_idp_provider_api_proto_msgTypes,
+		GoTypes:           file_vg_iam_auth_v1_idp_provider_api_proto_goTypes,
+		DependencyIndexes: file_vg_iam_auth_v1_idp_provider_api_proto_depIdxs,
+		MessageInfos:      file_vg_iam_auth_v1_idp_provider_api_proto_msgTypes,
 	}.Build()
-	File_auth_v1_idp_provider_api_proto = out.File
-	file_auth_v1_idp_provider_api_proto_goTypes = nil
-	file_auth_v1_idp_provider_api_proto_depIdxs = nil
+	File_vg_iam_auth_v1_idp_provider_api_proto = out.File
+	file_vg_iam_auth_v1_idp_provider_api_proto_goTypes = nil
+	file_vg_iam_auth_v1_idp_provider_api_proto_depIdxs = nil
 }

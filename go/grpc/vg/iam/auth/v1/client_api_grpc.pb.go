@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: auth/v1/client_api.proto
+// source: vg/iam/auth/v1/client_api.proto
 
 package authv1
 
@@ -19,12 +19,12 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	ClientAPI_CreateClient_FullMethodName       = "/auth.v1.ClientAPI/CreateClient"
-	ClientAPI_GetClientByID_FullMethodName      = "/auth.v1.ClientAPI/GetClientByID"
-	ClientAPI_UpdateClientByID_FullMethodName   = "/auth.v1.ClientAPI/UpdateClientByID"
-	ClientAPI_DeleteClientByID_FullMethodName   = "/auth.v1.ClientAPI/DeleteClientByID"
-	ClientAPI_ListClients_FullMethodName        = "/auth.v1.ClientAPI/ListClients"
-	ClientAPI_RotateClientSecret_FullMethodName = "/auth.v1.ClientAPI/RotateClientSecret"
+	ClientAPI_CreateClient_FullMethodName       = "/vg.iam.auth.v1.ClientAPI/CreateClient"
+	ClientAPI_GetClientByID_FullMethodName      = "/vg.iam.auth.v1.ClientAPI/GetClientByID"
+	ClientAPI_UpdateClientByID_FullMethodName   = "/vg.iam.auth.v1.ClientAPI/UpdateClientByID"
+	ClientAPI_DeleteClientByID_FullMethodName   = "/vg.iam.auth.v1.ClientAPI/DeleteClientByID"
+	ClientAPI_ListClients_FullMethodName        = "/vg.iam.auth.v1.ClientAPI/ListClients"
+	ClientAPI_RotateClientSecret_FullMethodName = "/vg.iam.auth.v1.ClientAPI/RotateClientSecret"
 )
 
 // ClientAPIClient is the client API for ClientAPI service.
@@ -290,7 +290,7 @@ func _ClientAPI_RotateClientSecret_Handler(srv interface{}, ctx context.Context,
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var ClientAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "auth.v1.ClientAPI",
+	ServiceName: "vg.iam.auth.v1.ClientAPI",
 	HandlerType: (*ClientAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -319,5 +319,5 @@ var ClientAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "auth/v1/client_api.proto",
+	Metadata: "vg/iam/auth/v1/client_api.proto",
 }

@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: identity/v1/user_api.proto
+// source: vg/iam/identity/v1/user_api.proto
 
 package identityv1
 
@@ -19,15 +19,15 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	UserAPI_CreateUser_FullMethodName           = "/identity.v1.UserAPI/CreateUser"
-	UserAPI_GetUserByID_FullMethodName          = "/identity.v1.UserAPI/GetUserByID"
-	UserAPI_GetUserByEmail_FullMethodName       = "/identity.v1.UserAPI/GetUserByEmail"
-	UserAPI_GetUserByIdpIdentity_FullMethodName = "/identity.v1.UserAPI/GetUserByIdpIdentity"
-	UserAPI_UpdateUserByID_FullMethodName       = "/identity.v1.UserAPI/UpdateUserByID"
-	UserAPI_DeleteUserByID_FullMethodName       = "/identity.v1.UserAPI/DeleteUserByID"
-	UserAPI_ListUsers_FullMethodName            = "/identity.v1.UserAPI/ListUsers"
-	UserAPI_LinkIdpIdentity_FullMethodName      = "/identity.v1.UserAPI/LinkIdpIdentity"
-	UserAPI_UnlinkIdpIdentity_FullMethodName    = "/identity.v1.UserAPI/UnlinkIdpIdentity"
+	UserAPI_CreateUser_FullMethodName           = "/vg.iam.identity.v1.UserAPI/CreateUser"
+	UserAPI_GetUserByID_FullMethodName          = "/vg.iam.identity.v1.UserAPI/GetUserByID"
+	UserAPI_GetUserByEmail_FullMethodName       = "/vg.iam.identity.v1.UserAPI/GetUserByEmail"
+	UserAPI_GetUserByIdpIdentity_FullMethodName = "/vg.iam.identity.v1.UserAPI/GetUserByIdpIdentity"
+	UserAPI_UpdateUserByID_FullMethodName       = "/vg.iam.identity.v1.UserAPI/UpdateUserByID"
+	UserAPI_DeleteUserByID_FullMethodName       = "/vg.iam.identity.v1.UserAPI/DeleteUserByID"
+	UserAPI_ListUsers_FullMethodName            = "/vg.iam.identity.v1.UserAPI/ListUsers"
+	UserAPI_LinkIdpIdentity_FullMethodName      = "/vg.iam.identity.v1.UserAPI/LinkIdpIdentity"
+	UserAPI_UnlinkIdpIdentity_FullMethodName    = "/vg.iam.identity.v1.UserAPI/UnlinkIdpIdentity"
 )
 
 // UserAPIClient is the client API for UserAPI service.
@@ -392,7 +392,7 @@ func _UserAPI_UnlinkIdpIdentity_Handler(srv interface{}, ctx context.Context, de
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var UserAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "identity.v1.UserAPI",
+	ServiceName: "vg.iam.identity.v1.UserAPI",
 	HandlerType: (*UserAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -433,5 +433,5 @@ var UserAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "identity/v1/user_api.proto",
+	Metadata: "vg/iam/identity/v1/user_api.proto",
 }

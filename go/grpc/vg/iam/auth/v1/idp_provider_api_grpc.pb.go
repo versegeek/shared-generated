@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: auth/v1/idp_provider_api.proto
+// source: vg/iam/auth/v1/idp_provider_api.proto
 
 package authv1
 
@@ -19,11 +19,11 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	IdpProviderAPI_CreateIdpProvider_FullMethodName     = "/auth.v1.IdpProviderAPI/CreateIdpProvider"
-	IdpProviderAPI_GetIdpProviderByID_FullMethodName    = "/auth.v1.IdpProviderAPI/GetIdpProviderByID"
-	IdpProviderAPI_UpdateIdpProviderByID_FullMethodName = "/auth.v1.IdpProviderAPI/UpdateIdpProviderByID"
-	IdpProviderAPI_DeleteIdpProviderByID_FullMethodName = "/auth.v1.IdpProviderAPI/DeleteIdpProviderByID"
-	IdpProviderAPI_ListIdpProviders_FullMethodName      = "/auth.v1.IdpProviderAPI/ListIdpProviders"
+	IdpProviderAPI_CreateIdpProvider_FullMethodName     = "/vg.iam.auth.v1.IdpProviderAPI/CreateIdpProvider"
+	IdpProviderAPI_GetIdpProviderByID_FullMethodName    = "/vg.iam.auth.v1.IdpProviderAPI/GetIdpProviderByID"
+	IdpProviderAPI_UpdateIdpProviderByID_FullMethodName = "/vg.iam.auth.v1.IdpProviderAPI/UpdateIdpProviderByID"
+	IdpProviderAPI_DeleteIdpProviderByID_FullMethodName = "/vg.iam.auth.v1.IdpProviderAPI/DeleteIdpProviderByID"
+	IdpProviderAPI_ListIdpProviders_FullMethodName      = "/vg.iam.auth.v1.IdpProviderAPI/ListIdpProviders"
 )
 
 // IdpProviderAPIClient is the client API for IdpProviderAPI service.
@@ -248,7 +248,7 @@ func _IdpProviderAPI_ListIdpProviders_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var IdpProviderAPI_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "auth.v1.IdpProviderAPI",
+	ServiceName: "vg.iam.auth.v1.IdpProviderAPI",
 	HandlerType: (*IdpProviderAPIServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -273,5 +273,5 @@ var IdpProviderAPI_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "auth/v1/idp_provider_api.proto",
+	Metadata: "vg/iam/auth/v1/idp_provider_api.proto",
 }
